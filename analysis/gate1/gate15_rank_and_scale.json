@@ -1,0 +1,113 @@
+{
+  "script": "results\\paper_ne\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate15_rank_and_scale.py",
+  "generated": "2026-07-29 19:09:44",
+  "tier1_exact_null": {
+    "statement": "classical Tafel-ohmic non-separability connected to the reuse task: in the anodic Tafel-reduced physical representation the (E_rev0_eff, log10 j0a) direction dE=+eps, dlog10j0a=+eps/B_a leaves V unchanged, where B_a is the anodic per-decade coefficient rather than the total fitted slope B_eff; structural and valid at any sampling density",
+    "eps_V": 0.05,
+    "B_a_natural_log_V": 0.006086105935450643,
+    "B_a_per_decade_V": 0.014013776801351232,
+    "delta_log10_j0a_decades": 3.5679175363474402,
+    "max_abs_dV_reduced_form_mV": 2.220446049250313e-13,
+    "max_abs_dV_full_asinh_backbone_mV": 4.440892098500626e-13,
+    "full_backbone_note": "at this prior the full-backbone deviation is also at machine precision because j0_a (~2e-14) << J puts the anodic asinh term in its logarithmic regime over the whole window; the cathodic term is unchanged by this perturbation; the exact statement remains anodic Tafel-reduced and fixed T/P, whereas priors with larger j0_a give a finite full-asinh deviation",
+    "prior_used": "regime-experiment frozen prior (alpha-rail vector; gate11 note)"
+  },
+  "tier2_practical_rank": {
+    "scope": "OEDI 12 calibration curves / 7 configuration groups; fitted effective reference, tested current window, declared perturbation metric and scale; NEVER generalized to T1-18-group or broad-76 rank robustness, nor to the K-point error plateau",
+    "n_groups_in_theory_artifact": 7,
+    "sigma_sweep_scope": {
+      "n_curves": 12,
+      "n_configuration_groups": 7,
+      "sigma_grid_mV": [
+        0.5,
+        1.0,
+        2.0,
+        2.5,
+        5.0,
+        7.5,
+        10.0,
+        20.0
+      ],
+      "aggregate_rank_by_sigma": {
+        "0.5": {
+          "ranks_present": [
+            3
+          ],
+          "n_rank2": 0,
+          "n_rank3": 7,
+          "all_rank2": false
+        },
+        "1": {
+          "ranks_present": [
+            2
+          ],
+          "n_rank2": 7,
+          "n_rank3": 0,
+          "all_rank2": true
+        },
+        "2": {
+          "ranks_present": [
+            2
+          ],
+          "n_rank2": 7,
+          "n_rank3": 0,
+          "all_rank2": true
+        },
+        "2.5": {
+          "ranks_present": [
+            2
+          ],
+          "n_rank2": 7,
+          "n_rank3": 0,
+          "all_rank2": true
+        },
+        "5": {
+          "ranks_present": [
+            2
+          ],
+          "n_rank2": 7,
+          "n_rank3": 0,
+          "all_rank2": true
+        },
+        "7.5": {
+          "ranks_present": [
+            2
+          ],
+          "n_rank2": 7,
+          "n_rank3": 0,
+          "all_rank2": true
+        },
+        "10": {
+          "ranks_present": [
+            2
+          ],
+          "n_rank2": 7,
+          "n_rank3": 0,
+          "all_rank2": true
+        },
+        "20": {
+          "ranks_present": [
+            2
+          ],
+          "n_rank2": 7,
+          "n_rank3": 0,
+          "all_rank2": true
+        }
+      },
+      "sigma_crit_rank3_range_mV": [
+        0.835,
+        0.96
+      ]
+    },
+    "l3_eff_rank_dist_18groups": {
+      ".A_reparam_invariance.original_coords.eff_rank_dist": {
+        "2": 18
+      },
+      ".A_reparam_invariance.natural_coords.eff_rank_dist": {
+        "2": 18
+      }
+    },
+    "l3_scope_note": "l3_reparam eff-rank distribution covers the 18-group primary population (degenerate: all rank 2) under ITS stated reference/window/metric; profile-rise medians are aggregates"
+  },
+  "five_mV_label_frozen": "best-case in-house reproducibility reference (Lickert et al. 2023: 5 mV and lower under harmonized cell/protocol conditions), not a cross-laboratory repeatability value, per-source measured stochastic noise floor or irreducible prediction-error floor; rank-2 sigma-sweep stability attaches to the OEDI 7-group set only"
+}

@@ -1,0 +1,4 @@
+Estimator,Median RMSE (mV),Paired mean delta vs ridge (mV),Descriptive 2.5-97.5% interval (mV),Holm-adjusted sensitivity P,Wins vs ridge,Largest group error (mV)
+Ridge residual (reference),8.006,--,--,--,--,48.439
+Free target-only fit,2.233,-9.1317,"[-19.15, 3.00]",0.514,14/18,114.534
+"Unadapted source model (EPB, no target update)",106.684,130.601,"[73.42, 191.95]",0.000183,0/18,367.437

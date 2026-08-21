@@ -1,0 +1,6 @@
+item,finding,counting_rule
+Schneider zip pairs,5 bit-identical I--V archive members (42 records; 37 unique),SHA-256 equality defines duplicates; only the 37 unique records enter curve counts
+FEKKSS vs wind-profile records,FZ-Juelich-linked provenance,shared provenance is disclosed; no independent physical-facility replication is inferred
+OEDI vs NREL MC250,distinct data sources and shared-provenance blocks; both NREL-associated,no physical measurement-facility independence claim is made
+Huang 2025,1 publication / 4 catalyst configurations,duplicate relationship to the 105-record eligibility inventory is unresolved; excluded from the analysed population
+"Mendeley 29,160 rows",scenario-expanded evaluation rows,"721,439 scenario rows reduce to 1,080 distinct I--V points (4 cells x 9 cycles); scenario rows are not independent units"

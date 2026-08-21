@@ -1,0 +1,36 @@
+panel,source_file,curve_id,source,J_Acm2,V_measured,V_frozen_model,analysis_unit,transformation,J,V,is_low_anchor,is_span_anchor,information_state,admissible_update,color
+a,analysis/primary_benchmark/fig1a_mismatch.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,0.1375,1.81365,1.4884882967087345,one representative target polarization curve,none; mismatch fill is bounded by the two supplied voltage columns,,,,,,,
+a,analysis/primary_benchmark/fig1a_mismatch.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,0.225,1.86365,1.511307875913094,one representative target polarization curve,none; mismatch fill is bounded by the two supplied voltage columns,,,,,,,
+a,analysis/primary_benchmark/fig1a_mismatch.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,0.3125,1.89737,1.5312189576103588,one representative target polarization curve,none; mismatch fill is bounded by the two supplied voltage columns,,,,,,,
+a,analysis/primary_benchmark/fig1a_mismatch.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,0.4,1.92293,1.549197323388033,one representative target polarization curve,none; mismatch fill is bounded by the two supplied voltage columns,,,,,,,
+a,analysis/primary_benchmark/fig1a_mismatch.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,0.5,1.94664,1.5681139317485209,one representative target polarization curve,none; mismatch fill is bounded by the two supplied voltage columns,,,,,,,
+a,analysis/primary_benchmark/fig1a_mismatch.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,0.7273,1.98677,1.6070355207645417,one representative target polarization curve,none; mismatch fill is bounded by the two supplied voltage columns,,,,,,,
+a,analysis/primary_benchmark/fig1a_mismatch.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,0.9545,2.01728,1.6425482905240674,one representative target polarization curve,none; mismatch fill is bounded by the two supplied voltage columns,,,,,,,
+a,analysis/primary_benchmark/fig1a_mismatch.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,1.1818,2.04292,1.6760635348383486,one representative target polarization curve,none; mismatch fill is bounded by the two supplied voltage columns,,,,,,,
+a,analysis/primary_benchmark/fig1a_mismatch.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,1.4091,2.06384,1.708251923978955,one representative target polarization curve,none; mismatch fill is bounded by the two supplied voltage columns,,,,,,,
+a,analysis/primary_benchmark/fig1a_mismatch.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,1.6364,2.08215,1.7395019114096526,one representative target polarization curve,none; mismatch fill is bounded by the two supplied voltage columns,,,,,,,
+a,analysis/primary_benchmark/fig1a_mismatch.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,1.8636,2.09851,1.7700404840181505,one representative target polarization curve,none; mismatch fill is bounded by the two supplied voltage columns,,,,,,,
+b,analysis/primary_benchmark/fig1b_placement.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,,,,same representative target polarization curve,none; support bands use min/max J among each supplied anchor flag,0.1375,1.81365,True,True,,,
+b,analysis/primary_benchmark/fig1b_placement.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,,,,same representative target polarization curve,none; support bands use min/max J among each supplied anchor flag,0.225,1.86365,True,True,,,
+b,analysis/primary_benchmark/fig1b_placement.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,,,,same representative target polarization curve,none; support bands use min/max J among each supplied anchor flag,0.3125,1.89737,True,False,,,
+b,analysis/primary_benchmark/fig1b_placement.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,,,,same representative target polarization curve,none; support bands use min/max J among each supplied anchor flag,0.4,1.92293,False,False,,,
+b,analysis/primary_benchmark/fig1b_placement.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,,,,same representative target polarization curve,none; support bands use min/max J among each supplied anchor flag,0.5,1.94664,False,False,,,
+b,analysis/primary_benchmark/fig1b_placement.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,,,,same representative target polarization curve,none; support bands use min/max J among each supplied anchor flag,0.7273,1.98677,False,False,,,
+b,analysis/primary_benchmark/fig1b_placement.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,,,,same representative target polarization curve,none; support bands use min/max J among each supplied anchor flag,0.9545,2.01728,False,False,,,
+b,analysis/primary_benchmark/fig1b_placement.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,,,,same representative target polarization curve,none; support bands use min/max J among each supplied anchor flag,1.1818,2.04292,False,False,,,
+b,analysis/primary_benchmark/fig1b_placement.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,,,,same representative target polarization curve,none; support bands use min/max J among each supplied anchor flag,1.4091,2.06384,False,False,,,
+b,analysis/primary_benchmark/fig1b_placement.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,,,,same representative target polarization curve,none; support bands use min/max J among each supplied anchor flag,1.6364,2.08215,False,False,,,
+b,analysis/primary_benchmark/fig1b_placement.csv,UCT_Prague_2024_curve1,UCT_Prague_2024,,,,same representative target polarization curve,none; support bands use min/max J among each supplied anchor flag,1.8636,2.09851,False,True,,,
+c,analysis/primary_benchmark/fig1c_concept.csv,,,,,,"information state (schematic, not a performance estimate)",categorical claim-ceiling normalization only; no quantitative value or estimator result inferred,,,,,"K=0
+(none)",no target update possible,#595959
+c,analysis/primary_benchmark/fig1c_concept.csv,,,,,,"information state (schematic, not a performance estimate)",categorical claim-ceiling normalization only; no quantitative value or estimator result inferred,,,,,"K=2
+(any pair)","free three-coefficient fit inadmissible; an admissible K=2 update requires an explicit constraint, regularization, or a lower-dimensional residual formulation",#E69F00
+c,analysis/primary_benchmark/fig1c_concept.csv,,,,,,"information state (schematic, not a performance estimate)",categorical claim-ceiling normalization only; no quantitative value or estimator result inferred,,,,,"K=3
+spanning","IF rank([1, log10(J/J_ref), J])=3
+(J_ref=1 A cm^-2;
+3 distinct informative levels):
+A, B_eff, R_eff reduced coefficients
+(NOT their physical decomposition);
+otherwise constrained/residual only",#0072B2
+c,analysis/primary_benchmark/fig1c_concept.csv,,,,,,"information state (schematic, not a performance estimate)",categorical claim-ceiling normalization only; no quantitative value or estimator result inferred,,,,,"beyond
+anchor span",target data alone do not validate extrapolation beyond the observed span,#D55E00

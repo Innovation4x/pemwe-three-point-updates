@@ -1,0 +1,680 @@
+{
+  "analysis_status": "post-hoc, stored-data, no-refit descriptive association analysis; hierarchy-preserving calculation for random_K3 and separate canonical-anchor description",
+  "analysis_design": {
+    "post_hoc_descriptive": true,
+    "confirmatory": false,
+    "new_model_fitting": false,
+    "stored_errors_and_fixed_splits": true,
+    "prediction_set_rule": "each held-out set is the complement of its anchor set; the estimand compares anchor--complement pairs",
+    "common_prediction_set_effect_claimed": false,
+    "prospective_screening_rule_claimed": false
+  },
+  "primary_question": "at fixed K=3 within the same polarization curve, are anchor--complement pairs with larger parameterization-invariant held-out leverage G associated with larger stored held-out TO-Fit reconstruction error?",
+  "definitions": {
+    "G_pred": "sqrt(mean_j ||x_j X^+||_2^2) over held-out currents; parameterization-invariant RMS fitted-mean leverage",
+    "G_times_sigma_V": "RMS standard uncertainty of the fitted mean caused by independent homoscedastic anchor noise: G * sigma_V",
+    "future_observation_sd": "RMS standard deviation against a new independently noisy test observation: sqrt(1 + G^2) * sigma_V, before model discrepancy",
+    "noise_boundary": "sigma_V is a declared sensitivity scale, not a measured noise floor; observed held-out RMSE also contains model discrepancy",
+    "sigma_V_reference_mV": 5.0,
+    "sigma_V_grid_mV": [
+      0.5,
+      1.0,
+      2.0,
+      5.0,
+      10.0,
+      20.0
+    ],
+    "J_reference_A_cm2": 1.0,
+    "kappa_fixed_scaled": "condition number, column-scaled fixed [1, log10(J/J_ref), J] basis; J_ref=1 A cm^-2",
+    "kappa_centered_scaled": "condition number, column-scaled anchor-centred basis",
+    "rmse_source": "stored held-out RMSE, TO-Fit arm"
+  },
+  "sample_accounting": {
+    "manifest_rows_all_regimes": 228,
+    "free_fit_rows_preserved": 207,
+    "canonical_anchor_rows_descriptive_only": 23,
+    "random_K3_rows_primary": 184,
+    "curves_primary": 23,
+    "curve_groups_primary": 18,
+    "sources_primary": 3,
+    "unique_exact_designs_across_free_fit_rows": 206,
+    "exact_duplicate_design_sets_across_regimes": 1,
+    "duplicate_rows_preserved": 2,
+    "duplicate_handling": "all audit rows retained; unique_design_weight=1/multiplicity for any pooled description; regimes are never pooled in the analysis, and all 184 random_K3 designs are unique within that cohort",
+    "duplicate_sets": [
+      {
+        "exact_design_id": "2670d790d83141fd6787",
+        "config": "CharlesU_2024_Ir_TiN",
+        "train_idx": "[0,1,4]",
+        "test_idx": "[2,3]",
+        "split_ids": [
+          "anchor|CharlesU_2024_Ir_TiN|rep=0",
+          "random_K3|CharlesU_2024_Ir_TiN|rep=4"
+        ],
+        "regimes": [
+          "anchor",
+          "random_K3"
+        ],
+        "multiplicity": 2,
+        "unique_design_weight_per_row": 0.5
+      }
+    ]
+  },
+  "primary_random_K3_hierarchical_result": {
+    "label": "parameterization-invariant held-out leverage G",
+    "direction": "larger is worse",
+    "estimand": "mean within-curve Spearman rho; replicate curves collapsed by their median within their curve group; 18 groups equally weighted",
+    "group_equal_mean_rho": 0.5016087541802342,
+    "group_median_rho": 0.4642857142857143,
+    "group_iqr_rho": [
+      0.3392857142857143,
+      0.6785714285714286
+    ],
+    "curve_positive_consistency": {
+      "positive": 22,
+      "zero": 1,
+      "negative": 0,
+      "total": 23
+    },
+    "group_positive_consistency": {
+      "positive": 17,
+      "zero": 1,
+      "negative": 0,
+      "total": 18
+    },
+    "by_source_descriptive": {
+      "CharlesU_2024": {
+        "n_groups": 4,
+        "group_equal_mean_rho": 0.6845238095238096
+      },
+      "OEDI_8567": {
+        "n_groups": 7,
+        "group_equal_mean_rho": 0.46938775510204095
+      },
+      "UCT_Prague_2024": {
+        "n_groups": 7,
+        "group_equal_mean_rho": 0.42930686449066996
+      }
+    },
+    "leave_one_group_out_range": [
+      0.4750927425213684,
+      0.5311151514849538
+    ],
+    "block_permutation": {
+      "method": "Monte Carlo two-sided permutation of RMSE labels within curves, using the same replicate-label permutation for replicate curves in each experimental group; curve rho values collapsed by their median within 18 groups and groups equally weighted",
+      "seed": 2026072301,
+      "n_permutations": 99999,
+      "p_value": 1e-05,
+      "null_mean": -0.00015444582906081012,
+      "null_sd": 0.08269057202557219
+    },
+    "group_bootstrap": {
+      "method": "source-stratified nonparametric bootstrap of the 18 curve groups; descriptive heterogeneity interval, not a new-population guarantee",
+      "seed": 2026072302,
+      "n_bootstraps": 50000,
+      "source_group_counts": {
+        "CharlesU_2024": 4,
+        "OEDI_8567": 7,
+        "UCT_Prague_2024": 7
+      },
+      "interval_95": [
+        0.3955026455026456,
+        0.6087516113230913
+      ],
+      "bootstrap_median": 0.5013227513227514
+    },
+    "flat_split_rho_descriptive_only": 0.30839433196902943,
+    "flat_split_p_value": null
+  },
+  "metric_sensitivity": {
+    "G_pred": {
+      "label": "parameterization-invariant held-out leverage G",
+      "direction": "larger is worse",
+      "estimand": "mean within-curve Spearman rho; replicate curves collapsed by their median within their curve group; 18 groups equally weighted",
+      "group_equal_mean_rho": 0.5016087541802342,
+      "group_median_rho": 0.4642857142857143,
+      "group_iqr_rho": [
+        0.3392857142857143,
+        0.6785714285714286
+      ],
+      "curve_positive_consistency": {
+        "positive": 22,
+        "zero": 1,
+        "negative": 0,
+        "total": 23
+      },
+      "group_positive_consistency": {
+        "positive": 17,
+        "zero": 1,
+        "negative": 0,
+        "total": 18
+      },
+      "by_source_descriptive": {
+        "CharlesU_2024": {
+          "n_groups": 4,
+          "group_equal_mean_rho": 0.6845238095238096
+        },
+        "OEDI_8567": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.46938775510204095
+        },
+        "UCT_Prague_2024": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.42930686449066996
+        }
+      },
+      "leave_one_group_out_range": [
+        0.4750927425213684,
+        0.5311151514849538
+      ],
+      "block_permutation": {
+        "method": "Monte Carlo two-sided permutation of RMSE labels within curves, using the same replicate-label permutation for replicate curves in each experimental group; curve rho values collapsed by their median within 18 groups and groups equally weighted",
+        "seed": 2026072301,
+        "n_permutations": 99999,
+        "p_value": 1e-05,
+        "null_mean": -0.00015444582906081012,
+        "null_sd": 0.08269057202557219
+      },
+      "group_bootstrap": {
+        "method": "source-stratified nonparametric bootstrap of the 18 curve groups; descriptive heterogeneity interval, not a new-population guarantee",
+        "seed": 2026072302,
+        "n_bootstraps": 50000,
+        "source_group_counts": {
+          "CharlesU_2024": 4,
+          "OEDI_8567": 7,
+          "UCT_Prague_2024": 7
+        },
+        "interval_95": [
+          0.3955026455026456,
+          0.6087516113230913
+        ],
+        "bootstrap_median": 0.5013227513227514
+      },
+      "flat_split_rho_descriptive_only": 0.30839433196902943,
+      "flat_split_p_value": null
+    },
+    "kappa_fixed_scaled": {
+      "label": "condition number, column-scaled fixed [1, log10(J/J_ref), J] basis; J_ref=1 A cm^-2",
+      "direction": "larger is worse",
+      "estimand": "mean within-curve Spearman rho; replicate curves collapsed by their median within their curve group; 18 groups equally weighted",
+      "group_equal_mean_rho": 0.49628994305586244,
+      "group_median_rho": 0.45238095238095244,
+      "group_iqr_rho": [
+        0.3660714285714286,
+        0.648809523809524
+      ],
+      "curve_positive_consistency": {
+        "positive": 22,
+        "zero": 0,
+        "negative": 1,
+        "total": 23
+      },
+      "group_positive_consistency": {
+        "positive": 17,
+        "zero": 0,
+        "negative": 1,
+        "total": 18
+      },
+      "by_source_descriptive": {
+        "CharlesU_2024": {
+          "n_groups": 4,
+          "group_equal_mean_rho": 0.648809523809524
+        },
+        "OEDI_8567": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.42346938775510207
+        },
+        "UCT_Prague_2024": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.48195645221167344
+        }
+      },
+      "leave_one_group_out_range": [
+        0.46946106015438666,
+        0.5352873906865995
+      ],
+      "block_permutation": {
+        "method": "Monte Carlo two-sided permutation of RMSE labels within curves, using the same replicate-label permutation for replicate curves in each experimental group; curve rho values collapsed by their median within 18 groups and groups equally weighted",
+        "seed": 2026072301,
+        "n_permutations": 99999,
+        "p_value": 1e-05,
+        "null_mean": -0.00018579985657557601,
+        "null_sd": 0.08305904079138372
+      },
+      "group_bootstrap": {
+        "method": "source-stratified nonparametric bootstrap of the 18 curve groups; descriptive heterogeneity interval, not a new-population guarantee",
+        "seed": 2026072302,
+        "n_bootstraps": 50000,
+        "source_group_counts": {
+          "CharlesU_2024": 4,
+          "OEDI_8567": 7,
+          "UCT_Prague_2024": 7
+        },
+        "interval_95": [
+          0.3776455026455027,
+          0.6060783028442223
+        ],
+        "bootstrap_median": 0.4980158730158731
+      },
+      "flat_split_rho_descriptive_only": 0.4252075821666918,
+      "flat_split_p_value": null
+    },
+    "kappa_centered_scaled": {
+      "label": "condition number, column-scaled anchor-centred basis",
+      "direction": "larger is worse",
+      "estimand": "mean within-curve Spearman rho; replicate curves collapsed by their median within their curve group; 18 groups equally weighted",
+      "group_equal_mean_rho": 0.4235386203045397,
+      "group_median_rho": 0.44047619047619047,
+      "group_iqr_rho": [
+        0.2023809523809524,
+        0.7619047619047621
+      ],
+      "curve_positive_consistency": {
+        "positive": 19,
+        "zero": 0,
+        "negative": 4,
+        "total": 23
+      },
+      "group_positive_consistency": {
+        "positive": 16,
+        "zero": 0,
+        "negative": 2,
+        "total": 18
+      },
+      "by_source_descriptive": {
+        "CharlesU_2024": {
+          "n_groups": 4,
+          "group_equal_mean_rho": 0.5416666666666666
+        },
+        "OEDI_8567": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.26700680272108845
+        },
+        "UCT_Prague_2024": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.5125686971096327
+        }
+      },
+      "leave_one_group_out_range": [
+        0.39523136827763583,
+        0.4680604999302969
+      ],
+      "block_permutation": {
+        "method": "Monte Carlo two-sided permutation of RMSE labels within curves, using the same replicate-label permutation for replicate curves in each experimental group; curve rho values collapsed by their median within 18 groups and groups equally weighted",
+        "seed": 2026072301,
+        "n_permutations": 99999,
+        "p_value": 1e-05,
+        "null_mean": -0.0001492650996936156,
+        "null_sd": 0.08317913963901244
+      },
+      "group_bootstrap": {
+        "method": "source-stratified nonparametric bootstrap of the 18 curve groups; descriptive heterogeneity interval, not a new-population guarantee",
+        "seed": 2026072302,
+        "n_bootstraps": 50000,
+        "source_group_counts": {
+          "CharlesU_2024": 4,
+          "OEDI_8567": 7,
+          "UCT_Prague_2024": 7
+        },
+        "interval_95": [
+          0.2696962882281269,
+          0.5634920634920635
+        ],
+        "bootstrap_median": 0.4268454986114179
+      },
+      "flat_split_rho_descriptive_only": 0.3371594958090486,
+      "flat_split_p_value": null
+    },
+    "negative_span_decades": {
+      "label": "negative anchor log-current span (shorter span is worse)",
+      "direction": "larger is worse",
+      "estimand": "mean within-curve Spearman rho; replicate curves collapsed by their median within their curve group; 18 groups equally weighted",
+      "group_equal_mean_rho": 0.5204522362250119,
+      "group_median_rho": 0.5027937984030777,
+      "group_iqr_rho": [
+        0.2916666666666667,
+        0.741420021313475
+      ],
+      "curve_positive_consistency": {
+        "positive": 23,
+        "zero": 0,
+        "negative": 0,
+        "total": 23
+      },
+      "group_positive_consistency": {
+        "positive": 18,
+        "zero": 0,
+        "negative": 0,
+        "total": 18
+      },
+      "by_source_descriptive": {
+        "CharlesU_2024": {
+          "n_groups": 4,
+          "group_equal_mean_rho": 0.7222457521918896
+        },
+        "OEDI_8567": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.4772833271684049
+        },
+        "UCT_Prague_2024": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.4483105647291172
+        }
+      },
+      "leave_one_group_out_range": [
+        0.4964452249105168,
+        0.5438460645891267
+      ],
+      "block_permutation": {
+        "method": "Monte Carlo two-sided permutation of RMSE labels within curves, using the same replicate-label permutation for replicate curves in each experimental group; curve rho values collapsed by their median within 18 groups and groups equally weighted",
+        "seed": 2026072301,
+        "n_permutations": 99999,
+        "p_value": 1e-05,
+        "null_mean": -0.0001710936607437667,
+        "null_sd": 0.08262998395328575
+      },
+      "group_bootstrap": {
+        "method": "source-stratified nonparametric bootstrap of the 18 curve groups; descriptive heterogeneity interval, not a new-population guarantee",
+        "seed": 2026072302,
+        "n_bootstraps": 50000,
+        "source_group_counts": {
+          "CharlesU_2024": 4,
+          "OEDI_8567": 7,
+          "UCT_Prague_2024": 7
+        },
+        "interval_95": [
+          0.41645602148457017,
+          0.6218906751308887
+        ],
+        "bootstrap_median": 0.5208009221516758
+      },
+      "flat_split_rho_descriptive_only": 0.4053045564546162,
+      "flat_split_p_value": null
+    }
+  },
+  "within_curve_low_vs_high_G": {
+    "definition": "within each curve, compare the median RMSE of the two lowest-G and two highest-G random_K3 designs; collapse replicate curves by their configuration-group median",
+    "groups_high_G_higher_error": 17,
+    "groups_total": 18,
+    "group_median_high_minus_low_rmse_mV": 2.4948750000000004,
+    "group_median_high_over_low_rmse_ratio": 3.3259538025958006
+  },
+  "canonical_anchor_descriptive": {
+    "status": "reported separately; one canonical design per curve cannot identify a within-curve design-error association",
+    "n_rows": 23,
+    "n_groups": 18,
+    "group_equal_median_of_group_median_rmse_mV": 2.2327500000000002,
+    "group_equal_median_of_group_median_G": 2.1581740780098326,
+    "largest_group_by_group_median_rmse": {
+      "source": "CharlesU_2024",
+      "group": "CharlesU_2024_Ir_TiN",
+      "group_median_rmse_mV": 114.534,
+      "population_boundary": "canonical focal anchors; separate from random_K3 primary cohort"
+    }
+  },
+  "extreme_error_accounting": {
+    "interpretation": "split maxima and group medians are distinct descriptive estimands; no claim that every extreme is the narrowest-span design",
+    "largest_random_K3_split": {
+      "split_id": "random_K3|CharlesU_2024_Ir_TiC|rep=6",
+      "config": "CharlesU_2024_Ir_TiC",
+      "source": "CharlesU_2024",
+      "group": "CharlesU_2024_Ir_TiC",
+      "rep": 6,
+      "train_idx": "[10,11,12]",
+      "test_idx": "[0,1,2,3,4,5,6,7,8,9,13,14]",
+      "G_pred": 227.01679680796357,
+      "kappa_fixed_scaled": 1209.1592136618854,
+      "kappa_centered_scaled": 80.07830649102193,
+      "span_decades": 0.07525719480869272,
+      "rmse_TOfit_mV": 717.617
+    },
+    "second_largest_random_K3_split": {
+      "split_id": "random_K3|CharlesU_2024_Ir_TiN|rep=2",
+      "config": "CharlesU_2024_Ir_TiN",
+      "source": "CharlesU_2024",
+      "group": "CharlesU_2024_Ir_TiN",
+      "rep": 2,
+      "train_idx": "[2,3,4]",
+      "test_idx": "[0,1]",
+      "G_pred": 54.83647600507942,
+      "kappa_fixed_scaled": 866.3132922760949,
+      "kappa_centered_scaled": 60.36747061859279,
+      "span_decades": 0.16975108102466227,
+      "rmse_TOfit_mV": 676.844
+    },
+    "top_random_K3_splits": [
+      {
+        "split_id": "random_K3|CharlesU_2024_Ir_TiC|rep=6",
+        "config": "CharlesU_2024_Ir_TiC",
+        "source": "CharlesU_2024",
+        "group": "CharlesU_2024_Ir_TiC",
+        "rep": 6,
+        "train_idx": "[10,11,12]",
+        "test_idx": "[0,1,2,3,4,5,6,7,8,9,13,14]",
+        "G_pred": 227.01679680796357,
+        "kappa_fixed_scaled": 1209.1592136618854,
+        "kappa_centered_scaled": 80.07830649102193,
+        "span_decades": 0.07525719480869272,
+        "rmse_TOfit_mV": 717.617
+      },
+      {
+        "split_id": "random_K3|CharlesU_2024_Ir_TiN|rep=2",
+        "config": "CharlesU_2024_Ir_TiN",
+        "source": "CharlesU_2024",
+        "group": "CharlesU_2024_Ir_TiN",
+        "rep": 2,
+        "train_idx": "[2,3,4]",
+        "test_idx": "[0,1]",
+        "G_pred": 54.83647600507942,
+        "kappa_fixed_scaled": 866.3132922760949,
+        "kappa_centered_scaled": 60.36747061859279,
+        "span_decades": 0.16975108102466227,
+        "rmse_TOfit_mV": 676.844
+      },
+      {
+        "split_id": "random_K3|CharlesU_2024_Ir_TiN|rep=0",
+        "config": "CharlesU_2024_Ir_TiN",
+        "source": "CharlesU_2024",
+        "group": "CharlesU_2024_Ir_TiN",
+        "rep": 0,
+        "train_idx": "[1,3,4]",
+        "test_idx": "[0,2]",
+        "G_pred": 14.7693339061489,
+        "kappa_fixed_scaled": 378.2850139298147,
+        "kappa_centered_scaled": 54.03601216208367,
+        "span_decades": 0.37011091480728026,
+        "rmse_TOfit_mV": 627.002
+      },
+      {
+        "split_id": "random_K3|CharlesU_2024_Ir_TiN|rep=1",
+        "config": "CharlesU_2024_Ir_TiN",
+        "source": "CharlesU_2024",
+        "group": "CharlesU_2024_Ir_TiN",
+        "rep": 1,
+        "train_idx": "[1,2,4]",
+        "test_idx": "[0,3]",
+        "G_pred": 5.417322672270615,
+        "kappa_fixed_scaled": 125.96319758135317,
+        "kappa_centered_scaled": 16.42762986605331,
+        "span_decades": 0.37011091480728026,
+        "rmse_TOfit_mV": 609.379
+      },
+      {
+        "split_id": "random_K3|CharlesU_2024_Ir_TiC|rep=5",
+        "config": "CharlesU_2024_Ir_TiC",
+        "source": "CharlesU_2024",
+        "group": "CharlesU_2024_Ir_TiC",
+        "rep": 5,
+        "train_idx": "[2,3,4]",
+        "test_idx": "[0,1,5,6,7,8,9,10,11,12,13,14]",
+        "G_pred": 31.928822397894734,
+        "kappa_fixed_scaled": 261.18694828604094,
+        "kappa_centered_scaled": 25.395813740071244,
+        "span_decades": 0.2403321553103695,
+        "rmse_TOfit_mV": 381.789
+      },
+      {
+        "split_id": "random_K3|CharlesU_2024_Ir_TiC|rep=1",
+        "config": "CharlesU_2024_Ir_TiC",
+        "source": "CharlesU_2024",
+        "group": "CharlesU_2024_Ir_TiC",
+        "rep": 1,
+        "train_idx": "[8,11,12]",
+        "test_idx": "[0,1,2,3,4,5,6,7,9,10,13,14]",
+        "G_pred": 63.06678129092253,
+        "kappa_fixed_scaled": 374.92101968873504,
+        "kappa_centered_scaled": 56.498169054759444,
+        "span_decades": 0.16634681982293265,
+        "rmse_TOfit_mV": 373.926
+      },
+      {
+        "split_id": "random_K3|CharlesU_2024_Ir_TiN|rep=7",
+        "config": "CharlesU_2024_Ir_TiN",
+        "source": "CharlesU_2024",
+        "group": "CharlesU_2024_Ir_TiN",
+        "rep": 7,
+        "train_idx": "[0,1,2]",
+        "test_idx": "[3,4]",
+        "G_pred": 3.292254638192762,
+        "kappa_fixed_scaled": 68.20350043744614,
+        "kappa_centered_scaled": 11.145191624740068,
+        "span_decades": 0.5835765856339493,
+        "rmse_TOfit_mV": 365.689
+      },
+      {
+        "split_id": "random_K3|CharlesU_2024_Ir_TiC|rep=3",
+        "config": "CharlesU_2024_Ir_TiC",
+        "source": "CharlesU_2024",
+        "group": "CharlesU_2024_Ir_TiC",
+        "rep": 3,
+        "train_idx": "[2,6,7]",
+        "test_idx": "[0,1,3,4,5,8,9,10,11,12,13,14]",
+        "G_pred": 9.25036733266286,
+        "kappa_fixed_scaled": 126.06264175008145,
+        "kappa_centered_scaled": 28.875083920943876,
+        "span_decades": 0.4704616250509202,
+        "rmse_TOfit_mV": 179.012
+      }
+    ],
+    "top_groups_by_split_maximum": [
+      {
+        "source": "CharlesU_2024",
+        "group": "CharlesU_2024_Ir_TiC",
+        "n_curves": 1,
+        "random_K3_group_median_rmse_mV": 157.446,
+        "random_K3_group_max_rmse_mV": 717.617,
+        "random_K3_group_median_G": 6.695615860284526,
+        "random_K3_group_max_G": 227.01679680796357
+      },
+      {
+        "source": "CharlesU_2024",
+        "group": "CharlesU_2024_Ir_TiN",
+        "n_curves": 1,
+        "random_K3_group_median_rmse_mV": 248.7165,
+        "random_K3_group_max_rmse_mV": 676.844,
+        "random_K3_group_median_G": 2.37315892099011,
+        "random_K3_group_max_G": 54.83647600507942
+      },
+      {
+        "source": "CharlesU_2024",
+        "group": "CharlesU_2024_Ir_black",
+        "n_curves": 1,
+        "random_K3_group_median_rmse_mV": 13.408999999999999,
+        "random_K3_group_max_rmse_mV": 73.169,
+        "random_K3_group_median_G": 2.42165554858693,
+        "random_K3_group_max_G": 8.33577488523087
+      },
+      {
+        "source": "UCT_Prague_2024",
+        "group": "UCT_Prague_2024_curve7",
+        "n_curves": 1,
+        "random_K3_group_median_rmse_mV": 6.3655,
+        "random_K3_group_max_rmse_mV": 34.359,
+        "random_K3_group_median_G": 3.656304982635983,
+        "random_K3_group_max_G": 89.41488997201866
+      },
+      {
+        "source": "CharlesU_2024",
+        "group": "CharlesU_2024_Ir_TiO2",
+        "n_curves": 1,
+        "random_K3_group_median_rmse_mV": 10.596499999999999,
+        "random_K3_group_max_rmse_mV": 26.926,
+        "random_K3_group_median_G": 3.441394240729243,
+        "random_K3_group_max_G": 9.545431432785438
+      },
+      {
+        "source": "UCT_Prague_2024",
+        "group": "UCT_Prague_2024_curve6",
+        "n_curves": 1,
+        "random_K3_group_median_rmse_mV": 1.4689999999999999,
+        "random_K3_group_max_rmse_mV": 24.397,
+        "random_K3_group_median_G": 3.38913949754593,
+        "random_K3_group_max_G": 58.6346971585809
+      },
+      {
+        "source": "OEDI_8567",
+        "group": "Gravure, 20wt% IrO2, R80",
+        "n_curves": 2,
+        "random_K3_group_median_rmse_mV": 1.6067500000000001,
+        "random_K3_group_max_rmse_mV": 20.442,
+        "random_K3_group_median_G": 2.983710755877698,
+        "random_K3_group_max_G": 48.61302515935814
+      },
+      {
+        "source": "UCT_Prague_2024",
+        "group": "UCT_Prague_2024_curve4",
+        "n_curves": 1,
+        "random_K3_group_median_rmse_mV": 2.3064999999999998,
+        "random_K3_group_max_rmse_mV": 10.773,
+        "random_K3_group_median_G": 2.164267416008717,
+        "random_K3_group_max_G": 21.395284620910854
+      }
+    ]
+  },
+  "numerical_contracts": {
+    "maximum_G_basis_invariance_relative_error": 2.169761097771576e-14,
+    "all_G_basis_invariance_relative_error_below_1e-10": true,
+    "flat_split_inferential_p_values_reported": false,
+    "random_K3_unique_within_cohort": true
+  },
+  "provenance": {
+    "inputs": {
+      "splits_manifest": {
+        "path": "results/splits_manifest.json",
+        "sha256": "873d9cfd2ef066c25c062e4b25423b672609b859a8cd103d23e815942db7565c"
+      },
+      "gate11_rescoring": {
+        "path": "results/paper_ne/prewrite_gate/gate1/gate11_rescoring_per_split.csv",
+        "sha256": "76e0d5ac52dce2f96025ceff99a12eff88f657952990b6dd49f92e67f36d3b58"
+      },
+      "curve_loader": {
+        "path": "src/calibration/loso_test.py",
+        "sha256": "16c3a1df647c8dc5cd0e26e534f47be0bf75a3149ad2c00ae3e7d39e8ea943ce",
+        "function": "load_all_sources"
+      }
+    },
+    "generator": "src/calibration/conditioning_error_binding.py",
+    "generator_sha256": "c8f7a3842a17c8b622b7572df37662e8c2cdce943a7d64a68c3a14971c3effa3",
+    "outputs": {
+      "per_split_csv": {
+        "path": "results/conditioning_error_binding_per_split.csv",
+        "sha256": "ea4a3c7338042a02996fdbd0284b044312de40a95c21a93e2a767999609231f6"
+      },
+      "per_curve_csv": {
+        "path": "results/conditioning_error_binding_per_curve.csv",
+        "sha256": "e23ddb25e0224e38498b2e21031e5d91fd33e8585c9b346a91d42b08c780786a"
+      },
+      "per_group_csv": {
+        "path": "results/conditioning_error_binding_per_group.csv",
+        "sha256": "d51982d3adf961d436e52fb6400bd055c199c02f2dbc0d12cd18e9908409cb01"
+      }
+    },
+    "determinism": {
+      "fixed_split_manifest": true,
+      "permutation_seed": 2026072301,
+      "permutations": 99999,
+      "bootstrap_seed": 2026072302,
+      "bootstraps": 50000
+    }
+  }
+}

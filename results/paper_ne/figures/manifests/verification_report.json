@@ -1,0 +1,693 @@
+{
+  "captions": {
+    "contract_source": "standalone figure-caption registry",
+    "panel_maps": {
+      "ed_figure5": {
+        "a": "Cross-walk",
+        "b": "Source-median",
+        "c": "Per-curve",
+        "d": "Device"
+      },
+      "ed_figure6": {
+        "a": "Current-only",
+        "b": "The 18 configuration-group",
+        "c": "Configuration-group median",
+        "d": "Group-equal associations"
+      },
+      "ed_figure7": {
+        "a": "Algebraic status",
+        "b": "Configuration-group"
+      },
+      "main_figure2": {
+        "a": "The displayed",
+        "b": "Third scaled",
+        "c": "Exact integer"
+      },
+      "main_figure3": {
+        "a": "Complementary",
+        "b": "Fitted-mean",
+        "c": "Paired",
+        "d": "Configuration-group"
+      },
+      "main_figure5": {
+        "a": "Temperature",
+        "b": "Retrospective",
+        "c": "Full-curve",
+        "d": "Charge-weighted"
+      }
+    },
+    "path": "results/paper_ne/figures/captions_v2.md",
+    "section_contracts": {
+      "Extended Data Figure 1": {
+        "canonical_sha256": "62aa7e20da612fd350c6fb52a1b62aa57d62155ac0285563987b932bf11fc956",
+        "label": "fig:ed-regime",
+        "panels": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g"
+        ],
+        "stem": "ED_Figure1_evidence_regime"
+      },
+      "Extended Data Figure 2": {
+        "canonical_sha256": "6662f9a689371ae67032fae04a811a496fe88d60f9ff7e4c408ceef9e4e2d0d2",
+        "label": "fig:ed-rank",
+        "panels": [
+          "a",
+          "b"
+        ],
+        "stem": "ED_Figure2_practical_rank_sensitivity"
+      },
+      "Extended Data Figure 3": {
+        "canonical_sha256": "5cbabf0e225d93fbc0ed867e41dfd57e5dcee2f94e714987e94ef8780b0e7bab",
+        "label": "fig:ed-nested",
+        "panels": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f"
+        ],
+        "stem": "ED_Figure3_nestedK_audit"
+      },
+      "Extended Data Figure 4": {
+        "canonical_sha256": "f84c03bfb0e101dfd5fdf972d84eda01e3787e10686b76b11960c39b05f7e926",
+        "label": "fig:ed-robustness",
+        "panels": [
+          "a",
+          "b",
+          "c"
+        ],
+        "stem": "ED_Figure4_robustness"
+      },
+      "Extended Data Figure 5": {
+        "canonical_sha256": "b828244c200584d4ad4a8d22c9521deef2d59de15219c8fcfb55d0cdd796ac10",
+        "label": "fig:ed-external",
+        "panels": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "stem": "ED_Figure5_external_audit"
+      },
+      "Extended Data Figure 6": {
+        "canonical_sha256": "8ae88ee381ef7f4c3df2490f309c4f886c7a08f6a43e8326fd245669f1784ff6",
+        "label": "fig:ed-conditioning",
+        "panels": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "stem": "ED_Figure7_conditioning_error"
+      },
+      "Extended Data Figure 7": {
+        "canonical_sha256": "be21a010fd7301a81d8b2905ceb1b3d24e02069df2c27ee98c78d5892b2b2988",
+        "label": "fig:ed-regime-map",
+        "panels": [
+          "a",
+          "b"
+        ],
+        "stem": "ED_Figure8_regime_map"
+      },
+      "Main Figure 1": {
+        "canonical_sha256": "f340e065c91b402907108e3a11fe0f361309298cc6c755ea704b3bad484ae114",
+        "label": "fig:one",
+        "panels": [
+          "a",
+          "b",
+          "c"
+        ],
+        "stem": "Figure1_transfer_span"
+      },
+      "Main Figure 2": {
+        "canonical_sha256": "2ac23521ad775d818bbb1ce3b4fee0fbdfd5f27d61f28df251b9b209f4d0b590",
+        "label": "fig:two",
+        "panels": [
+          "a",
+          "b",
+          "c"
+        ],
+        "stem": "Figure2_observability"
+      },
+      "Main Figure 3": {
+        "canonical_sha256": "85eabebfee400c693ae85e5cd792477475afba8ce723080186ddfa1a80a72231",
+        "label": "fig:three",
+        "panels": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "stem": "Figure3_fixed_support"
+      },
+      "Main Figure 4": {
+        "canonical_sha256": "e3d66d381222de24f6079530ff985e56415f78d1f1ba0c7ed9a762e31ac7981d",
+        "label": "fig:four",
+        "panels": [
+          "a",
+          "b",
+          "c"
+        ],
+        "stem": "Figure4_typical_influence"
+      },
+      "Main Figure 5": {
+        "canonical_sha256": "d0cf2a6aa16bfd4d4d8a51e49a55b936c128db12fe07ed359957f2ce068f7c9f",
+        "label": "fig:five",
+        "panels": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "stem": "Figure5_external_scope"
+      }
+    },
+    "sections": 12,
+    "sha256": "a928c3a841b6dd1c127b0a92c16ba3c17681ad28fa288fb43eac0de28e4a5107",
+    "status": "PASS"
+  },
+  "checked_at_utc": "2026-08-03T04:00:32.060720+00:00",
+  "checks": [
+    "hash-bound generators, implementation dependencies, inputs, source data and outputs",
+    "183-mm canvas and <=170-mm height",
+    "600-dpi PNG delivery for every figure",
+    "editable SVG text/native vectors and no raster nodes where vector masters exist",
+    "embedded PDF fonts, no Type 3 fonts and no PDF raster image objects",
+    "minimum nominal final-size text >=5 pt; conventional math scripts recorded separately",
+    "scientific sentinel values and evidence-layer claim ceilings",
+    "12 registry-bound captions with section-local panel, numeric, sign and evidence-boundary contracts",
+    "builder figure roster exactly equals verifier ALL_STEMS",
+    "all 12 official figures are regenerated on each deterministic build"
+  ],
+  "figure_roster": [
+    "Figure1_transfer_span",
+    "Figure2_observability",
+    "Figure3_fixed_support",
+    "Figure4_typical_influence",
+    "Figure5_external_scope",
+    "ED_Figure1_evidence_regime",
+    "ED_Figure2_practical_rank_sensitivity",
+    "ED_Figure3_nestedK_audit",
+    "ED_Figure4_robustness",
+    "ED_Figure5_external_audit",
+    "ED_Figure7_conditioning_error",
+    "ED_Figure8_regime_map"
+  ],
+  "figures": [
+    {
+      "formats": [
+        "pdf",
+        "png",
+        "svg"
+      ],
+      "implementation_dependencies": 0,
+      "pdf_fonts": [
+        "GCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     23  0",
+        "BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     30  0",
+        "ELUGPM+ArialMT                       CID TrueType      Identity-H       yes yes yes     37  0",
+        "ELUGPM+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     44  0"
+      ],
+      "pdf_raster_image_objects": 0,
+      "png": {
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "physical_mm": [
+          182.965,
+          91.991
+        ],
+        "px": [
+          4322,
+          2173
+        ]
+      },
+      "source_data": "results/paper_ne/figures/source_data/Figure1_source_data.csv",
+      "status": "PASS",
+      "stem": "Figure1_transfer_span",
+      "svg": {
+        "image_nodes": 0,
+        "minimum_nominal_text_pt": 5.1,
+        "minimum_typographic_glyph_pt": 3.57,
+        "path_nodes": 92,
+        "text_nodes": 74,
+        "typographic_script_glyphs_below_5pt": 22
+      }
+    },
+    {
+      "formats": [
+        "pdf",
+        "png",
+        "svg"
+      ],
+      "implementation_dependencies": 0,
+      "pdf_fonts": [
+        "GCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     17  0",
+        "BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     24  0",
+        "ELUGPM+ArialMT                       CID TrueType      Identity-H       yes yes yes     31  0",
+        "ELUGPM+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     38  0"
+      ],
+      "pdf_raster_image_objects": 0,
+      "png": {
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "physical_mm": [
+          182.965,
+          111.972
+        ],
+        "px": [
+          4322,
+          2645
+        ]
+      },
+      "source_data": "results/paper_ne/figures/source_data/Figure2_source_data.csv",
+      "status": "PASS",
+      "stem": "Figure2_observability",
+      "svg": {
+        "image_nodes": 0,
+        "minimum_nominal_text_pt": 5.0,
+        "minimum_typographic_glyph_pt": 3.57,
+        "path_nodes": 51,
+        "text_nodes": 51,
+        "typographic_script_glyphs_below_5pt": 39
+      }
+    },
+    {
+      "formats": [
+        "pdf",
+        "png",
+        "svg"
+      ],
+      "implementation_dependencies": 0,
+      "pdf_fonts": [
+        "GCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     46  0",
+        "BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     53  0",
+        "ELUGPM+ArialMT                       CID TrueType      Identity-H       yes yes yes     60  0",
+        "ELUGPM+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     67  0"
+      ],
+      "pdf_raster_image_objects": 0,
+      "png": {
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "physical_mm": [
+          182.965,
+          150.961
+        ],
+        "px": [
+          4322,
+          3566
+        ]
+      },
+      "source_data": "results/paper_ne/figures/source_data/Figure3_fixed_support_source_data.csv",
+      "status": "PASS",
+      "stem": "Figure3_fixed_support",
+      "svg": {
+        "image_nodes": 0,
+        "minimum_nominal_text_pt": 5.0,
+        "minimum_typographic_glyph_pt": 3.5,
+        "path_nodes": 387,
+        "text_nodes": 86,
+        "typographic_script_glyphs_below_5pt": 20
+      }
+    },
+    {
+      "formats": [
+        "pdf",
+        "png",
+        "svg"
+      ],
+      "implementation_dependencies": 0,
+      "pdf_fonts": [
+        "GCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     21  0",
+        "BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     28  0",
+        "ELUGPM+ArialMT                       CID TrueType      Identity-H       yes yes yes     35  0",
+        "ELUGPM+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     42  0"
+      ],
+      "pdf_raster_image_objects": 0,
+      "png": {
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "physical_mm": [
+          182.965,
+          107.993
+        ],
+        "px": [
+          4322,
+          2551
+        ]
+      },
+      "source_data": "results/paper_ne/figures/source_data/Figure4_typical_influence_source_data.csv",
+      "status": "PASS",
+      "stem": "Figure4_typical_influence",
+      "svg": {
+        "image_nodes": 0,
+        "minimum_nominal_text_pt": 5.0,
+        "minimum_typographic_glyph_pt": 3.5,
+        "path_nodes": 72,
+        "text_nodes": 53,
+        "typographic_script_glyphs_below_5pt": 4
+      }
+    },
+    {
+      "formats": [
+        "pdf",
+        "png",
+        "svg"
+      ],
+      "implementation_dependencies": 1,
+      "pdf_fonts": [
+        "GCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     17  0",
+        "BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     24  0",
+        "ELUGPM+ArialMT                       CID TrueType      Identity-H       yes yes yes     31  0",
+        "ELUGPM+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     38  0",
+        "DTWKUJ+Arial-ItalicMT                CID TrueType      Identity-H       yes yes yes     45  0"
+      ],
+      "pdf_raster_image_objects": 0,
+      "png": {
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "physical_mm": [
+          182.965,
+          133.985
+        ],
+        "px": [
+          4322,
+          3165
+        ]
+      },
+      "source_data": "results/paper_ne/figures/source_data/Figure5_external_scope_source_data.csv",
+      "status": "PASS",
+      "stem": "Figure5_external_scope",
+      "svg": {
+        "image_nodes": 0,
+        "minimum_nominal_text_pt": 5.0,
+        "minimum_typographic_glyph_pt": 3.57,
+        "path_nodes": 49,
+        "text_nodes": 91,
+        "typographic_script_glyphs_below_5pt": 2
+      }
+    },
+    {
+      "formats": [
+        "pdf",
+        "png",
+        "svg"
+      ],
+      "implementation_dependencies": 0,
+      "pdf_fonts": [
+        "GCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     15  0",
+        "BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     22  0",
+        "ELUGPM+ArialMT                       CID TrueType      Identity-H       yes yes yes     29  0",
+        "ELUGPM+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     36  0"
+      ],
+      "pdf_raster_image_objects": 0,
+      "png": {
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "physical_mm": [
+          182.965,
+          167.979
+        ],
+        "px": [
+          4322,
+          3968
+        ]
+      },
+      "source_data": "results/paper_ne/figures/source_data/ED_Figure1_evidence_regime_source_data.csv",
+      "status": "PASS",
+      "stem": "ED_Figure1_evidence_regime",
+      "svg": {
+        "image_nodes": 0,
+        "minimum_nominal_text_pt": 5.0,
+        "minimum_typographic_glyph_pt": 3.85,
+        "path_nodes": 166,
+        "text_nodes": 127,
+        "typographic_script_glyphs_below_5pt": 3
+      }
+    },
+    {
+      "formats": [
+        "pdf",
+        "png",
+        "svg"
+      ],
+      "implementation_dependencies": 0,
+      "pdf_fonts": [
+        "GCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     17  0",
+        "BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     24  0",
+        "ELUGPM+ArialMT                       CID TrueType      Identity-H       yes yes yes     31  0",
+        "ELUGPM+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     38  0"
+      ],
+      "pdf_raster_image_objects": 0,
+      "png": {
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "physical_mm": [
+          182.965,
+          85.979
+        ],
+        "px": [
+          4322,
+          2031
+        ]
+      },
+      "source_data": "results/paper_ne/figures/source_data/ED_Figure2_practical_rank_sensitivity_source_data.csv",
+      "status": "PASS",
+      "stem": "ED_Figure2_practical_rank_sensitivity",
+      "svg": {
+        "image_nodes": 0,
+        "minimum_nominal_text_pt": 5.0,
+        "minimum_typographic_glyph_pt": 3.5,
+        "path_nodes": 35,
+        "text_nodes": 37,
+        "typographic_script_glyphs_below_5pt": 5
+      }
+    },
+    {
+      "formats": [
+        "pdf",
+        "png",
+        "svg"
+      ],
+      "implementation_dependencies": 0,
+      "pdf_fonts": [
+        "GCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     61  0",
+        "BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     68  0",
+        "ELUGPM+ArialMT                       CID TrueType      Identity-H       yes yes yes     75  0",
+        "ELUGPM+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     82  0"
+      ],
+      "pdf_raster_image_objects": 0,
+      "png": {
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "physical_mm": [
+          182.965,
+          135.975
+        ],
+        "px": [
+          4322,
+          3212
+        ]
+      },
+      "source_data": "results/paper_ne/figures/source_data/ED_Figure3_nestedK_audit_source_data.csv",
+      "status": "PASS",
+      "stem": "ED_Figure3_nestedK_audit",
+      "svg": {
+        "image_nodes": 0,
+        "minimum_nominal_text_pt": 5.0,
+        "minimum_typographic_glyph_pt": 5.0,
+        "path_nodes": 100,
+        "text_nodes": 104,
+        "typographic_script_glyphs_below_5pt": 0
+      }
+    },
+    {
+      "formats": [
+        "pdf",
+        "png",
+        "svg"
+      ],
+      "implementation_dependencies": 0,
+      "pdf_fonts": [
+        "GCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     23  0",
+        "BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     30  0",
+        "ELUGPM+ArialMT                       CID TrueType      Identity-H       yes yes yes     37  0",
+        "ELUGPM+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     44  0"
+      ],
+      "pdf_raster_image_objects": 0,
+      "png": {
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "physical_mm": [
+          182.965,
+          93.98
+        ],
+        "px": [
+          4322,
+          2220
+        ]
+      },
+      "source_data": "results/paper_ne/figures/source_data/ED_Figure4_robustness_source_data.csv",
+      "status": "PASS",
+      "stem": "ED_Figure4_robustness",
+      "svg": {
+        "image_nodes": 0,
+        "minimum_nominal_text_pt": 5.5,
+        "minimum_typographic_glyph_pt": 4.06,
+        "path_nodes": 73,
+        "text_nodes": 40,
+        "typographic_script_glyphs_below_5pt": 5
+      }
+    },
+    {
+      "formats": [
+        "pdf",
+        "png",
+        "svg"
+      ],
+      "implementation_dependencies": 0,
+      "pdf_fonts": [
+        "ELUGPM+ArialMT                       CID TrueType      Identity-H       yes yes yes     18  0",
+        "ELUGPM+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     25  0"
+      ],
+      "pdf_raster_image_objects": 0,
+      "png": {
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "physical_mm": [
+          182.965,
+          144.992
+        ],
+        "px": [
+          4322,
+          3425
+        ]
+      },
+      "source_data": "results/paper_ne/figures/source_data/ED_Figure5_source_data.csv",
+      "status": "PASS",
+      "stem": "ED_Figure5_external_audit",
+      "svg": {
+        "image_nodes": 0,
+        "minimum_nominal_text_pt": 5.5,
+        "minimum_typographic_glyph_pt": 5.5,
+        "path_nodes": 50,
+        "text_nodes": 86,
+        "typographic_script_glyphs_below_5pt": 0
+      }
+    },
+    {
+      "formats": [
+        "pdf",
+        "png",
+        "svg"
+      ],
+      "implementation_dependencies": 0,
+      "pdf_fonts": [
+        "GCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     25  0",
+        "BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     32  0",
+        "ELUGPM+ArialMT                       CID TrueType      Identity-H       yes yes yes     39  0",
+        "ELUGPM+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     46  0"
+      ],
+      "pdf_raster_image_objects": 0,
+      "png": {
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "physical_mm": [
+          182.965,
+          115.994
+        ],
+        "px": [
+          4322,
+          2740
+        ]
+      },
+      "source_data": "results/paper_ne/figures/source_data/ED_Figure7_conditioning_error_source_data.csv",
+      "status": "PASS",
+      "stem": "ED_Figure7_conditioning_error",
+      "svg": {
+        "image_nodes": 0,
+        "minimum_nominal_text_pt": 5.5,
+        "minimum_typographic_glyph_pt": 4.06,
+        "path_nodes": 65,
+        "text_nodes": 49,
+        "typographic_script_glyphs_below_5pt": 30
+      }
+    },
+    {
+      "formats": [
+        "pdf",
+        "png",
+        "svg"
+      ],
+      "implementation_dependencies": 1,
+      "pdf_fonts": [
+        "GCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     15  0",
+        "BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     22  0",
+        "ELUGPM+ArialMT                       CID TrueType      Identity-H       yes yes yes     29  0",
+        "ELUGPM+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     36  0"
+      ],
+      "pdf_raster_image_objects": 0,
+      "png": {
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "physical_mm": [
+          182.965,
+          99.992
+        ],
+        "px": [
+          4322,
+          2362
+        ]
+      },
+      "source_data": "results/paper_ne/figures/source_data/ED_Figure8_regime_map_source_data.csv",
+      "status": "PASS",
+      "stem": "ED_Figure8_regime_map",
+      "svg": {
+        "image_nodes": 0,
+        "minimum_nominal_text_pt": 5.5,
+        "minimum_typographic_glyph_pt": 5.5,
+        "path_nodes": 41,
+        "text_nodes": 72,
+        "typographic_script_glyphs_below_5pt": 0
+      }
+    }
+  ],
+  "readme": {
+    "official_figures": 12,
+    "path": "results/paper_ne/figures/README.md",
+    "sha256": "12629e73217662d51772f0a7638e2df803c051aa2207fe28925826ad3f349381",
+    "status": "PASS"
+  },
+  "repeat_build_determinism": {
+    "status": "NOT_RUN"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,8 @@
+tier,definition,role,expectation,observed_curves,observed_groups,observed_sources
+T1,Primary development PEM (OEDI+UCT+CharlesU measured),fixed analysis specification; retrospective; no confirmatory status,23 curves / 18 groups / 3 sources expected,23,18,3
+T2,Additional stack/cross-condition PEM (NREL_MC250),conditional sensitivity,1 group; geometry-assumed; NREL provenance reported separately from OEDI,1,1,1
+T3,Post-selection external PEM (Brundiers+Krammer+Tan),retrospective robustness (post-selection),4+6+2=12 groups / 3 sources expected,12,12,3
+T4,Laboratory semi-synthetic dynamic-profile PEM (FZJ_wind PEM cells),descriptive; separate stratum,4 groups expected,4,4,1
+T4b,Laboratory semi-synthetic dynamic-profile AWE (FZJ_wind AWE),excluded from PEM pools,1 group,1,1,1
+T5,Broad supporting pool (all measured/laboratory-profile electrolyzer groups),post-hoc mixed-electrolyzer supporting analysis using the fixed OEDI source fit,76 groups / 15 sources incl. 40 alkaline expected,81,76,15
+T6,Digitized / PEMFC / SI datasets,external descriptive or SI exploratory,n/a,66,66,8

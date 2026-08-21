@@ -1,0 +1,8 @@
+group,sv3_over_sigma,short_id
+"Gravure, 20wt% IrO2, R120",0.192,G1
+"Gravure, 20wt% IrO2, R80",0.1745,G2
+"Gravure, 30wt% IrO2, R80",0.1675,G3
+"Slot, 20wt% IrO2, 1.73 mL min-1",0.167,G4
+"Slot, 20wt% IrO2, 2.6 mL min-1",0.182,G5
+"Slot, 20wt% IrO2, 3.47 mL min-",0.1675,G6
+Spray,0.18,G7

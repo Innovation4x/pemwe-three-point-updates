@@ -1,0 +1,883 @@
+{
+  "analysis": {
+    "name": "fixed-support current-only screening of K3 anchor candidates",
+    "scientific_status": "retrospective measured-curve analysis with outcome-blind support partition and candidate classification",
+    "primary_question": "whether G_pred can screen candidate anchor sets for a specified fixed prediction support",
+    "claim_ceiling": [
+      "supports retrospective candidate screening on grid-eligible measured curves",
+      "does not establish a causal placement effect",
+      "does not establish exact-minimum-G optimality",
+      "does not establish a prospective guarantee for an unseen source or stack"
+    ]
+  },
+  "design": {
+    "K": 3,
+    "model": "TO-Fit: V = E + B log10(J) + R J; ordinary least squares",
+    "prediction_clip_V": [
+      0.5,
+      3.5
+    ],
+    "geometry": "G_pred = sqrt(mean_j ||x_j X_anchor^+||_2^2), x=[1,log10(J/1 A cm^-2),J]",
+    "primary_support": "two complementary folds on each ordered current grid: even ranks as candidate menu with odd ranks fixed for audit, and odd ranks as candidate menu with even ranks fixed for audit",
+    "candidate_enumeration": "all K3 combinations in each fold menu",
+    "screening_rule": "lowest and highest ceil(25% of candidates) after sorting by G_pred; ties resolved by anchor-index lexicographic order",
+    "outcome_separation": "current locations determine eligibility, folds, G_pred and screening strata; voltages are accessed only for subsequent TO-Fit fitting and audit scoring",
+    "aggregation": "candidate summaries within curve-fold; complementary-fold median within curve; replicate-curve median within configuration group; 17 groups equally weighted",
+    "eligibility": "both complementary folds require at least four candidate-menu currents, so more than one K3 candidate is available"
+  },
+  "population": {
+    "roster": "random-K3 T1 configurations in results/splits_manifest.json",
+    "all": {
+      "curves": 23,
+      "configuration_groups": 18,
+      "sources": 3
+    },
+    "primary_eligible": {
+      "candidate_designs": 1124,
+      "curve_fold_cells": 44,
+      "curves": 22,
+      "configuration_groups": 17,
+      "sources": 3,
+      "fold_candidate_counts": {
+        "even_menu_odd_audit": 661,
+        "odd_menu_even_audit": 463
+      }
+    },
+    "excluded": [
+      {
+        "source": "CharlesU_2024",
+        "group": "CharlesU_2024_Ir_TiN",
+        "config": "CharlesU_2024_Ir_TiN",
+        "n_curve_points": 5,
+        "eligible": false,
+        "eligibility_reason": "even_menu_odd_audit menu has 3 points; at least 4 required; odd_menu_even_audit menu has 2 points; at least 4 required",
+        "even_menu_idx": "[0,2,4]",
+        "even_audit_idx": "[1,3]",
+        "odd_menu_idx": "[1,3]",
+        "odd_audit_idx": "[0,2,4]"
+      }
+    ]
+  },
+  "primary_results": {
+    "geometry_error_association": {
+      "estimand": "mean of within-curve Spearman correlations after median collapse across complementary folds and replicate curves; 17 configuration groups equally weighted",
+      "group_equal_mean_rho": 0.5981385714995258,
+      "group_median_rho": 0.6245600632597537,
+      "curve_positive_consistency": {
+        "positive": 22,
+        "zero": 0,
+        "negative": 0,
+        "total": 22
+      },
+      "group_positive_consistency": {
+        "positive": 17,
+        "zero": 0,
+        "negative": 0,
+        "total": 17
+      },
+      "source_stratified_group_bootstrap": {
+        "method": "source-stratified configuration-group bootstrap; descriptive heterogeneity interval, not a new-source guarantee",
+        "seed": 2026072401,
+        "n_bootstraps": 50000,
+        "interval_95": [
+          0.5302617915305723,
+          0.6616615786477834
+        ],
+        "bootstrap_median": 0.5986533256702624
+      }
+    },
+    "low_G_screening_vs_all_candidates": {
+      "contrast": "all_candidate minus low_G_quartile; positive favours low_G_quartile",
+      "n_groups": 17,
+      "low_G_quartile_group_median_mV": 1.0530768894795166,
+      "all_candidate_group_median_mV": 1.184006203078172,
+      "paired_group_median_benefit_mV": 0.19686949678898258,
+      "paired_group_mean_benefit_mV": 1.5691366668403823,
+      "paired_group_median_ratio": 1.2330950662093574,
+      "direction": {
+        "positive": 17,
+        "zero": 0,
+        "negative": 0
+      },
+      "paired_wilcoxon_p_descriptive": 1.52587890625e-05,
+      "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations",
+      "source_stratified_group_bootstrap": {
+        "method": "source-stratified configuration-group bootstrap; descriptive heterogeneity interval, not a new-source guarantee",
+        "seed": 2026072402,
+        "n_bootstraps": 50000,
+        "interval_95": [
+          0.06926571262333203,
+          0.38913964362649955
+        ],
+        "bootstrap_median": 0.19686949678898258
+      }
+    },
+    "low_G_screening_vs_high_G": {
+      "contrast": "high_G_quartile minus low_G_quartile; positive favours low_G_quartile",
+      "n_groups": 17,
+      "low_G_quartile_group_median_mV": 1.0530768894795166,
+      "high_G_quartile_group_median_mV": 2.366914235645708,
+      "paired_group_median_benefit_mV": 1.3914908943953077,
+      "paired_group_mean_benefit_mV": 13.924733023644428,
+      "paired_group_median_ratio": 2.7505968490550265,
+      "direction": {
+        "positive": 17,
+        "zero": 0,
+        "negative": 0
+      },
+      "paired_wilcoxon_p_descriptive": 1.52587890625e-05,
+      "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations",
+      "source_stratified_group_bootstrap": {
+        "method": "source-stratified configuration-group bootstrap; descriptive heterogeneity interval, not a new-source guarantee",
+        "seed": 2026072403,
+        "n_bootstraps": 50000,
+        "interval_95": [
+          0.9800467693071233,
+          2.365573901480974
+        ],
+        "bootstrap_median": 1.3914908943953077
+      }
+    },
+    "low_G_policy_vs_uniform_policy": {
+      "contrast": "uniform_candidate_policy_RMS minus low_G_quartile_policy_RMS; positive favours low_G_quartile_policy_RMS",
+      "n_groups": 17,
+      "low_G_quartile_policy_RMS_group_median_mV": 1.030146262524122,
+      "uniform_candidate_policy_RMS_group_median_mV": 3.237139921600795,
+      "paired_group_median_benefit_mV": 2.1545158112452256,
+      "paired_group_mean_benefit_mV": 11.226837995040439,
+      "paired_group_median_ratio": 2.8638211153824185,
+      "direction": {
+        "positive": 17,
+        "zero": 0,
+        "negative": 0
+      },
+      "paired_wilcoxon_p_descriptive": 1.52587890625e-05,
+      "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+    },
+    "low_G_policy_vs_high_G_policy": {
+      "contrast": "high_G_quartile_policy_RMS minus low_G_quartile_policy_RMS; positive favours low_G_quartile_policy_RMS",
+      "n_groups": 17,
+      "low_G_quartile_policy_RMS_group_median_mV": 1.030146262524122,
+      "high_G_quartile_policy_RMS_group_median_mV": 5.469558101732657,
+      "paired_group_median_benefit_mV": 4.647665802890969,
+      "paired_group_mean_benefit_mV": 23.277181654900485,
+      "paired_group_median_ratio": 5.051782681194849,
+      "direction": {
+        "positive": 17,
+        "zero": 0,
+        "negative": 0
+      },
+      "paired_wilcoxon_p_descriptive": 1.52587890625e-05,
+      "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+    },
+    "exact_minimum_G_diagnostic": {
+      "contrast": "all_candidate minus exact_min_G; positive favours exact_min_G",
+      "n_groups": 17,
+      "exact_min_G_group_median_mV": 1.0341669577178663,
+      "all_candidate_group_median_mV": 1.184006203078172,
+      "paired_group_median_benefit_mV": 0.22940449947093366,
+      "paired_group_mean_benefit_mV": 1.385931886279243,
+      "paired_group_median_ratio": 1.2218254003948925,
+      "direction": {
+        "positive": 17,
+        "zero": 0,
+        "negative": 0
+      },
+      "paired_wilcoxon_p_descriptive": 1.52587890625e-05,
+      "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations",
+      "claim_status": "diagnostic only; exact-minimum optimality is not claimed because G excludes model discrepancy and the single-fold contrast is partition-sensitive"
+    },
+    "by_source": {
+      "CharlesU_2024": {
+        "n_groups": 3,
+        "group_equal_mean_rho": 0.7185184440602397,
+        "low_G_better_than_all_candidate_median": 3,
+        "low_G_better_than_high_G": 3,
+        "paired_median_low_vs_all_benefit_mV": 4.228585061720008,
+        "paired_median_low_vs_high_benefit_mV": 37.48905446894354
+      },
+      "OEDI_8567": {
+        "n_groups": 7,
+        "group_equal_mean_rho": 0.5346670247046186,
+        "low_G_better_than_all_candidate_median": 7,
+        "low_G_better_than_high_G": 7,
+        "paired_median_low_vs_all_benefit_mV": 0.07198359760263129,
+        "paired_median_low_vs_high_benefit_mV": 1.1419548484602156
+      },
+      "UCT_Prague_2024": {
+        "n_groups": 7,
+        "group_equal_mean_rho": 0.6100187443398412,
+        "low_G_better_than_all_candidate_median": 7,
+        "low_G_better_than_high_G": 7,
+        "paired_median_low_vs_all_benefit_mV": 0.19986153909358984,
+        "paired_median_low_vs_high_benefit_mV": 1.8620794722130476
+      }
+    },
+    "by_complementary_fold": {
+      "even_menu_odd_audit": {
+        "n_candidates": 661,
+        "n_curves": 22,
+        "n_groups": 17,
+        "group_equal_mean_rho": 0.5811830614598781,
+        "curve_positive_rho": 22,
+        "group_positive_rho": 17,
+        "low_vs_all": {
+          "contrast": "all_candidate minus low_G_quartile; positive favours low_G_quartile",
+          "n_groups": 17,
+          "low_G_quartile_group_median_mV": 0.9382638542187174,
+          "all_candidate_group_median_mV": 1.0025429802463752,
+          "paired_group_median_benefit_mV": 0.16876373983479898,
+          "paired_group_mean_benefit_mV": 1.049884943859528,
+          "paired_group_median_ratio": 1.087860986901762,
+          "direction": {
+            "positive": 15,
+            "zero": 0,
+            "negative": 2
+          },
+          "paired_wilcoxon_p_descriptive": 0.001068115234375,
+          "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+        },
+        "low_vs_high": {
+          "contrast": "high_G_quartile minus low_G_quartile; positive favours low_G_quartile",
+          "n_groups": 17,
+          "low_G_quartile_group_median_mV": 0.9382638542187174,
+          "high_G_quartile_group_median_mV": 1.8479897708798707,
+          "paired_group_median_benefit_mV": 1.0231861119949244,
+          "paired_group_mean_benefit_mV": 11.207709490327602,
+          "paired_group_median_ratio": 2.2405208208922973,
+          "direction": {
+            "positive": 17,
+            "zero": 0,
+            "negative": 0
+          },
+          "paired_wilcoxon_p_descriptive": 1.52587890625e-05,
+          "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+        },
+        "min_G_vs_all_candidate": {
+          "contrast": "all_candidate minus exact_min_G; positive favours exact_min_G",
+          "n_groups": 17,
+          "exact_min_G_group_median_mV": 0.9382638542187174,
+          "all_candidate_group_median_mV": 1.0025429802463752,
+          "paired_group_median_benefit_mV": 0.05648992529824293,
+          "paired_group_mean_benefit_mV": 1.5373398260870959,
+          "paired_group_median_ratio": 1.0602068650990306,
+          "direction": {
+            "positive": 12,
+            "zero": 0,
+            "negative": 5
+          },
+          "paired_wilcoxon_p_descriptive": 0.0638275146484375,
+          "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+        }
+      },
+      "odd_menu_even_audit": {
+        "n_candidates": 463,
+        "n_curves": 22,
+        "n_groups": 17,
+        "group_equal_mean_rho": 0.6150940815391736,
+        "curve_positive_rho": 22,
+        "group_positive_rho": 17,
+        "low_vs_all": {
+          "contrast": "all_candidate minus low_G_quartile; positive favours low_G_quartile",
+          "n_groups": 17,
+          "low_G_quartile_group_median_mV": 1.1144608061894805,
+          "all_candidate_group_median_mV": 1.3402308570895354,
+          "paired_group_median_benefit_mV": 0.2309593383523807,
+          "paired_group_mean_benefit_mV": 2.0883883898212368,
+          "paired_group_median_ratio": 1.2387586900650616,
+          "direction": {
+            "positive": 17,
+            "zero": 0,
+            "negative": 0
+          },
+          "paired_wilcoxon_p_descriptive": 1.52587890625e-05,
+          "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+        },
+        "low_vs_high": {
+          "contrast": "high_G_quartile minus low_G_quartile; positive favours low_G_quartile",
+          "n_groups": 17,
+          "low_G_quartile_group_median_mV": 1.1144608061894805,
+          "high_G_quartile_group_median_mV": 3.113939569810559,
+          "paired_group_median_benefit_mV": 1.9229728144936908,
+          "paired_group_mean_benefit_mV": 16.641756556961255,
+          "paired_group_median_ratio": 2.901421866009351,
+          "direction": {
+            "positive": 17,
+            "zero": 0,
+            "negative": 0
+          },
+          "paired_wilcoxon_p_descriptive": 1.52587890625e-05,
+          "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+        },
+        "min_G_vs_all_candidate": {
+          "contrast": "all_candidate minus exact_min_G; positive favours exact_min_G",
+          "n_groups": 17,
+          "exact_min_G_group_median_mV": 1.1144608061894805,
+          "all_candidate_group_median_mV": 1.3402308570895354,
+          "paired_group_median_benefit_mV": 0.2830795462479574,
+          "paired_group_mean_benefit_mV": 1.2345239464713897,
+          "paired_group_median_ratio": 1.2373612405968601,
+          "direction": {
+            "positive": 16,
+            "zero": 0,
+            "negative": 1
+          },
+          "paired_wilcoxon_p_descriptive": 7.62939453125e-05,
+          "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+        }
+      }
+    },
+    "point_count_parity": {
+      "even": {
+        "analysis_unit": "curve-fold cells; descriptive only",
+        "n_curve_fold_cells": 12,
+        "n_curves": 6,
+        "mean_rho": 0.521398192450824,
+        "positive_rho": 12,
+        "low_G_better_than_high_G": 12,
+        "paired_median_low_vs_high_benefit_mV": 1.3946205853854183
+      },
+      "odd": {
+        "analysis_unit": "curve-fold cells; descriptive only",
+        "n_curve_fold_cells": 32,
+        "n_curves": 16,
+        "mean_rho": 0.6077991603339901,
+        "positive_rho": 32,
+        "low_G_better_than_high_G": 32,
+        "paired_median_low_vs_high_benefit_mV": 1.2229023693416545
+      }
+    }
+  },
+  "support_sensitivities": {
+    "interior_three_quantiles": {
+      "name": "interior_three_quantiles",
+      "n_curves": 22,
+      "n_groups": 17,
+      "n_sources": 3,
+      "excluded": [
+        {
+          "source": "CharlesU_2024",
+          "group": "CharlesU_2024_Ir_TiN",
+          "config": "CharlesU_2024_Ir_TiN",
+          "n_curve_points": 5,
+          "audit_idx": [
+            1,
+            2,
+            3
+          ],
+          "menu_idx": [
+            0,
+            4
+          ],
+          "reason": "menu has 2 points; at least 4 required"
+        }
+      ],
+      "group_equal_mean_rho": 0.6035275554735346,
+      "curve_positive_rho": 22,
+      "group_positive_rho": 17,
+      "low_vs_uniform_candidate_median": {
+        "contrast": "uniform_candidate_median minus min_G; positive favours min_G",
+        "n_groups": 17,
+        "min_G_group_median_mV": 0.4754968726248817,
+        "uniform_candidate_median_group_median_mV": 0.8452458196689413,
+        "paired_group_median_benefit_mV": 0.33046895181411273,
+        "paired_group_mean_benefit_mV": 1.4750892234059265,
+        "paired_group_median_ratio": 1.6756734628931937,
+        "direction": {
+          "positive": 16,
+          "zero": 0,
+          "negative": 1
+        },
+        "paired_wilcoxon_p_descriptive": 0.0020904541015625,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      },
+      "low_vs_high_G": {
+        "contrast": "max_G minus min_G; positive favours min_G",
+        "n_groups": 17,
+        "min_G_group_median_mV": 0.4754968726248817,
+        "max_G_group_median_mV": 13.997979763671264,
+        "paired_group_median_benefit_mV": 13.12089752660839,
+        "paired_group_mean_benefit_mV": 97.19495830948169,
+        "paired_group_median_ratio": 15.959711840188387,
+        "direction": {
+          "positive": 17,
+          "zero": 0,
+          "negative": 0
+        },
+        "paired_wilcoxon_p_descriptive": 1.52587890625e-05,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      },
+      "by_source": {
+        "CharlesU_2024": {
+          "n_groups": 3,
+          "group_equal_mean_rho": 0.5513573721470579,
+          "low_G_better_than_all_candidate_median": 2,
+          "low_G_better_than_high_G": 3,
+          "paired_median_low_vs_all_benefit_mV": 2.3371390342406073,
+          "paired_median_low_vs_high_benefit_mV": 134.1994464426632
+        },
+        "OEDI_8567": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.5824913029387631,
+          "low_G_better_than_all_candidate_median": 7,
+          "low_G_better_than_high_G": 7,
+          "paired_median_low_vs_all_benefit_mV": 0.18634947557682385,
+          "paired_median_low_vs_high_benefit_mV": 5.804998203563063
+        },
+        "UCT_Prague_2024": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.6469224580053679,
+          "low_G_better_than_all_candidate_median": 7,
+          "low_G_better_than_high_G": 7,
+          "paired_median_low_vs_all_benefit_mV": 0.5729694263678449,
+          "paired_median_low_vs_high_benefit_mV": 16.468190978731585
+        }
+      },
+      "min_G_vs_canonical": {
+        "contrast": "canonical minus min_G; positive favours min_G",
+        "n_groups": 17,
+        "min_G_group_median_mV": 0.4754968726248817,
+        "canonical_group_median_mV": 1.6892044708115426,
+        "paired_group_median_benefit_mV": 1.3491449296683786,
+        "paired_group_mean_benefit_mV": 2.5165361734118976,
+        "paired_group_median_ratio": 2.792277831890261,
+        "direction": {
+          "positive": 15,
+          "zero": 0,
+          "negative": 2
+        },
+        "paired_wilcoxon_p_descriptive": 0.00384521484375,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      }
+    },
+    "mid_two_quantiles": {
+      "name": "mid_two_quantiles",
+      "n_curves": 22,
+      "n_groups": 17,
+      "n_sources": 3,
+      "excluded": [
+        {
+          "source": "CharlesU_2024",
+          "group": "CharlesU_2024_Ir_TiN",
+          "config": "CharlesU_2024_Ir_TiN",
+          "n_curve_points": 5,
+          "audit_idx": [
+            2,
+            3
+          ],
+          "menu_idx": [
+            0,
+            1,
+            4
+          ],
+          "reason": "menu has 3 points; at least 4 required"
+        }
+      ],
+      "group_equal_mean_rho": 0.5148209488144273,
+      "curve_positive_rho": 22,
+      "group_positive_rho": 17,
+      "low_vs_uniform_candidate_median": {
+        "contrast": "uniform_candidate_median minus min_G; positive favours min_G",
+        "n_groups": 17,
+        "min_G_group_median_mV": 0.42741137164072385,
+        "uniform_candidate_median_group_median_mV": 0.7207490192742677,
+        "paired_group_median_benefit_mV": 0.30256957036656895,
+        "paired_group_mean_benefit_mV": 1.6761140178142373,
+        "paired_group_median_ratio": 1.897197060872688,
+        "direction": {
+          "positive": 17,
+          "zero": 0,
+          "negative": 0
+        },
+        "paired_wilcoxon_p_descriptive": 1.52587890625e-05,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      },
+      "low_vs_high_G": {
+        "contrast": "max_G minus min_G; positive favours min_G",
+        "n_groups": 17,
+        "min_G_group_median_mV": 0.42741137164072385,
+        "max_G_group_median_mV": 14.78619696570937,
+        "paired_group_median_benefit_mV": 14.656892439266189,
+        "paired_group_mean_benefit_mV": 71.16440987182942,
+        "paired_group_median_ratio": 32.36101612485716,
+        "direction": {
+          "positive": 16,
+          "zero": 0,
+          "negative": 1
+        },
+        "paired_wilcoxon_p_descriptive": 3.0517578125e-05,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      },
+      "by_source": {
+        "CharlesU_2024": {
+          "n_groups": 3,
+          "group_equal_mean_rho": 0.5319767951346899,
+          "low_G_better_than_all_candidate_median": 3,
+          "low_G_better_than_high_G": 3,
+          "paired_median_low_vs_all_benefit_mV": 2.8924629188889233,
+          "paired_median_low_vs_high_benefit_mV": 264.57403162359964
+        },
+        "OEDI_8567": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.550351987548395,
+          "low_G_better_than_all_candidate_median": 7,
+          "low_G_better_than_high_G": 7,
+          "paired_median_low_vs_all_benefit_mV": 0.25029107594059835,
+          "paired_median_low_vs_high_benefit_mV": 12.936804253209718
+        },
+        "UCT_Prague_2024": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.47193740451463284,
+          "low_G_better_than_all_candidate_median": 7,
+          "low_G_better_than_high_G": 6,
+          "paired_median_low_vs_all_benefit_mV": 0.33950283563483796,
+          "paired_median_low_vs_high_benefit_mV": 14.290913921730517
+        }
+      },
+      "min_G_vs_canonical": {
+        "contrast": "canonical minus min_G; positive favours min_G",
+        "n_groups": 17,
+        "min_G_group_median_mV": 0.42741137164072385,
+        "canonical_group_median_mV": 2.469858207824177,
+        "paired_group_median_benefit_mV": 1.7355863279244539,
+        "paired_group_mean_benefit_mV": 4.132237717694472,
+        "paired_group_median_ratio": 4.31487011009907,
+        "direction": {
+          "positive": 15,
+          "zero": 0,
+          "negative": 2
+        },
+        "paired_wilcoxon_p_descriptive": 0.001678466796875,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      }
+    },
+    "mid_plus_top_two": {
+      "name": "mid_plus_top_two",
+      "n_curves": 22,
+      "n_groups": 17,
+      "n_sources": 3,
+      "excluded": [
+        {
+          "source": "CharlesU_2024",
+          "group": "CharlesU_2024_Ir_TiN",
+          "config": "CharlesU_2024_Ir_TiN",
+          "n_curve_points": 5,
+          "audit_idx": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "menu_idx": [
+            0
+          ],
+          "reason": "menu has 1 points; at least 4 required"
+        }
+      ],
+      "group_equal_mean_rho": 0.7195276033401015,
+      "curve_positive_rho": 22,
+      "group_positive_rho": 17,
+      "low_vs_uniform_candidate_median": {
+        "contrast": "uniform_candidate_median minus min_G; positive favours min_G",
+        "n_groups": 17,
+        "min_G_group_median_mV": 1.1035919783681822,
+        "uniform_candidate_median_group_median_mV": 1.8614496137201026,
+        "paired_group_median_benefit_mV": 0.8892073625652306,
+        "paired_group_mean_benefit_mV": 2.7184031257923134,
+        "paired_group_median_ratio": 1.786455310289022,
+        "direction": {
+          "positive": 17,
+          "zero": 0,
+          "negative": 0
+        },
+        "paired_wilcoxon_p_descriptive": 1.52587890625e-05,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      },
+      "low_vs_high_G": {
+        "contrast": "max_G minus min_G; positive favours min_G",
+        "n_groups": 17,
+        "min_G_group_median_mV": 1.1035919783681822,
+        "max_G_group_median_mV": 34.80870639978325,
+        "paired_group_median_benefit_mV": 33.21548840293384,
+        "paired_group_mean_benefit_mV": 148.75084922524042,
+        "paired_group_median_ratio": 21.84804996467377,
+        "direction": {
+          "positive": 17,
+          "zero": 0,
+          "negative": 0
+        },
+        "paired_wilcoxon_p_descriptive": 1.52587890625e-05,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      },
+      "by_source": {
+        "CharlesU_2024": {
+          "n_groups": 3,
+          "group_equal_mean_rho": 0.7740968307821086,
+          "low_G_better_than_all_candidate_median": 3,
+          "low_G_better_than_high_G": 3,
+          "paired_median_low_vs_all_benefit_mV": 6.62806886774238,
+          "paired_median_low_vs_high_benefit_mV": 537.0424832774282
+        },
+        "OEDI_8567": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.7570501272642403,
+          "low_G_better_than_all_candidate_median": 7,
+          "low_G_better_than_high_G": 7,
+          "paired_median_low_vs_all_benefit_mV": 0.8852013440754966,
+          "paired_median_low_vs_high_benefit_mV": 49.060307417043575
+        },
+        "UCT_Prague_2024": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.6586182676551021,
+          "low_G_better_than_all_candidate_median": 7,
+          "low_G_better_than_high_G": 7,
+          "paired_median_low_vs_all_benefit_mV": 0.766156468004469,
+          "paired_median_low_vs_high_benefit_mV": 10.468482650456675
+        }
+      },
+      "min_G_vs_eligible_span": {
+        "contrast": "eligible_span minus min_G; positive favours min_G",
+        "n_groups": 17,
+        "min_G_group_median_mV": 1.1035919783681822,
+        "eligible_span_group_median_mV": 2.098752286590008,
+        "paired_group_median_benefit_mV": 0.8852013440754966,
+        "paired_group_mean_benefit_mV": 1.7637145643882342,
+        "paired_group_median_ratio": 1.5537283526518038,
+        "direction": {
+          "positive": 13,
+          "zero": 0,
+          "negative": 4
+        },
+        "paired_wilcoxon_p_descriptive": 0.0020904541015625,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      }
+    },
+    "canonical_compatible_four": {
+      "name": "canonical_compatible_four",
+      "n_curves": 22,
+      "n_groups": 17,
+      "n_sources": 3,
+      "excluded": [
+        {
+          "source": "CharlesU_2024",
+          "group": "CharlesU_2024_Ir_TiN",
+          "config": "CharlesU_2024_Ir_TiN",
+          "n_curve_points": 5,
+          "audit_idx": [],
+          "menu_idx": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "reason": "fixed-support construction unavailable: cannot allocate canonical-compatible audit indices"
+        }
+      ],
+      "group_equal_mean_rho": 0.694318933063115,
+      "curve_positive_rho": 22,
+      "group_positive_rho": 17,
+      "low_vs_uniform_candidate_median": {
+        "contrast": "uniform_candidate_median minus min_G; positive favours min_G",
+        "n_groups": 17,
+        "min_G_group_median_mV": 0.7306478814611391,
+        "uniform_candidate_median_group_median_mV": 1.3139254426231557,
+        "paired_group_median_benefit_mV": 0.7157127973985545,
+        "paired_group_mean_benefit_mV": 1.334709402294552,
+        "paired_group_median_ratio": 1.6659948438642,
+        "direction": {
+          "positive": 17,
+          "zero": 0,
+          "negative": 0
+        },
+        "paired_wilcoxon_p_descriptive": 1.52587890625e-05,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      },
+      "low_vs_high_G": {
+        "contrast": "max_G minus min_G; positive favours min_G",
+        "n_groups": 17,
+        "min_G_group_median_mV": 0.7306478814611391,
+        "max_G_group_median_mV": 26.51678851121076,
+        "paired_group_median_benefit_mV": 25.831870429775403,
+        "paired_group_mean_benefit_mV": 134.5555234236515,
+        "paired_group_median_ratio": 26.7845842852219,
+        "direction": {
+          "positive": 17,
+          "zero": 0,
+          "negative": 0
+        },
+        "paired_wilcoxon_p_descriptive": 1.52587890625e-05,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      },
+      "by_source": {
+        "CharlesU_2024": {
+          "n_groups": 3,
+          "group_equal_mean_rho": 0.771224142690496,
+          "low_G_better_than_all_candidate_median": 3,
+          "low_G_better_than_high_G": 3,
+          "paired_median_low_vs_all_benefit_mV": 3.0284891743902467,
+          "paired_median_low_vs_high_benefit_mV": 481.29394828489967
+        },
+        "OEDI_8567": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.7029676953643801,
+          "low_G_better_than_all_candidate_median": 7,
+          "low_G_better_than_high_G": 7,
+          "paired_median_low_vs_all_benefit_mV": 0.5252522678757688,
+          "paired_median_low_vs_high_benefit_mV": 30.621566390935214
+        },
+        "UCT_Prague_2024": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.652710795207258,
+          "low_G_better_than_all_candidate_median": 7,
+          "low_G_better_than_high_G": 7,
+          "paired_median_low_vs_all_benefit_mV": 0.9573683162370525,
+          "paired_median_low_vs_high_benefit_mV": 9.261325837455871
+        }
+      },
+      "min_G_vs_canonical": {
+        "contrast": "canonical minus min_G; positive favours min_G",
+        "n_groups": 17,
+        "min_G_group_median_mV": 0.7306478814611391,
+        "canonical_group_median_mV": 1.9668849301673617,
+        "paired_group_median_benefit_mV": 1.402825288473455,
+        "paired_group_mean_benefit_mV": 2.0488528233866834,
+        "paired_group_median_ratio": 1.9858656810247666,
+        "direction": {
+          "positive": 15,
+          "zero": 0,
+          "negative": 2
+        },
+        "paired_wilcoxon_p_descriptive": 0.0001068115234375,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      }
+    },
+    "single_median_all_curves": {
+      "name": "single_median_all_curves",
+      "n_curves": 23,
+      "n_groups": 18,
+      "n_sources": 3,
+      "excluded": [],
+      "group_equal_mean_rho": 0.40037565622221466,
+      "curve_positive_rho": 22,
+      "group_positive_rho": 17,
+      "low_vs_uniform_candidate_median": {
+        "contrast": "uniform_candidate_median minus min_G; positive favours min_G",
+        "n_groups": 18,
+        "min_G_group_median_mV": 0.30886864151402627,
+        "uniform_candidate_median_group_median_mV": 0.7499452709243126,
+        "paired_group_median_benefit_mV": 0.1862729625667081,
+        "paired_group_mean_benefit_mV": -1.162171663006855,
+        "paired_group_median_ratio": 1.5803053696383833,
+        "direction": {
+          "positive": 16,
+          "zero": 0,
+          "negative": 2
+        },
+        "paired_wilcoxon_p_descriptive": 0.0065765380859375,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      },
+      "low_vs_high_G": {
+        "contrast": "max_G minus min_G; positive favours min_G",
+        "n_groups": 18,
+        "min_G_group_median_mV": 0.30886864151402627,
+        "max_G_group_median_mV": 6.819051688952693,
+        "paired_group_median_benefit_mV": 5.209945008846639,
+        "paired_group_mean_benefit_mV": 52.165108280551614,
+        "paired_group_median_ratio": 26.038673586588317,
+        "direction": {
+          "positive": 16,
+          "zero": 0,
+          "negative": 2
+        },
+        "paired_wilcoxon_p_descriptive": 0.01203155517578125,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      },
+      "by_source": {
+        "CharlesU_2024": {
+          "n_groups": 4,
+          "group_equal_mean_rho": 0.2176851790799486,
+          "low_G_better_than_all_candidate_median": 3,
+          "low_G_better_than_high_G": 2,
+          "paired_median_low_vs_all_benefit_mV": 1.24419693926614,
+          "paired_median_low_vs_high_benefit_mV": 14.129067269148752
+        },
+        "OEDI_8567": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.41948526841109574,
+          "low_G_better_than_all_candidate_median": 6,
+          "low_G_better_than_high_G": 7,
+          "paired_median_low_vs_all_benefit_mV": 0.12696341707812975,
+          "paired_median_low_vs_high_benefit_mV": 4.850856094187006
+        },
+        "UCT_Prague_2024": {
+          "n_groups": 7,
+          "group_equal_mean_rho": 0.48566060240034276,
+          "low_G_better_than_all_candidate_median": 7,
+          "low_G_better_than_high_G": 7,
+          "paired_median_low_vs_all_benefit_mV": 0.2719540581632707,
+          "paired_median_low_vs_high_benefit_mV": 6.2066978210422175
+        }
+      },
+      "min_G_vs_canonical": {
+        "contrast": "canonical minus min_G; positive favours min_G",
+        "n_groups": 18,
+        "min_G_group_median_mV": 0.30886864151402627,
+        "canonical_group_median_mV": 2.045204544457613,
+        "paired_group_median_benefit_mV": 1.3879332728674587,
+        "paired_group_mean_benefit_mV": 2.8138026754307504,
+        "paired_group_median_ratio": 5.122974786034765,
+        "direction": {
+          "positive": 14,
+          "zero": 0,
+          "negative": 4
+        },
+        "paired_wilcoxon_p_descriptive": 0.0138702392578125,
+        "inference_note": "configuration-group paired diagnostic conditional on the observed group representation; candidate rows and complementary folds are not treated as independent observations"
+      },
+      "short_curve_diagnostic": {
+        "source": "CharlesU_2024",
+        "group": "CharlesU_2024_Ir_TiN",
+        "config": "CharlesU_2024_Ir_TiN",
+        "n_curve_points": 5,
+        "audit_idx": "[2]",
+        "min_G_rmse_mV": 127.28852619461794,
+        "uniform_candidate_median_rmse_mV": 93.48125983511557,
+        "rho_G_rmse": -0.6000000000000001,
+        "interpretation": "single-target sensitivity is not a multi-current fixed-support selection test and does not support a universal screening claim"
+      }
+    }
+  },
+  "numerical_contracts": {
+    "all_primary_designs_rank_three": true,
+    "maximum_G_basis_invariance_relative_error": 2.791224434879006e-14,
+    "all_G_basis_invariance_relative_error_below_1e-10": true,
+    "candidate_rows_used_as_independent_inference_units": false,
+    "folds_used_as_independent_inference_units": false,
+    "randomness": {
+      "candidate_enumeration": "exhaustive; no random seed",
+      "bootstrap_seed_base": 2026072401,
+      "n_bootstraps": 50000
+    }
+  },
+  "provenance": {
+    "inputs": {
+      "results/splits_manifest.json": "873d9cfd2ef066c25c062e4b25423b672609b859a8cd103d23e815942db7565c",
+      "src/calibration/loso_test.py": "16c3a1df647c8dc5cd0e26e534f47be0bf75a3149ad2c00ae3e7d39e8ea943ce",
+      "src/calibration/v5_comparison_models.py": "846c87443acab89fc5ef695ea034f820ebd6724985080500eb452d5f057e68b3",
+      "src/calibration/oedi_preprocessing.py": "addbbdeb579bd042e1898057c78ccf7c116e70838243405b020a2167379524ac",
+      "data/experimental/oedi_8567/BOT_Data.xlsx": "b1c7fcb2eb1925265863e2e83556855ee6ac26cdcb874e9af4cbe7835f2f9eb6",
+      "data/external/uct_prague_wse2_polarization.json": "1049e9c3cfc1d96028e8c5c91c06bb87dcf8ee11a6b2267fb6f2e677bfba6382",
+      "data/external/charlesu_ti_iro2_polarization.json": "45083b3b0f3dc84fd18f2dfb786ae0be278961822b671575fe4bc7057351ada6"
+    },
+    "generator": {
+      "path": "src/calibration/fixed_support_design.py",
+      "sha256": "c0caf70935da26e6eb7935b304d9ac8f6fe7ecfc25f4666294acfbdbaa7a86fe"
+    },
+    "outputs": {
+      "results/fixed_support_design_per_candidate.csv": "e3a119a1d2c66cb0bfab784a811e0908d25c7e93ac77283d0697c2a9f274553a",
+      "results/fixed_support_design_per_curve.csv": "807e0414914eeedfbaec7e77a03032765aa52a0aef40c64880e9333b8acc1f45",
+      "results/fixed_support_design_per_group.csv": "daa675e30efb93921f9dccc0ee360d5049042064f0d2f4d92d93d412d6fcd42e"
+    }
+  }
+}

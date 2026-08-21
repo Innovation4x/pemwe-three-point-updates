@@ -1,0 +1,339 @@
+{
+  "schema_version": "mc250-fixed-command-k3-v2",
+  "analysis_status": "fully enumerated post-hoc within-record diagnostic; native stack voltage; fixed command-current predictor; single record and protocol",
+  "route": "A",
+  "route_lock": {
+    "path": "results/paper_ne/endpoint/mc250_timing_disposition.json",
+    "lock_payload_sha256": "58eea799e56e8ced3f3b8ee490b6607d11a7d7a66eb3b6e5759bde4862475be9"
+  },
+  "record": {
+    "source": "NREL ARIES MC250 1.25-MW PEM stack characterization",
+    "file": "data/external/aries_nrel_mc250/characterization_200.csv",
+    "input_sha256": "615eb1eae1b9ae0f2175781bde25f0179ffa695a31c8ef45bad386a3edac866f",
+    "n_raw_rows": 18000,
+    "n_command_holds": 10,
+    "command_grid_A": [
+      300.0,
+      600.0,
+      900.0,
+      1200.0,
+      1500.0,
+      1800.0,
+      2100.0,
+      2400.0,
+      2700.0,
+      3000.0
+    ],
+    "scheduled_dwell_per_hold_min": 30.0,
+    "logged_command_hold_dwell_arithmetic_h": 5.0
+  },
+  "analysis_contract": {
+    "model": "V_stack = A + B_eff*log10(I_command/1 A) + R_eff*I_command",
+    "predictor_coordinate": "command_current_A",
+    "anchor_commands_A": [
+      300.0,
+      600.0,
+      3000.0
+    ],
+    "audit_commands_A": [
+      900.0,
+      1200.0,
+      1500.0,
+      1800.0,
+      2100.0,
+      2400.0,
+      2700.0
+    ],
+    "canonical_extraction": "central_trim60_mean",
+    "sensitivity_grid_status": "fully_enumerated_post_hoc",
+    "sensitivity_grid": [
+      "central_trim60_mean",
+      "central_trim60_median",
+      "terminal_last300_mean",
+      "terminal_last300_median"
+    ],
+    "cell_or_area_conversion": "none",
+    "prediction_clipping": "none",
+    "audit_weighting": "equal weight over the same seven command levels"
+  },
+  "canonical_K3": {
+    "extraction_id": "central_trim60_mean",
+    "predictor_coordinate": "command_current_A",
+    "anchor_commands_A": [
+      300.0,
+      600.0,
+      3000.0
+    ],
+    "audit_commands_A": [
+      900.0,
+      1200.0,
+      1500.0,
+      1800.0,
+      2100.0,
+      2400.0,
+      2700.0
+    ],
+    "n_held_out": 7,
+    "coefficients_A_Beff_Reff": [
+      292.1013192050057,
+      8.197351066579785,
+      0.02925514430717302
+    ],
+    "held_out_voltage_rmse_Vdc": 0.09687794286096821,
+    "held_out_voltage_max_absolute_error_Vdc": 0.15467081204849364,
+    "window_id": "central_trim60",
+    "voltage_statistic": "arithmetic_mean",
+    "post_hoc_status": "fully_enumerated_post_hoc",
+    "held_out_step_residuals": [
+      {
+        "extraction_id": "central_trim60_mean",
+        "predictor_coordinate": "command_current_A",
+        "command_A": 900.0,
+        "observed_voltage_Vdc": 342.7030208333333,
+        "predicted_voltage_Vdc": 342.64791206714926,
+        "residual_predicted_minus_observed_Vdc": -0.05510876618404836,
+        "absolute_residual_Vdc": 0.05510876618404836
+      },
+      {
+        "extraction_id": "central_trim60_mean",
+        "predictor_coordinate": "command_current_A",
+        "command_A": 1200.0,
+        "observed_voltage_Vdc": 352.6032928571428,
+        "predicted_voltage_Vdc": 352.4486220450943,
+        "residual_predicted_minus_observed_Vdc": -0.15467081204849364,
+        "absolute_residual_Vdc": 0.15467081204849364
+      },
+      {
+        "extraction_id": "central_trim60_mean",
+        "predictor_coordinate": "command_current_A",
+        "command_A": 1500.0,
+        "observed_voltage_Vdc": 362.15898333333337,
+        "predicted_voltage_Vdc": 362.01957073574005,
+        "residual_predicted_minus_observed_Vdc": -0.1394125975933207,
+        "absolute_residual_Vdc": 0.1394125975933207
+      },
+      {
+        "extraction_id": "central_trim60_mean",
+        "predictor_coordinate": "command_current_A",
+        "command_A": 1800.0,
+        "observed_voltage_Vdc": 371.55066666666664,
+        "predicted_voltage_Vdc": 371.4451904996336,
+        "residual_predicted_minus_observed_Vdc": -0.1054761670330322,
+        "absolute_residual_Vdc": 0.1054761670330322
+      },
+      {
+        "extraction_id": "central_trim60_mean",
+        "predictor_coordinate": "command_current_A",
+        "command_A": 2100.0,
+        "observed_voltage_Vdc": 380.7027886904762,
+        "predicted_voltage_Vdc": 380.77052012916806,
+        "residual_predicted_minus_observed_Vdc": 0.06773143869185105,
+        "absolute_residual_Vdc": 0.06773143869185105
+      },
+      {
+        "extraction_id": "central_trim60_mean",
+        "predictor_coordinate": "command_current_A",
+        "command_A": 2400.0,
+        "observed_voltage_Vdc": 389.9987547619048,
+        "predicted_voltage_Vdc": 390.0224437697306,
+        "residual_predicted_minus_observed_Vdc": 0.023689007825794306,
+        "absolute_residual_Vdc": 0.023689007825794306
+      },
+      {
+        "extraction_id": "central_trim60_mean",
+        "predictor_coordinate": "command_current_A",
+        "command_A": 2700.0,
+        "observed_voltage_Vdc": 399.27332500000006,
+        "predicted_voltage_Vdc": 399.2183022463248,
+        "residual_predicted_minus_observed_Vdc": -0.055022753675245895,
+        "absolute_residual_Vdc": 0.055022753675245895
+      }
+    ],
+    "reader_facing_rounding": {
+      "held_out_voltage_rmse_Vdc": 0.097
+    }
+  },
+  "extraction_sensitivity_grid": [
+    {
+      "extraction_id": "central_trim60_mean",
+      "predictor_coordinate": "command_current_A",
+      "anchor_commands_A": [
+        300.0,
+        600.0,
+        3000.0
+      ],
+      "audit_commands_A": [
+        900.0,
+        1200.0,
+        1500.0,
+        1800.0,
+        2100.0,
+        2400.0,
+        2700.0
+      ],
+      "n_held_out": 7,
+      "coefficients_A_Beff_Reff": [
+        292.1013192050057,
+        8.197351066579785,
+        0.02925514430717302
+      ],
+      "held_out_voltage_rmse_Vdc": 0.09687794286096821,
+      "held_out_voltage_max_absolute_error_Vdc": 0.15467081204849364,
+      "window_id": "central_trim60",
+      "voltage_statistic": "arithmetic_mean",
+      "post_hoc_status": "fully_enumerated_post_hoc"
+    },
+    {
+      "extraction_id": "central_trim60_median",
+      "predictor_coordinate": "command_current_A",
+      "anchor_commands_A": [
+        300.0,
+        600.0,
+        3000.0
+      ],
+      "audit_commands_A": [
+        900.0,
+        1200.0,
+        1500.0,
+        1800.0,
+        2100.0,
+        2400.0,
+        2700.0
+      ],
+      "n_held_out": 7,
+      "coefficients_A_Beff_Reff": [
+        292.6766707998021,
+        7.975919726698294,
+        0.029330029730852473
+      ],
+      "held_out_voltage_rmse_Vdc": 0.11691734072537352,
+      "held_out_voltage_max_absolute_error_Vdc": 0.22903567702297778,
+      "window_id": "central_trim60",
+      "voltage_statistic": "median",
+      "post_hoc_status": "fully_enumerated_post_hoc"
+    },
+    {
+      "extraction_id": "terminal_last300_mean",
+      "predictor_coordinate": "command_current_A",
+      "anchor_commands_A": [
+        300.0,
+        600.0,
+        3000.0
+      ],
+      "audit_commands_A": [
+        900.0,
+        1200.0,
+        1500.0,
+        1800.0,
+        2100.0,
+        2400.0,
+        2700.0
+      ],
+      "n_held_out": 7,
+      "coefficients_A_Beff_Reff": [
+        292.6691243714218,
+        7.968635915313882,
+        0.0293240941054393
+      ],
+      "held_out_voltage_rmse_Vdc": 0.1997659706263996,
+      "held_out_voltage_max_absolute_error_Vdc": 0.31195959319364874,
+      "window_id": "terminal_last300_raw_rows",
+      "voltage_statistic": "arithmetic_mean",
+      "post_hoc_status": "fully_enumerated_post_hoc"
+    },
+    {
+      "extraction_id": "terminal_last300_median",
+      "predictor_coordinate": "command_current_A",
+      "anchor_commands_A": [
+        300.0,
+        600.0,
+        3000.0
+      ],
+      "audit_commands_A": [
+        900.0,
+        1200.0,
+        1500.0,
+        1800.0,
+        2100.0,
+        2400.0,
+        2700.0
+      ],
+      "n_held_out": 7,
+      "coefficients_A_Beff_Reff": [
+        293.45688635626857,
+        7.647709430602319,
+        0.0294393668775547
+      ],
+      "held_out_voltage_rmse_Vdc": 0.28583410217625,
+      "held_out_voltage_max_absolute_error_Vdc": 0.4460753700009832,
+      "window_id": "terminal_last300_raw_rows",
+      "voltage_statistic": "median",
+      "post_hoc_status": "fully_enumerated_post_hoc"
+    }
+  ],
+  "within_hold_terminal_window_raw_sample_variability": {
+    "window": "final 300 raw rows per hold",
+    "voltage_sample_sd_median_Vdc": 0.3908418652413881,
+    "voltage_sample_sd_max_Vdc": 0.7218688707018008,
+    "interpretation": "Descriptive raw-sample variation mixing serial correlation, drift, sensor noise and process fluctuation; not protocol repeatability, not plateau-estimator uncertainty and not a pass/fail reference."
+  },
+  "legacy_mixed_coordinate_diagnostic": {
+    "status": "legacy_mixed_coordinate_diagnostic_not_a_grid_cell",
+    "window": "terminal_last300_raw_rows",
+    "voltage_statistic": "median",
+    "fit_and_prediction_coordinate": "terminal_measured_current_median_A",
+    "anchor_command_labels_A": [
+      300.0,
+      600.0,
+      3000.0
+    ],
+    "audit_command_labels_A": [
+      900.0,
+      1200.0,
+      1500.0,
+      1800.0,
+      2100.0,
+      2400.0,
+      2700.0
+    ],
+    "held_out_voltage_rmse_Vdc": 0.28583410227072814,
+    "held_out_voltage_max_absolute_error_Vdc": 0.44607537025427746,
+    "interpretation": "The predictor definition differs from the fixed command-current coordinate used by the complete 2-by-2 extraction grid. The ten terminal measured-current medians happen to equal their command labels in this record, so the numerical result is nearly identical to the fixed-coordinate terminal-median cell, but it is not treated as a separately selected window/statistic sensitivity."
+  },
+  "timing_arithmetic": {
+    "ten_30_min_holds_h": 5.0,
+    "three_30_min_holds_h": 1.5,
+    "status": "scheduled_load_step_dwell_arithmetic_only",
+    "not_tested": [
+      "a three-hold schedule",
+      "an altered stabilization path",
+      "elapsed-time saving",
+      "operational or energy saving"
+    ]
+  },
+  "claim_ceiling": {
+    "permitted": "In the recorded ten-hold sequence, a post-hoc fixed-command three-anchor model reconstructed the seven omitted plateau summaries; three scheduled 30-min holds equal 1.5 h of dwell arithmetically.",
+    "prohibited": [
+      "measurement-repeatability gate",
+      "K=2 physical interpretation",
+      "K-frontier or no-improvement claim",
+      "validated shortened schedule",
+      "realized elapsed-time or energy saving"
+    ]
+  },
+  "provenance": {
+    "generator": "src/calibration/mc250_holdout_fidelity.py",
+    "outputs": {
+      "summary_json": "results/mc250_holdout_fidelity.json",
+      "plateau_audit_csv": "results/mc250_holdout_fidelity_plateaus.csv",
+      "grid_summary_csv": "results/mc250_holdout_extraction_grid.csv",
+      "residuals_csv": "results/mc250_holdout_extraction_residuals.csv",
+      "route_lock_json": "results/paper_ne/endpoint/mc250_timing_disposition.json",
+      "internal_validation_json": "results/paper_ne/endpoint/mc250_timing_validation.json",
+      "independent_validation_json": "results/paper_ne/endpoint/mc250_timing_adversarial_validation.json",
+      "si_table_tex": "results/paper_ne/supplementary/tables/Supplementary_Table_S14.tex",
+      "si_source_data_csv": "results/paper_ne/supplementary/source_data/SI_Table_S14_mc250_holdout_display.csv"
+    },
+    "retired_output": "results/mc250_holdout_fidelity_frontier.csv"
+  }
+}

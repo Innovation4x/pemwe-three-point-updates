@@ -1,0 +1,20 @@
+\begin{table}[!p]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{p{9mm}p{62mm}p{68mm}p{32mm}}
+\toprule
+\textbf{Tier} & \textbf{Definition} & \textbf{Registered role} & \textbf{Curves / groups /}\newline \textbf{sources / shared blocks} \\
+\midrule
+T1 & Primary development PEM (OEDI+UCT+CharlesU measured) & fixed analysis specification; retrospective; no confirmatory status; complete-enumeration sign-flip sensitivity under hypothetical group-level sign invariance & 23 / 18 / 3 / 2 \\ \addlinespace[2pt]
+T2 & Additional stack/\hspace{0pt}cross-condition PEM (NREL\_\hspace{0pt}MC250) & conditional sensitivity & 1 / 1 / 1 / 1 \\ \addlinespace[2pt]
+T3 & Post-selection external PEM (Brundiers+Krammer+Tan) & retrospective robustness (post-selection) & 12 / 12 / 3 / 3 \\ \addlinespace[2pt]
+T4 & Laboratory semi-synthetic dynamic-profile PEM (FZJ\_\hspace{0pt}wind PEM cells) & descriptive; separate stratum & 4 / 4 / 1 / 1 \\ \addlinespace[2pt]
+T4b & Laboratory semi-synthetic dynamic-profile AWE (FZJ\_\hspace{0pt}wind AWE) & excluded from PEM pools & 1 / 1 / 1 / 1 \\ \addlinespace[2pt]
+T5 & Broad supporting pool (all measured/\hspace{0pt}laboratory-profile electrolyzer groups) & post-hoc mixed-electrolyzer supporting analysis using the fixed OEDI source fit & 40 / 40 / 7 / 7 (T5-alkaline rows) \\ \addlinespace[2pt]
+T6 & Digitized /\hspace{0pt} PEMFC /\hspace{0pt} SI datasets & external descriptive or SI exploratory & 66 / 66 / 8 / 8 \\ \addlinespace[2pt]\bottomrule
+\end{tabular}
+\caption[Evidence tiers and experimental-unit hierarchy summary]{Evidence tiers and experimental-unit hierarchy summary. Registered tier definitions and roles (registries/evidence\_tier\_registry.csv) with the recorded counts of the fixed 147-record unit hierarchy (Supplementary Data 1 carries the full curve-level table). Counts are curves / configuration groups / sources / conservative shared-provenance sensitivity blocks within the hierarchy rows carrying each tier label; the blocks are not physical-facility counts or known dependence units; the registry tier T5 spans the broad mixed pool whose alkaline records are labelled T5-alkaline in the hierarchy. For T1, complete-enumeration sign-flip values are sensitivity calculations under hypothetical group-level sign invariance, not exact inference; \texttt{physical\_unit\_status} is unresolved for every record, so none of these counts is an independent physical-cell count. The T5 expectation row of the registry (76 groups / 15 sources) refers to the assembled broad pool including PEM strata; no tier is pooled across chemistry except the explicitly registered broad stratum. Analysis-stratum group counts (Supplementary Table S4) are defined over regime-eligible configuration groups and therefore differ from raw label counts: the $K{=}3$ alkaline stratum (40 groups / 8 sources) includes the T4b laboratory dynamic-profile AWE record and excludes the commercial 48-cell group that lacks distinct anchors (Supplementary Table S3).}
+\label{tab:si-tiers}
+\end{table}

@@ -1,0 +1,978 @@
+{
+  "purpose": "two-tier identifiability: exact Tafel-reduced structural null plus a metric/noise/window-conditional practical sub-sigma direction",
+  "home": "OEDI_8567",
+  "sigma_V_mV": 5.0,
+  "analysis_unit": "curve, nested in configuration group; aggregate summaries give each group equal weight",
+  "aggregate": {
+    "n_curves": 12,
+    "n_configuration_groups": 7,
+    "n_configs_legacy_curve_count": 12,
+    "median_eff_rank": 2,
+    "TIER1_structural": {
+      "median_null_dV_uV_eps1": 0.0,
+      "cos_null_min_over_all_scales": 1.0,
+      "max_sv4_over_all_scales": 3.73e-13,
+      "anode_reduction_err_uV_median": 0.0,
+      "note": "rank-1 deficit {E_rev0<->ln j0a} is exact in the Tafel-reduced anodic model; the full-asinh numerical check is indistinguishable from zero here because J/(2j0a) is of order 10^11 and above across the fitted records (minimum 1.1e+11)"
+    },
+    "TIER1b_reduction_decomposition_uV": {
+      "total_to_1lnJJ": 1366.5,
+      "anode_only": 0.0,
+      "cathode_alone": 1366.5,
+      "note": "the ~1.4 mV reduction residual is CATHODE asinh curvature (j0_c not high-field); the anodic Tafel reduction is numerically exact over this window"
+    },
+    "TIER2_practical": {
+      "median_sv3_over_sigma": 0.174,
+      "sv3_over_sigma_range_across_groups": [
+        0.167,
+        0.192
+      ],
+      "median_sv3_physical_alpha0p5_mV": 7.26,
+      "median_eff_rank_physical_alpha0p5": 3,
+      "note": "3rd direction ~0.17-0.19 sigma at the effective (railed) slope => rank 2; at textbook-reference alpha=0.5 the 3rd SV exceeds sigma => rank 3 (a local sensitivity, not asserted true IrOx kinetics)"
+    },
+    "conditioning": {
+      "design_cond_1lnJJ_well_conditioned": 7.8,
+      "note": "design cond ~9 is WELL-conditioned => NOT the cause of 3->2; the cause is 3rd scaled SV < sigma. The cond ~1e13 (l3_reparam) is the parameter-Jacobian cond = 1/eps from the exact null (circular), not independent evidence."
+    },
+    "B_identity": {
+      "null_ratio_anode_RT_over_aaF_V": 0.00609,
+      "identifiable_slope_anode_plus_cathode_V": 0.03652,
+      "note": "structural null uses anode RT/(aa F); the empirically identifiable ln J slope is RT/F (1/aa + 1/ac), cathode-dominated"
+    },
+    "dataset_independence_scope": {
+      "multiT_null_residual_uV": {
+        "0.5dex": 369.7,
+        "1.0dex": 739.4
+      },
+      "note": "the reduced-model null is exact only at fixed T; pressure does not enter its coefficient. Under multi-T, B=RT/(aa F) varies and the null becomes approximate."
+    }
+  },
+  "per_curve": [
+    {
+      "config": "Gravure, 20wt% IrO2, R120 :: replicate A",
+      "curve_id": "Gravure, 20wt% IrO2, R120 :: replicate A",
+      "curve_group": "Gravure, 20wt% IrO2, R120",
+      "T_K": 353.2,
+      "alpha_a_fit": 4.601,
+      "Jmin_over_2j0a": "5.0e+12",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.39e-13,
+        "ones": 1.45e-13,
+        "2x": 2.78e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.192,
+      "sv_scaled": [
+        0.21318,
+        0.07709,
+        0.00096,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00661,
+      "B_identifiable_slope_V": 0.03704,
+      "sv3_physical_alpha0p5_mV": 6.91,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 222.15
+    },
+    {
+      "config": "Gravure, 20wt% IrO2, R80 :: replicate A",
+      "curve_id": "Gravure, 20wt% IrO2, R80 :: replicate A",
+      "curve_group": "Gravure, 20wt% IrO2, R80",
+      "T_K": 353.1,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "3.7e+12",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.58e-13,
+        "ones": 1.64e-13,
+        "2x": 3.16e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.182,
+      "sv_scaled": [
+        0.27842,
+        0.09166,
+        0.00091,
+        0.0
+      ],
+      "red_total_uV": 1223.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1223.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.64,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 10.183568,
+      "identifiable_subspace_cond": 305.806
+    },
+    {
+      "config": "Gravure, 20wt% IrO2, R80 :: replicate B",
+      "curve_id": "Gravure, 20wt% IrO2, R80 :: replicate B",
+      "curve_group": "Gravure, 20wt% IrO2, R80",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "1.6e+12",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 8.66e-14,
+        "ones": 8.98e-14,
+        "2x": 1.73e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.167,
+      "sv_scaled": [
+        0.20794,
+        0.07656,
+        0.00083,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.16,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 249.53
+    },
+    {
+      "config": "Gravure, 30wt% IrO2, R80 :: replicate A",
+      "curve_id": "Gravure, 30wt% IrO2, R80 :: replicate A",
+      "curve_group": "Gravure, 30wt% IrO2, R80",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "6.7e+11",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.54e-13,
+        "ones": 1.59e-13,
+        "2x": 3.07e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.167,
+      "sv_scaled": [
+        0.18807,
+        0.04222,
+        0.00084,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.02,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 225.122
+    },
+    {
+      "config": "Gravure, 30wt% IrO2, R80 :: replicate B",
+      "curve_id": "Gravure, 30wt% IrO2, R80 :: replicate B",
+      "curve_group": "Gravure, 30wt% IrO2, R80",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "1.1e+11",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.37e-13,
+        "ones": 1.42e-13,
+        "2x": 2.74e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.168,
+      "sv_scaled": [
+        0.20648,
+        0.07639,
+        0.00084,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.84,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 245.498
+    },
+    {
+      "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+      "curve_id": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+      "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "8.3e+11",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 8.6e-14,
+        "ones": 8.92e-14,
+        "2x": 1.72e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.167,
+      "sv_scaled": [
+        0.20756,
+        0.07651,
+        0.00084,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.32,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 248.473
+    },
+    {
+      "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+      "curve_id": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+      "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "1.5e+12",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.28e-13,
+        "ones": 1.33e-13,
+        "2x": 2.56e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.167,
+      "sv_scaled": [
+        0.20788,
+        0.07655,
+        0.00083,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.18,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 249.371
+    },
+    {
+      "config": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+      "curve_id": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+      "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+      "T_K": 353.1,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "2.8e+12",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.87e-13,
+        "ones": 1.94e-13,
+        "2x": 3.73e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.182,
+      "sv_scaled": [
+        0.27823,
+        0.09162,
+        0.00091,
+        0.0
+      ],
+      "red_total_uV": 1223.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1223.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.71,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 10.183568,
+      "identifiable_subspace_cond": 305.256
+    },
+    {
+      "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+      "curve_id": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+      "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "3.8e+11",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.64e-13,
+        "ones": 1.71e-13,
+        "2x": 3.28e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.168,
+      "sv_scaled": [
+        0.20712,
+        0.07646,
+        0.00084,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.52,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 247.27
+    },
+    {
+      "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+      "curve_id": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+      "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "6.9e+11",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.04e-13,
+        "ones": 1.08e-13,
+        "2x": 2.08e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.167,
+      "sv_scaled": [
+        0.18808,
+        0.04223,
+        0.00084,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.01,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 225.16
+    },
+    {
+      "config": "Spray :: replicate A",
+      "curve_id": "Spray :: replicate A",
+      "curve_group": "Spray",
+      "T_K": 353.2,
+      "alpha_a_fit": 4.575,
+      "Jmin_over_2j0a": "5.0e+12",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.21e-13,
+        "ones": 1.27e-13,
+        "2x": 2.42e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.194,
+      "sv_scaled": [
+        0.21354,
+        0.07713,
+        0.00097,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00665,
+      "B_identifiable_slope_V": 0.03708,
+      "sv3_physical_alpha0p5_mV": 6.91,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 220.389
+    },
+    {
+      "config": "Spray :: replicate B",
+      "curve_id": "Spray :: replicate B",
+      "curve_group": "Spray",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "4.0e+12",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 7.01e-14,
+        "ones": 7.28e-14,
+        "2x": 1.4e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.166,
+      "sv_scaled": [
+        0.20847,
+        0.07662,
+        0.00083,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 6.95,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 251.005
+    }
+  ],
+  "per_group": [
+    {
+      "curve_group": "Gravure, 20wt% IrO2, R120",
+      "n_replicate_curves": 1,
+      "median_eff_rank": 2,
+      "median_eff_rank_physical_alpha0p5": 3,
+      "median_sv3_over_sigma": 0.192
+    },
+    {
+      "curve_group": "Gravure, 20wt% IrO2, R80",
+      "n_replicate_curves": 2,
+      "median_eff_rank": 2,
+      "median_eff_rank_physical_alpha0p5": 3,
+      "median_sv3_over_sigma": 0.1745
+    },
+    {
+      "curve_group": "Gravure, 30wt% IrO2, R80",
+      "n_replicate_curves": 2,
+      "median_eff_rank": 2,
+      "median_eff_rank_physical_alpha0p5": 3,
+      "median_sv3_over_sigma": 0.1675
+    },
+    {
+      "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+      "n_replicate_curves": 2,
+      "median_eff_rank": 2,
+      "median_eff_rank_physical_alpha0p5": 3,
+      "median_sv3_over_sigma": 0.167
+    },
+    {
+      "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+      "n_replicate_curves": 1,
+      "median_eff_rank": 2,
+      "median_eff_rank_physical_alpha0p5": 3,
+      "median_sv3_over_sigma": 0.182
+    },
+    {
+      "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+      "n_replicate_curves": 2,
+      "median_eff_rank": 2,
+      "median_eff_rank_physical_alpha0p5": 3,
+      "median_sv3_over_sigma": 0.1675
+    },
+    {
+      "curve_group": "Spray",
+      "n_replicate_curves": 2,
+      "median_eff_rank": 2,
+      "median_eff_rank_physical_alpha0p5": 3,
+      "median_sv3_over_sigma": 0.18
+    }
+  ],
+  "per_config": [
+    {
+      "config": "Gravure, 20wt% IrO2, R120 :: replicate A",
+      "curve_id": "Gravure, 20wt% IrO2, R120 :: replicate A",
+      "curve_group": "Gravure, 20wt% IrO2, R120",
+      "T_K": 353.2,
+      "alpha_a_fit": 4.601,
+      "Jmin_over_2j0a": "5.0e+12",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.39e-13,
+        "ones": 1.45e-13,
+        "2x": 2.78e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.192,
+      "sv_scaled": [
+        0.21318,
+        0.07709,
+        0.00096,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00661,
+      "B_identifiable_slope_V": 0.03704,
+      "sv3_physical_alpha0p5_mV": 6.91,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 222.15
+    },
+    {
+      "config": "Gravure, 20wt% IrO2, R80 :: replicate A",
+      "curve_id": "Gravure, 20wt% IrO2, R80 :: replicate A",
+      "curve_group": "Gravure, 20wt% IrO2, R80",
+      "T_K": 353.1,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "3.7e+12",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.58e-13,
+        "ones": 1.64e-13,
+        "2x": 3.16e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.182,
+      "sv_scaled": [
+        0.27842,
+        0.09166,
+        0.00091,
+        0.0
+      ],
+      "red_total_uV": 1223.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1223.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.64,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 10.183568,
+      "identifiable_subspace_cond": 305.806
+    },
+    {
+      "config": "Gravure, 20wt% IrO2, R80 :: replicate B",
+      "curve_id": "Gravure, 20wt% IrO2, R80 :: replicate B",
+      "curve_group": "Gravure, 20wt% IrO2, R80",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "1.6e+12",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 8.66e-14,
+        "ones": 8.98e-14,
+        "2x": 1.73e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.167,
+      "sv_scaled": [
+        0.20794,
+        0.07656,
+        0.00083,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.16,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 249.53
+    },
+    {
+      "config": "Gravure, 30wt% IrO2, R80 :: replicate A",
+      "curve_id": "Gravure, 30wt% IrO2, R80 :: replicate A",
+      "curve_group": "Gravure, 30wt% IrO2, R80",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "6.7e+11",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.54e-13,
+        "ones": 1.59e-13,
+        "2x": 3.07e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.167,
+      "sv_scaled": [
+        0.18807,
+        0.04222,
+        0.00084,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.02,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 225.122
+    },
+    {
+      "config": "Gravure, 30wt% IrO2, R80 :: replicate B",
+      "curve_id": "Gravure, 30wt% IrO2, R80 :: replicate B",
+      "curve_group": "Gravure, 30wt% IrO2, R80",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "1.1e+11",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.37e-13,
+        "ones": 1.42e-13,
+        "2x": 2.74e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.168,
+      "sv_scaled": [
+        0.20648,
+        0.07639,
+        0.00084,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.84,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 245.498
+    },
+    {
+      "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+      "curve_id": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+      "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "8.3e+11",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 8.6e-14,
+        "ones": 8.92e-14,
+        "2x": 1.72e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.167,
+      "sv_scaled": [
+        0.20756,
+        0.07651,
+        0.00084,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.32,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 248.473
+    },
+    {
+      "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+      "curve_id": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+      "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "1.5e+12",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.28e-13,
+        "ones": 1.33e-13,
+        "2x": 2.56e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.167,
+      "sv_scaled": [
+        0.20788,
+        0.07655,
+        0.00083,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.18,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 249.371
+    },
+    {
+      "config": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+      "curve_id": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+      "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+      "T_K": 353.1,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "2.8e+12",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.87e-13,
+        "ones": 1.94e-13,
+        "2x": 3.73e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.182,
+      "sv_scaled": [
+        0.27823,
+        0.09162,
+        0.00091,
+        0.0
+      ],
+      "red_total_uV": 1223.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1223.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.71,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 10.183568,
+      "identifiable_subspace_cond": 305.256
+    },
+    {
+      "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+      "curve_id": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+      "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "3.8e+11",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.64e-13,
+        "ones": 1.71e-13,
+        "2x": 3.28e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.168,
+      "sv_scaled": [
+        0.20712,
+        0.07646,
+        0.00084,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.52,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 247.27
+    },
+    {
+      "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+      "curve_id": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+      "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "6.9e+11",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.04e-13,
+        "ones": 1.08e-13,
+        "2x": 2.08e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.167,
+      "sv_scaled": [
+        0.18808,
+        0.04223,
+        0.00084,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 7.01,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 225.16
+    },
+    {
+      "config": "Spray :: replicate A",
+      "curve_id": "Spray :: replicate A",
+      "curve_group": "Spray",
+      "T_K": 353.2,
+      "alpha_a_fit": 4.575,
+      "Jmin_over_2j0a": "5.0e+12",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 1.21e-13,
+        "ones": 1.27e-13,
+        "2x": 2.42e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.194,
+      "sv_scaled": [
+        0.21354,
+        0.07713,
+        0.00097,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00665,
+      "B_identifiable_slope_V": 0.03708,
+      "sv3_physical_alpha0p5_mV": 6.91,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 220.389
+    },
+    {
+      "config": "Spray :: replicate B",
+      "curve_id": "Spray :: replicate B",
+      "curve_group": "Spray",
+      "T_K": 353.2,
+      "alpha_a_fit": 5.0,
+      "Jmin_over_2j0a": "4.0e+12",
+      "null_dV_uV_eps1": 0.0,
+      "cos_null_by_scale": {
+        "default": 1.0,
+        "ones": 1.0,
+        "2x": 1.0
+      },
+      "sv4_by_scale": {
+        "default": 7.01e-14,
+        "ones": 7.28e-14,
+        "2x": 1.4e-13
+      },
+      "eff_rank": 2,
+      "sv3_over_sigma": 0.166,
+      "sv_scaled": [
+        0.20847,
+        0.07662,
+        0.00083,
+        0.0
+      ],
+      "red_total_uV": 1366.5,
+      "red_anode_uV": 0.0,
+      "red_cathode_uV": 1366.5,
+      "B_anode_null_ratio_V": 0.00609,
+      "B_identifiable_slope_V": 0.03652,
+      "sv3_physical_alpha0p5_mV": 6.95,
+      "eff_rank_physical_alpha0p5": 3,
+      "design_cond_1lnJJ": 7.813175,
+      "identifiable_subspace_cond": 251.005
+    }
+  ],
+  "adversarial_corrections_applied": [
+    "#2 3rd-dir ~0.17-0.19 sigma not 0.6",
+    "#3 B=anode+cathode vs null=anode-only",
+    "#4 0.8mV residual is cathode curvature not anode",
+    "#5 design cond~9 not 1e13(circular)",
+    "#6 dataset-indep only at fixed T",
+    "#7 rank-2 practical (reference alpha=0.5 -> rank 3)"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "current_attempt_maximum": 1,
+  "curve_id": "T23_PTC_NIWIROX",
+  "precode_lock_canonical_sha256": "d18fccf5cbb62faf1de8ece9b39d56cb24285d762c4549ec4a101d09aa3fc506",
+  "precode_lock_raw_sha256": "958c99eb0a183a9ea6d55aa41b0707cffa8f05bd97a5578ecf5775a48a1a474a",
+  "response_text_access_authorized": false,
+  "retry_authorized": false,
+  "schema": "t23-current-only-global-claim-v1",
+  "source_id": "T23",
+  "workbook_sha256": "4ce43430293d3d9bf93dc45195cf6c06f4cff34e80f16dab94a875e6162ce893"
+}

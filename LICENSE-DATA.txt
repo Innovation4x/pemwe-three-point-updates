@@ -1,0 +1,32 @@
+Creative Commons Attribution-NonCommercial 4.0 International
+(CC BY-NC 4.0)
+
+Canonical licence URL:
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Legal code:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode.en
+
+SPDX identifier: CC-BY-NC-4.0
+
+Licensed material:
+Author-created secondary and derived data, computed results, provenance
+metadata and package documentation identified in LICENSES.md for
+"Designing identifiable three-point updates for PEM water-electrolyser
+polarization models", version 1.0.0.
+
+Copyright 2026 Yong-Woon Kim, Sungtae Park, and Yung-Cheol Byun.
+
+The licensors make the licensed material available under the Creative Commons
+Attribution-NonCommercial 4.0 International Public License at the canonical
+URL above. The licence permits sharing and adaptation for NonCommercial
+purposes subject to its terms, including attribution and indication of
+changes. For attribution, identify the work and authors using CITATION.cff,
+include a link to the licence, and retain LICENSES.md and
+THIRD_PARTY_NOTICES.md.
+
+This grant applies only to rights held by the licensors. It does not relicense
+third-party measurements, published values, repository metadata or other
+upstream material. The precise file scope, mixed-rights rule and exclusions
+are stated in LICENSES.md. The canonical legal code above controls if this
+notice and the licence differ.

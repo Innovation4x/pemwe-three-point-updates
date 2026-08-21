@@ -1,0 +1,86 @@
+\begin{table}[!p]
+\centering
+\fontsize{6.4}{7.7}\selectfont
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{p{38mm}p{62mm}p{68mm}}
+\toprule
+\textbf{Joint element for fixed-$K$ same-curve reconstruction} & \textbf{Handling in prior strands} & \textbf{Handling in this study (location)} \\
+\midrule
+Fixed-$K$ admissibility law &
+Collinearity managed by parameter subset selection
+\cite{si:goshtasbi2020a,si:goshtasbi2020b}; Dittmar \emph{et al.} impose a
+physically motivated fixed Tafel slope to obtain stable, unique estimates
+\cite{si:dittmar2026}; J\"arvinen \emph{et al.} test fitting robustness on
+few-point curves \cite{si:jarvinen} &
+Free three-coefficient fit structurally inadmissible at $K=2$ in every
+placement; at $K\geq3$, the reduced coefficients
+$(A,B_{\mathrm{eff}},R_{\mathrm{eff}})$ are identified iff the design has
+rank three (Main Fig.~1c; \ref{sm:4}; Supplementary
+Note~\ref{snote:3}) \\ \addlinespace[2pt]
+Reduced-form non-identifiability of the physical decomposition &
+Collinearity reported empirically as fitting difficulty
+\cite{si:goshtasbi2020a}; sloppiness described spectrally
+\cite{si:gutenkunst2007,si:transtrum2010,si:raue2009} &
+One explicit structural-null direction of the reduced form
+(reversible-offset perturbation compensated through the anodic
+exchange-current coordinate) leaves reduced-form voltage unchanged at
+every current; further non-identifiability remains in the composite
+intercept and summed slopes (\ref{sm:4}) \\ \addlinespace[2pt]
+Response-blind ranking of same-curve anchor geometries &
+Classical exact and approximate I-/V-optimal design minimizes prediction
+variance on a declared support \cite{si:fedorov1972,si:atkinson1992}; the
+cited electrochemical applications principally select operating points and
+inputs by parameter-information criteria
+\cite{si:meiler2009,si:goshtasbi2020b,si:kravos2021,si:park2018} &
+Finite-support I-/V-optimal factor $G_{\mathrm{pred}}$ constructed from
+current coordinates alone; retrospective association with held-out error:
+group-equal mean within-curve Spearman $\rho=0.598$, positive in 17 of 17
+eligible groups; lowest quartile lower-error than full menu and highest
+quartile in all 17 groups (Main Fig.~3; \ref{sm:8}) \\ \addlinespace[2pt]
+Support-matched estimator comparison at identical fixed-$K$ anchors &
+Yan \emph{et al.} compare transfer and plain linear regression directly on
+synthetic and industrial operating data for a temporal state-of-health
+estimand \cite{si:yan2024}; fleet and curve-forecasting studies use their own
+temporal or cross-unit targets \cite{si:yan2025,si:woelke2025,si:woelke2026} &
+Ridge-residual update retained as the source-informed reference arm and
+compared with the free target-only fit on identical canonical anchors and
+held-out currents, paired within configuration group (Main Fig.~4;
+Supplementary Table~\ref{tab:si-estimators}; \ref{sm:7}) \\ \addlinespace[2pt]
+Typical error versus largest observed failure &
+Transfer and forecasting validations report fitting or prediction accuracy
+and stability for their stated temporal estimands
+\cite{si:yan2024,si:woelke2025} &
+Reported separately by construction: group medians 2.233 versus
+8.006~mV favour the free target-only fit; largest observed group error
+114.534 versus 48.4~mV favours ridge; preference varies by source; the
+sensitivity value is not read as equivalence (Main Fig.~4; Supplementary
+Note~\ref{snote:4}) \\ \addlinespace[2pt]
+Hierarchical aggregation, multiplicity and interval policy &
+Cell-level splits within one source \cite{si:severson2019}; blocked-CV
+and leakage principles
+\cite{si:kapoor2023,si:roberts2017,si:arlot2010,si:bates2024} &
+Curve $\rightarrow$ configuration group $\rightarrow$ population
+aggregation with source and shared-provenance strata; Holm adjustment
+within named families; sign-flip $P$ values as complete-enumeration
+sensitivity calculations under hypothetical group-level sign invariance;
+descriptive 2.5--97.5 percentile group-resampling intervals
+(\ref{sm:2}; \ref{sm:7}; \ref{sm:8}) \\ \addlinespace[2pt]
+Interpolation/extrapolation boundary on the prediction support &
+J\"arvinen \emph{et al.} test ranges missing low or high current
+\cite{si:jarvinen}; forecasting studies declare temporal rather than
+anchor-span horizons \cite{si:dittmar2026,si:woelke2025} &
+Measurement span includes the prediction region; interpolation and
+extrapolation are reported as separate regimes
+(Main Fig.~1b; \ref{sm:7}) \\ \addlinespace[2pt]
+Noise-scale honesty for resolvability claims &
+Spectra reported relative to model-internal scales
+\cite{si:goshtasbi2020a,si:gutenkunst2007} &
+Practical-rank staircase evaluated against the literature-reported 5-mV
+best-case intralaboratory reproducibility reference and disclosed as
+conditional on the fitted reference, scaling and observed window
+(Main Fig.~2; \ref{sm:5}) \\ \addlinespace[2pt]\bottomrule
+\end{tabular}
+\caption[Joint-element map for fixed-$K$ same-curve reconstruction]{Joint-element map for fixed-$K$ same-curve reconstruction. Rows distinguish the handling demonstrated in prior strands from the corresponding algebraic, design or evaluation element implemented in this study.}
+\label{tab:si-litreview-gaps}
+\end{table}

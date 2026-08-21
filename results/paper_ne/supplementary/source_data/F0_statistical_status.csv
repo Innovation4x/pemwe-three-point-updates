@@ -1,0 +1,4 @@
+scope_id,statistic,interpretation,assumption,claim_boundary
+F0,24 paired mean contrasts on the focal spanning-anchor splits,complete-enumeration sign-flip sensitivity calculation,hypothetical exchangeable group-level signs,"not exact inference, equivalence or a population ranking"
+C3,mean of 18 paired configuration-group median differences,paired-mean sensitivity value,hypothetical exchangeable group-level signs,group median and largest-group error remain descriptive
+C8,24 comparator-versus-reference paired mean contrasts,benchmark-bounded capacity sensitivity,hypothetical exchangeable group-level signs,"no universal winner, inferential ranking or equivalence"

@@ -1,0 +1,15 @@
+\begin{table}[!p]
+\centering
+\fontsize{6.2}{7.4}\selectfont
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{p{28mm}p{36mm}p{28mm}p{66mm}}
+\toprule
+\textbf{Layer / input} & \textbf{Quantity} & \textbf{Value} & \textbf{Assumptions / status} \\
+\midrule
+calculated from recorded samples & sample-count-equivalent full-record dwell & 18{,}000 samples / 5.0~h & $N/f_s$ at 1~Hz; first-to-last timestamp span = 17{,}999~s; boundary-response telemetry retained \\ \addlinespace[2pt]
+calculated dwell arithmetic & three-anchor dwell & 5{,}400 samples / 1.5~h & same three recorded holds; no separate transition/\hspace{0pt}stabilization overhead identified or quantified; no extra duration added; not a tested schedule or saving \\ \addlinespace[2pt]\bottomrule
+\end{tabular}
+\caption[Characterization-time ledger]{Characterization-time ledger. The record contains 18,000 samples at 1~Hz: $N/f_s=18{,}000$~s (5.0~h), while the first-to-last timestamp span is 17,999~s. The three selected holds contain 5,400 samples, giving 1.5~h of three-anchor dwell arithmetic. Boundary-response telemetry is retained, but a one-sample command boundary does not quantify physical transition or stabilization duration; no separate overhead was identified or quantified, and no extra duration was added. Neither 1.5~h nor the 3.5-h arithmetic difference is a tested elapsed-time saving or a basis for extrapolation across cells, stacks or fleets.}
+\label{tab:si-timing}
+\end{table}

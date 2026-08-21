@@ -1,0 +1,597 @@
+{
+  "purpose": "parameter-bound (transfer-coefficient) sensitivity of the Tier-2 noise-resolved effective rank; same fit/Jacobian/scaling/noise floor as verify_identifiability_theory.py, forcing alpha_a",
+  "home": "OEDI_8567",
+  "analysis_unit": "curves nested in configuration groups; headline counts use group-median sv3",
+  "n_curves": 12,
+  "n_configuration_groups": 7,
+  "sigma_V_mV": 5.0,
+  "fitted_alpha_a": {
+    "median": 5.0,
+    "min": 4.601,
+    "max": 5.0,
+    "note": "rails to the upper box bound (HI alpha_a = 5.0)"
+  },
+  "rank3_group_count_by_forced_alpha": {
+    "0.3": 7,
+    "0.5": 7,
+    "0.8": 3,
+    "1.0": 0,
+    "1.5": 0
+  },
+  "rank3_curve_count_by_forced_alpha": {
+    "0.3": 12,
+    "0.5": 12,
+    "0.8": 4,
+    "1.0": 0,
+    "1.5": 0
+  },
+  "group_median_sv3_mV_by_forced_alpha": {
+    "0.3": 11.26,
+    "0.5": 7.26,
+    "0.8": 5.0,
+    "1.0": 4.25,
+    "1.5": 3.27
+  },
+  "alpha0p5_log10j0a_minus10_rank3_group_count": 7,
+  "per_curve": [
+    {
+      "curve_id": "Gravure, 20wt% IrO2, R120 :: replicate A",
+      "curve_group": "Gravure, 20wt% IrO2, R120",
+      "fitted_alpha_a": 4.600866969296503,
+      "by_forced_alpha": {
+        "0.3": {
+          "eff_rank": 3,
+          "sv3_mV": 10.8558
+        },
+        "0.5": {
+          "eff_rank": 3,
+          "sv3_mV": 6.90729
+        },
+        "0.8": {
+          "eff_rank": 2,
+          "sv3_mV": 4.69058
+        },
+        "1.0": {
+          "eff_rank": 2,
+          "sv3_mV": 3.98217
+        },
+        "1.5": {
+          "eff_rank": 2,
+          "sv3_mV": 3.06292
+        }
+      },
+      "alpha0p5_log10j0a_minus10": {
+        "eff_rank": 3
+      }
+    },
+    {
+      "curve_id": "Gravure, 20wt% IrO2, R80 :: replicate A",
+      "curve_group": "Gravure, 20wt% IrO2, R80",
+      "fitted_alpha_a": 4.999999999999999,
+      "by_forced_alpha": {
+        "0.3": {
+          "eff_rank": 3,
+          "sv3_mV": 12.0231
+        },
+        "0.5": {
+          "eff_rank": 3,
+          "sv3_mV": 7.63518
+        },
+        "0.8": {
+          "eff_rank": 3,
+          "sv3_mV": 5.18098
+        },
+        "1.0": {
+          "eff_rank": 2,
+          "sv3_mV": 4.39737
+        },
+        "1.5": {
+          "eff_rank": 2,
+          "sv3_mV": 3.38013
+        }
+      },
+      "alpha0p5_log10j0a_minus10": {
+        "eff_rank": 3
+      }
+    },
+    {
+      "curve_id": "Gravure, 20wt% IrO2, R80 :: replicate B",
+      "curve_group": "Gravure, 20wt% IrO2, R80",
+      "fitted_alpha_a": 4.999999629782427,
+      "by_forced_alpha": {
+        "0.3": {
+          "eff_rank": 3,
+          "sv3_mV": 11.23713
+        },
+        "0.5": {
+          "eff_rank": 3,
+          "sv3_mV": 7.16123
+        },
+        "0.8": {
+          "eff_rank": 2,
+          "sv3_mV": 4.86371
+        },
+        "1.0": {
+          "eff_rank": 2,
+          "sv3_mV": 4.1275
+        },
+        "1.5": {
+          "eff_rank": 2,
+          "sv3_mV": 3.16721
+        }
+      },
+      "alpha0p5_log10j0a_minus10": {
+        "eff_rank": 3
+      }
+    },
+    {
+      "curve_id": "Gravure, 30wt% IrO2, R80 :: replicate A",
+      "curve_group": "Gravure, 30wt% IrO2, R80",
+      "fitted_alpha_a": 4.9999953889002375,
+      "by_forced_alpha": {
+        "0.3": {
+          "eff_rank": 3,
+          "sv3_mV": 10.26903
+        },
+        "0.5": {
+          "eff_rank": 3,
+          "sv3_mV": 7.01594
+        },
+        "0.8": {
+          "eff_rank": 2,
+          "sv3_mV": 4.89301
+        },
+        "1.0": {
+          "eff_rank": 2,
+          "sv3_mV": 4.17764
+        },
+        "1.5": {
+          "eff_rank": 2,
+          "sv3_mV": 3.22117
+        }
+      },
+      "alpha0p5_log10j0a_minus10": {
+        "eff_rank": 3
+      }
+    },
+    {
+      "curve_id": "Gravure, 30wt% IrO2, R80 :: replicate B",
+      "curve_group": "Gravure, 30wt% IrO2, R80",
+      "fitted_alpha_a": 4.999999999927722,
+      "by_forced_alpha": {
+        "0.3": {
+          "eff_rank": 3,
+          "sv3_mV": 12.24171
+        },
+        "0.5": {
+          "eff_rank": 3,
+          "sv3_mV": 7.8364
+        },
+        "0.8": {
+          "eff_rank": 3,
+          "sv3_mV": 5.32441
+        },
+        "1.0": {
+          "eff_rank": 2,
+          "sv3_mV": 4.51336
+        },
+        "1.5": {
+          "eff_rank": 2,
+          "sv3_mV": 3.44043
+        }
+      },
+      "alpha0p5_log10j0a_minus10": {
+        "eff_rank": 3
+      }
+    },
+    {
+      "curve_id": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+      "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+      "fitted_alpha_a": 4.999999999370121,
+      "by_forced_alpha": {
+        "0.3": {
+          "eff_rank": 3,
+          "sv3_mV": 11.47661
+        },
+        "0.5": {
+          "eff_rank": 3,
+          "sv3_mV": 7.32134
+        },
+        "0.8": {
+          "eff_rank": 2,
+          "sv3_mV": 4.97291
+        },
+        "1.0": {
+          "eff_rank": 2,
+          "sv3_mV": 4.21908
+        },
+        "1.5": {
+          "eff_rank": 2,
+          "sv3_mV": 3.23254
+        }
+      },
+      "alpha0p5_log10j0a_minus10": {
+        "eff_rank": 3
+      }
+    },
+    {
+      "curve_id": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+      "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+      "fitted_alpha_a": 4.999999999999999,
+      "by_forced_alpha": {
+        "0.3": {
+          "eff_rank": 3,
+          "sv3_mV": 11.27225
+        },
+        "0.5": {
+          "eff_rank": 3,
+          "sv3_mV": 7.18467
+        },
+        "0.8": {
+          "eff_rank": 2,
+          "sv3_mV": 4.8797
+        },
+        "1.0": {
+          "eff_rank": 2,
+          "sv3_mV": 4.14092
+        },
+        "1.5": {
+          "eff_rank": 2,
+          "sv3_mV": 3.1768
+        }
+      },
+      "alpha0p5_log10j0a_minus10": {
+        "eff_rank": 3
+      }
+    },
+    {
+      "curve_id": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+      "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+      "fitted_alpha_a": 4.999999999999999,
+      "by_forced_alpha": {
+        "0.3": {
+          "eff_rank": 3,
+          "sv3_mV": 12.13509
+        },
+        "0.5": {
+          "eff_rank": 3,
+          "sv3_mV": 7.70915
+        },
+        "0.8": {
+          "eff_rank": 3,
+          "sv3_mV": 5.23129
+        },
+        "1.0": {
+          "eff_rank": 2,
+          "sv3_mV": 4.43959
+        },
+        "1.5": {
+          "eff_rank": 2,
+          "sv3_mV": 3.41045
+        }
+      },
+      "alpha0p5_log10j0a_minus10": {
+        "eff_rank": 3
+      }
+    },
+    {
+      "curve_id": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+      "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+      "fitted_alpha_a": 4.999999989062246,
+      "by_forced_alpha": {
+        "0.3": {
+          "eff_rank": 3,
+          "sv3_mV": 11.76842
+        },
+        "0.5": {
+          "eff_rank": 3,
+          "sv3_mV": 7.51714
+        },
+        "0.8": {
+          "eff_rank": 3,
+          "sv3_mV": 5.1065
+        },
+        "1.0": {
+          "eff_rank": 2,
+          "sv3_mV": 4.33101
+        },
+        "1.5": {
+          "eff_rank": 2,
+          "sv3_mV": 3.31199
+        }
+      },
+      "alpha0p5_log10j0a_minus10": {
+        "eff_rank": 3
+      }
+    },
+    {
+      "curve_id": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+      "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+      "fitted_alpha_a": 4.999999961750478,
+      "by_forced_alpha": {
+        "0.3": {
+          "eff_rank": 3,
+          "sv3_mV": 10.26472
+        },
+        "0.5": {
+          "eff_rank": 3,
+          "sv3_mV": 7.01183
+        },
+        "0.8": {
+          "eff_rank": 2,
+          "sv3_mV": 4.88986
+        },
+        "1.0": {
+          "eff_rank": 2,
+          "sv3_mV": 4.17492
+        },
+        "1.5": {
+          "eff_rank": 2,
+          "sv3_mV": 3.21918
+        }
+      },
+      "alpha0p5_log10j0a_minus10": {
+        "eff_rank": 3
+      }
+    },
+    {
+      "curve_id": "Spray :: replicate A",
+      "curve_group": "Spray",
+      "fitted_alpha_a": 4.574943060343818,
+      "by_forced_alpha": {
+        "0.3": {
+          "eff_rank": 3,
+          "sv3_mV": 10.8558
+        },
+        "0.5": {
+          "eff_rank": 3,
+          "sv3_mV": 6.90729
+        },
+        "0.8": {
+          "eff_rank": 2,
+          "sv3_mV": 4.69058
+        },
+        "1.0": {
+          "eff_rank": 2,
+          "sv3_mV": 3.98217
+        },
+        "1.5": {
+          "eff_rank": 2,
+          "sv3_mV": 3.06292
+        }
+      },
+      "alpha0p5_log10j0a_minus10": {
+        "eff_rank": 3
+      }
+    },
+    {
+      "curve_id": "Spray :: replicate B",
+      "curve_group": "Spray",
+      "fitted_alpha_a": 4.999999999964388,
+      "by_forced_alpha": {
+        "0.3": {
+          "eff_rank": 3,
+          "sv3_mV": 10.92662
+        },
+        "0.5": {
+          "eff_rank": 3,
+          "sv3_mV": 6.95436
+        },
+        "0.8": {
+          "eff_rank": 2,
+          "sv3_mV": 4.72267
+        },
+        "1.0": {
+          "eff_rank": 2,
+          "sv3_mV": 4.00912
+        },
+        "1.5": {
+          "eff_rank": 2,
+          "sv3_mV": 3.08231
+        }
+      },
+      "alpha0p5_log10j0a_minus10": {
+        "eff_rank": 3
+      }
+    }
+  ],
+  "per_group": [
+    {
+      "curve_group": "Gravure, 20wt% IrO2, R120",
+      "n_replicate_curves": 1,
+      "fitted_alpha_a_group_median": 4.600866969296503,
+      "by_forced_alpha": {
+        "0.3": {
+          "sv3_mV_group_median": 10.8558,
+          "eff_rank": 3
+        },
+        "0.5": {
+          "sv3_mV_group_median": 6.90729,
+          "eff_rank": 3
+        },
+        "0.8": {
+          "sv3_mV_group_median": 4.69058,
+          "eff_rank": 2
+        },
+        "1.0": {
+          "sv3_mV_group_median": 3.98217,
+          "eff_rank": 2
+        },
+        "1.5": {
+          "sv3_mV_group_median": 3.06292,
+          "eff_rank": 2
+        }
+      },
+      "alpha0p5_log10j0a_minus10_eff_rank": 3
+    },
+    {
+      "curve_group": "Gravure, 20wt% IrO2, R80",
+      "n_replicate_curves": 2,
+      "fitted_alpha_a_group_median": 4.999999814891213,
+      "by_forced_alpha": {
+        "0.3": {
+          "sv3_mV_group_median": 11.63011,
+          "eff_rank": 3
+        },
+        "0.5": {
+          "sv3_mV_group_median": 7.3982,
+          "eff_rank": 3
+        },
+        "0.8": {
+          "sv3_mV_group_median": 5.02234,
+          "eff_rank": 3
+        },
+        "1.0": {
+          "sv3_mV_group_median": 4.26243,
+          "eff_rank": 2
+        },
+        "1.5": {
+          "sv3_mV_group_median": 3.27367,
+          "eff_rank": 2
+        }
+      },
+      "alpha0p5_log10j0a_minus10_eff_rank": 3
+    },
+    {
+      "curve_group": "Gravure, 30wt% IrO2, R80",
+      "n_replicate_curves": 2,
+      "fitted_alpha_a_group_median": 4.999997694413979,
+      "by_forced_alpha": {
+        "0.3": {
+          "sv3_mV_group_median": 11.25537,
+          "eff_rank": 3
+        },
+        "0.5": {
+          "sv3_mV_group_median": 7.42617,
+          "eff_rank": 3
+        },
+        "0.8": {
+          "sv3_mV_group_median": 5.10871,
+          "eff_rank": 3
+        },
+        "1.0": {
+          "sv3_mV_group_median": 4.3455,
+          "eff_rank": 2
+        },
+        "1.5": {
+          "sv3_mV_group_median": 3.3308,
+          "eff_rank": 2
+        }
+      },
+      "alpha0p5_log10j0a_minus10_eff_rank": 3
+    },
+    {
+      "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+      "n_replicate_curves": 2,
+      "fitted_alpha_a_group_median": 4.99999999968506,
+      "by_forced_alpha": {
+        "0.3": {
+          "sv3_mV_group_median": 11.37443,
+          "eff_rank": 3
+        },
+        "0.5": {
+          "sv3_mV_group_median": 7.253,
+          "eff_rank": 3
+        },
+        "0.8": {
+          "sv3_mV_group_median": 4.9263,
+          "eff_rank": 2
+        },
+        "1.0": {
+          "sv3_mV_group_median": 4.18,
+          "eff_rank": 2
+        },
+        "1.5": {
+          "sv3_mV_group_median": 3.20467,
+          "eff_rank": 2
+        }
+      },
+      "alpha0p5_log10j0a_minus10_eff_rank": 3
+    },
+    {
+      "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+      "n_replicate_curves": 1,
+      "fitted_alpha_a_group_median": 4.999999999999999,
+      "by_forced_alpha": {
+        "0.3": {
+          "sv3_mV_group_median": 12.13509,
+          "eff_rank": 3
+        },
+        "0.5": {
+          "sv3_mV_group_median": 7.70915,
+          "eff_rank": 3
+        },
+        "0.8": {
+          "sv3_mV_group_median": 5.23129,
+          "eff_rank": 3
+        },
+        "1.0": {
+          "sv3_mV_group_median": 4.43959,
+          "eff_rank": 2
+        },
+        "1.5": {
+          "sv3_mV_group_median": 3.41045,
+          "eff_rank": 2
+        }
+      },
+      "alpha0p5_log10j0a_minus10_eff_rank": 3
+    },
+    {
+      "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+      "n_replicate_curves": 2,
+      "fitted_alpha_a_group_median": 4.999999975406363,
+      "by_forced_alpha": {
+        "0.3": {
+          "sv3_mV_group_median": 11.01657,
+          "eff_rank": 3
+        },
+        "0.5": {
+          "sv3_mV_group_median": 7.26449,
+          "eff_rank": 3
+        },
+        "0.8": {
+          "sv3_mV_group_median": 4.99818,
+          "eff_rank": 2
+        },
+        "1.0": {
+          "sv3_mV_group_median": 4.25296,
+          "eff_rank": 2
+        },
+        "1.5": {
+          "sv3_mV_group_median": 3.26559,
+          "eff_rank": 2
+        }
+      },
+      "alpha0p5_log10j0a_minus10_eff_rank": 3
+    },
+    {
+      "curve_group": "Spray",
+      "n_replicate_curves": 2,
+      "fitted_alpha_a_group_median": 4.787471530154103,
+      "by_forced_alpha": {
+        "0.3": {
+          "sv3_mV_group_median": 10.89121,
+          "eff_rank": 3
+        },
+        "0.5": {
+          "sv3_mV_group_median": 6.93083,
+          "eff_rank": 3
+        },
+        "0.8": {
+          "sv3_mV_group_median": 4.70662,
+          "eff_rank": 2
+        },
+        "1.0": {
+          "sv3_mV_group_median": 3.99565,
+          "eff_rank": 2
+        },
+        "1.5": {
+          "sv3_mV_group_median": 3.07261,
+          "eff_rank": 2
+        }
+      },
+      "alpha0p5_log10j0a_minus10_eff_rank": 3
+    }
+  ],
+  "conclusion": "of 7 OEDI configuration groups, the third direction is noise-resolved (rank 3) in 7, 7, 3, 0 and 0 at forced alpha_a = 0.3, 0.5, 0.8, 1.0 and 1.5 (other fitted coordinates held fixed); rank three in most groups at 0.3 and 0.5; the 0.8 result is reported explicitly rather than generalized. Rank two holds in all 7 groups at 1.0 and 1.5, including the fitted railed slope near 5.0. The Tier-2 rank is thus jointly conditional on the fitted reference slope, the current window and the 5 mV noise floor; it is a local rank sensitivity to forced alpha_a, not a constrained refit."
+}

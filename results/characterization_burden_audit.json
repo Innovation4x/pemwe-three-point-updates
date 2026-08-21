@@ -1,0 +1,957 @@
+{
+  "purpose": "retrospective characterization-burden audit (existing records only) + protocol-based sensitivity; operational-relevance context for the few-shot regime, not an accuracy claim",
+  "point_count_audit": {
+    "CharlesU_2024": {
+      "n_configuration_groups": 4,
+      "n_curve_groups": 4,
+      "n_real_curves": 4,
+      "points_per_curve_mean": 12.5,
+      "points_per_curve_min": 5.0,
+      "points_per_curve_max": 15.0,
+      "k3_point_reduction_pct": 76.0,
+      "headline_weighting": "equal (source, curve_group) weight after taking the median point count over real replicate curves within each group",
+      "real_curve_detail": [
+        {
+          "config": "CharlesU_2024_Ir_TiC",
+          "curve_group": "CharlesU_2024_Ir_TiC",
+          "n_points": 15
+        },
+        {
+          "config": "CharlesU_2024_Ir_TiN",
+          "curve_group": "CharlesU_2024_Ir_TiN",
+          "n_points": 5
+        },
+        {
+          "config": "CharlesU_2024_Ir_TiO2",
+          "curve_group": "CharlesU_2024_Ir_TiO2",
+          "n_points": 15
+        },
+        {
+          "config": "CharlesU_2024_Ir_black",
+          "curve_group": "CharlesU_2024_Ir_black",
+          "n_points": 15
+        }
+      ],
+      "per_curve_group": [
+        {
+          "curve_group": "CharlesU_2024_Ir_TiC",
+          "n_real_curves": 1,
+          "median_points_per_real_curve": 15.0
+        },
+        {
+          "curve_group": "CharlesU_2024_Ir_TiN",
+          "n_real_curves": 1,
+          "median_points_per_real_curve": 5.0
+        },
+        {
+          "curve_group": "CharlesU_2024_Ir_TiO2",
+          "n_real_curves": 1,
+          "median_points_per_real_curve": 15.0
+        },
+        {
+          "curve_group": "CharlesU_2024_Ir_black",
+          "n_real_curves": 1,
+          "median_points_per_real_curve": 15.0
+        }
+      ]
+    },
+    "NREL_MC250": {
+      "n_configuration_groups": 1,
+      "n_curve_groups": 1,
+      "n_real_curves": 1,
+      "points_per_curve_mean": 10.0,
+      "points_per_curve_min": 10.0,
+      "points_per_curve_max": 10.0,
+      "k3_point_reduction_pct": 70.0,
+      "headline_weighting": "equal (source, curve_group) weight after taking the median point count over real replicate curves within each group",
+      "real_curve_detail": [
+        {
+          "config": "NREL_ARIES_MC250_2025_wind_characterization",
+          "curve_group": "NREL_ARIES_MC250_2025_wind_characterization",
+          "n_points": 10
+        }
+      ],
+      "per_curve_group": [
+        {
+          "curve_group": "NREL_ARIES_MC250_2025_wind_characterization",
+          "n_real_curves": 1,
+          "median_points_per_real_curve": 10.0
+        }
+      ]
+    },
+    "OEDI_8567": {
+      "n_configuration_groups": 7,
+      "n_curve_groups": 7,
+      "n_real_curves": 12,
+      "points_per_curve_mean": 12.1,
+      "points_per_curve_min": 11.0,
+      "points_per_curve_max": 16.0,
+      "k3_point_reduction_pct": 75.1,
+      "headline_weighting": "equal (source, curve_group) weight after taking the median point count over real replicate curves within each group",
+      "real_curve_detail": [
+        {
+          "config": "Gravure, 20wt% IrO2, R120 :: replicate A",
+          "curve_group": "Gravure, 20wt% IrO2, R120",
+          "n_points": 11
+        },
+        {
+          "config": "Gravure, 20wt% IrO2, R80 :: replicate A",
+          "curve_group": "Gravure, 20wt% IrO2, R80",
+          "n_points": 16
+        },
+        {
+          "config": "Gravure, 20wt% IrO2, R80 :: replicate B",
+          "curve_group": "Gravure, 20wt% IrO2, R80",
+          "n_points": 11
+        },
+        {
+          "config": "Gravure, 30wt% IrO2, R80 :: replicate A",
+          "curve_group": "Gravure, 30wt% IrO2, R80",
+          "n_points": 11
+        },
+        {
+          "config": "Gravure, 30wt% IrO2, R80 :: replicate B",
+          "curve_group": "Gravure, 30wt% IrO2, R80",
+          "n_points": 11
+        },
+        {
+          "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+          "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+          "n_points": 11
+        },
+        {
+          "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+          "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+          "n_points": 11
+        },
+        {
+          "config": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+          "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+          "n_points": 16
+        },
+        {
+          "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+          "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+          "n_points": 11
+        },
+        {
+          "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+          "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+          "n_points": 11
+        },
+        {
+          "config": "Spray :: replicate A",
+          "curve_group": "Spray",
+          "n_points": 11
+        },
+        {
+          "config": "Spray :: replicate B",
+          "curve_group": "Spray",
+          "n_points": 11
+        }
+      ],
+      "per_curve_group": [
+        {
+          "curve_group": "Gravure, 20wt% IrO2, R120",
+          "n_real_curves": 1,
+          "median_points_per_real_curve": 11.0
+        },
+        {
+          "curve_group": "Gravure, 20wt% IrO2, R80",
+          "n_real_curves": 2,
+          "median_points_per_real_curve": 13.5
+        },
+        {
+          "curve_group": "Gravure, 30wt% IrO2, R80",
+          "n_real_curves": 2,
+          "median_points_per_real_curve": 11.0
+        },
+        {
+          "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+          "n_real_curves": 2,
+          "median_points_per_real_curve": 11.0
+        },
+        {
+          "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+          "n_real_curves": 1,
+          "median_points_per_real_curve": 16.0
+        },
+        {
+          "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+          "n_real_curves": 2,
+          "median_points_per_real_curve": 11.0
+        },
+        {
+          "curve_group": "Spray",
+          "n_real_curves": 2,
+          "median_points_per_real_curve": 11.0
+        }
+      ]
+    },
+    "UCT_Prague_2024": {
+      "n_configuration_groups": 7,
+      "n_curve_groups": 7,
+      "n_real_curves": 7,
+      "points_per_curve_mean": 12.1,
+      "points_per_curve_min": 10.0,
+      "points_per_curve_max": 16.0,
+      "k3_point_reduction_pct": 75.3,
+      "headline_weighting": "equal (source, curve_group) weight after taking the median point count over real replicate curves within each group",
+      "real_curve_detail": [
+        {
+          "config": "UCT_Prague_2024_curve1",
+          "curve_group": "UCT_Prague_2024_curve1",
+          "n_points": 11
+        },
+        {
+          "config": "UCT_Prague_2024_curve2",
+          "curve_group": "UCT_Prague_2024_curve2",
+          "n_points": 11
+        },
+        {
+          "config": "UCT_Prague_2024_curve3",
+          "curve_group": "UCT_Prague_2024_curve3",
+          "n_points": 16
+        },
+        {
+          "config": "UCT_Prague_2024_curve4",
+          "curve_group": "UCT_Prague_2024_curve4",
+          "n_points": 10
+        },
+        {
+          "config": "UCT_Prague_2024_curve5",
+          "curve_group": "UCT_Prague_2024_curve5",
+          "n_points": 12
+        },
+        {
+          "config": "UCT_Prague_2024_curve6",
+          "curve_group": "UCT_Prague_2024_curve6",
+          "n_points": 12
+        },
+        {
+          "config": "UCT_Prague_2024_curve7",
+          "curve_group": "UCT_Prague_2024_curve7",
+          "n_points": 13
+        }
+      ],
+      "per_curve_group": [
+        {
+          "curve_group": "UCT_Prague_2024_curve1",
+          "n_real_curves": 1,
+          "median_points_per_real_curve": 11.0
+        },
+        {
+          "curve_group": "UCT_Prague_2024_curve2",
+          "n_real_curves": 1,
+          "median_points_per_real_curve": 11.0
+        },
+        {
+          "curve_group": "UCT_Prague_2024_curve3",
+          "n_real_curves": 1,
+          "median_points_per_real_curve": 16.0
+        },
+        {
+          "curve_group": "UCT_Prague_2024_curve4",
+          "n_real_curves": 1,
+          "median_points_per_real_curve": 10.0
+        },
+        {
+          "curve_group": "UCT_Prague_2024_curve5",
+          "n_real_curves": 1,
+          "median_points_per_real_curve": 12.0
+        },
+        {
+          "curve_group": "UCT_Prague_2024_curve6",
+          "n_real_curves": 1,
+          "median_points_per_real_curve": 12.0
+        },
+        {
+          "curve_group": "UCT_Prague_2024_curve7",
+          "n_real_curves": 1,
+          "median_points_per_real_curve": 13.0
+        }
+      ]
+    }
+  },
+  "mc250_timing_audit": {
+    "file": "data/external/aries_nrel_mc250/characterization_200.csv",
+    "sampling_Hz": 1.0,
+    "n_rows": 18000,
+    "n_load_steps": 10,
+    "current_steps_A": [
+      300.0,
+      600.0,
+      900.0,
+      1200.0,
+      1500.0,
+      1800.0,
+      2100.0,
+      2400.0,
+      2700.0,
+      3000.0
+    ],
+    "dwell_per_step_min": 30.0,
+    "total_duration_h": 5.0,
+    "k3_duration_h": 1.5,
+    "k2_duration_h": 1.0,
+    "k3_time_reduction_pct": 70.0,
+    "k2_time_reduction_pct": 80.0,
+    "setup_sensitivity": [
+      {
+        "setup_min": 0,
+        "k3_reduction_pct": 70.0,
+        "k2_reduction_pct": 80.0
+      },
+      {
+        "setup_min": 30,
+        "k3_reduction_pct": 63.6,
+        "k2_reduction_pct": 72.7
+      },
+      {
+        "setup_min": 60,
+        "k3_reduction_pct": 58.3,
+        "k2_reduction_pct": 66.7
+      },
+      {
+        "setup_min": 120,
+        "k3_reduction_pct": 50.0,
+        "k2_reduction_pct": 57.1
+      }
+    ]
+  },
+  "dwell_setup_sensitivity": {
+    "grid": [
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 10,
+        "setup_min": 0,
+        "k3_reduction_pct": 70.0
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 10,
+        "setup_min": 30,
+        "k3_reduction_pct": 10.0
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 10,
+        "setup_min": 60,
+        "k3_reduction_pct": 5.4
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 10,
+        "setup_min": 120,
+        "k3_reduction_pct": 2.8
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 12,
+        "setup_min": 0,
+        "k3_reduction_pct": 75.0
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 12,
+        "setup_min": 30,
+        "k3_reduction_pct": 12.5
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 12,
+        "setup_min": 60,
+        "k3_reduction_pct": 6.8
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 12,
+        "setup_min": 120,
+        "k3_reduction_pct": 3.6
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 15,
+        "setup_min": 0,
+        "k3_reduction_pct": 80.0
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 15,
+        "setup_min": 30,
+        "k3_reduction_pct": 16.0
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 15,
+        "setup_min": 60,
+        "k3_reduction_pct": 8.9
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 15,
+        "setup_min": 120,
+        "k3_reduction_pct": 4.7
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 20,
+        "setup_min": 0,
+        "k3_reduction_pct": 85.0
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 20,
+        "setup_min": 30,
+        "k3_reduction_pct": 21.3
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 20,
+        "setup_min": 60,
+        "k3_reduction_pct": 12.1
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 20,
+        "setup_min": 120,
+        "k3_reduction_pct": 6.5
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 35,
+        "setup_min": 0,
+        "k3_reduction_pct": 91.4
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 35,
+        "setup_min": 30,
+        "k3_reduction_pct": 33.7
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 35,
+        "setup_min": 60,
+        "k3_reduction_pct": 20.6
+      },
+      {
+        "dwell_min": 0.5,
+        "n_full_points": 35,
+        "setup_min": 120,
+        "k3_reduction_pct": 11.6
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 10,
+        "setup_min": 0,
+        "k3_reduction_pct": 70.0
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 10,
+        "setup_min": 30,
+        "k3_reduction_pct": 17.5
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 10,
+        "setup_min": 60,
+        "k3_reduction_pct": 10.0
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 10,
+        "setup_min": 120,
+        "k3_reduction_pct": 5.4
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 12,
+        "setup_min": 0,
+        "k3_reduction_pct": 75.0
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 12,
+        "setup_min": 30,
+        "k3_reduction_pct": 21.4
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 12,
+        "setup_min": 60,
+        "k3_reduction_pct": 12.5
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 12,
+        "setup_min": 120,
+        "k3_reduction_pct": 6.8
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 15,
+        "setup_min": 0,
+        "k3_reduction_pct": 80.0
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 15,
+        "setup_min": 30,
+        "k3_reduction_pct": 26.7
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 15,
+        "setup_min": 60,
+        "k3_reduction_pct": 16.0
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 15,
+        "setup_min": 120,
+        "k3_reduction_pct": 8.9
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 20,
+        "setup_min": 0,
+        "k3_reduction_pct": 85.0
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 20,
+        "setup_min": 30,
+        "k3_reduction_pct": 34.0
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 20,
+        "setup_min": 60,
+        "k3_reduction_pct": 21.3
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 20,
+        "setup_min": 120,
+        "k3_reduction_pct": 12.1
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 35,
+        "setup_min": 0,
+        "k3_reduction_pct": 91.4
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 35,
+        "setup_min": 30,
+        "k3_reduction_pct": 49.2
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 35,
+        "setup_min": 60,
+        "k3_reduction_pct": 33.7
+      },
+      {
+        "dwell_min": 1,
+        "n_full_points": 35,
+        "setup_min": 120,
+        "k3_reduction_pct": 20.6
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 10,
+        "setup_min": 0,
+        "k3_reduction_pct": 70.0
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 10,
+        "setup_min": 30,
+        "k3_reduction_pct": 43.8
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 10,
+        "setup_min": 60,
+        "k3_reduction_pct": 31.8
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 10,
+        "setup_min": 120,
+        "k3_reduction_pct": 20.6
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 12,
+        "setup_min": 0,
+        "k3_reduction_pct": 75.0
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 12,
+        "setup_min": 30,
+        "k3_reduction_pct": 50.0
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 12,
+        "setup_min": 60,
+        "k3_reduction_pct": 37.5
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 12,
+        "setup_min": 120,
+        "k3_reduction_pct": 25.0
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 15,
+        "setup_min": 0,
+        "k3_reduction_pct": 80.0
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 15,
+        "setup_min": 30,
+        "k3_reduction_pct": 57.1
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 15,
+        "setup_min": 60,
+        "k3_reduction_pct": 44.4
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 15,
+        "setup_min": 120,
+        "k3_reduction_pct": 30.8
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 20,
+        "setup_min": 0,
+        "k3_reduction_pct": 85.0
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 20,
+        "setup_min": 30,
+        "k3_reduction_pct": 65.4
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 20,
+        "setup_min": 60,
+        "k3_reduction_pct": 53.1
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 20,
+        "setup_min": 120,
+        "k3_reduction_pct": 38.6
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 35,
+        "setup_min": 0,
+        "k3_reduction_pct": 91.4
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 35,
+        "setup_min": 30,
+        "k3_reduction_pct": 78.0
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 35,
+        "setup_min": 60,
+        "k3_reduction_pct": 68.1
+      },
+      {
+        "dwell_min": 5,
+        "n_full_points": 35,
+        "setup_min": 120,
+        "k3_reduction_pct": 54.2
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 10,
+        "setup_min": 0,
+        "k3_reduction_pct": 70.0
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 10,
+        "setup_min": 30,
+        "k3_reduction_pct": 53.8
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 10,
+        "setup_min": 60,
+        "k3_reduction_pct": 43.8
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 10,
+        "setup_min": 120,
+        "k3_reduction_pct": 31.8
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 12,
+        "setup_min": 0,
+        "k3_reduction_pct": 75.0
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 12,
+        "setup_min": 30,
+        "k3_reduction_pct": 60.0
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 12,
+        "setup_min": 60,
+        "k3_reduction_pct": 50.0
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 12,
+        "setup_min": 120,
+        "k3_reduction_pct": 37.5
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 15,
+        "setup_min": 0,
+        "k3_reduction_pct": 80.0
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 15,
+        "setup_min": 30,
+        "k3_reduction_pct": 66.7
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 15,
+        "setup_min": 60,
+        "k3_reduction_pct": 57.1
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 15,
+        "setup_min": 120,
+        "k3_reduction_pct": 44.4
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 20,
+        "setup_min": 0,
+        "k3_reduction_pct": 85.0
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 20,
+        "setup_min": 30,
+        "k3_reduction_pct": 73.9
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 20,
+        "setup_min": 60,
+        "k3_reduction_pct": 65.4
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 20,
+        "setup_min": 120,
+        "k3_reduction_pct": 53.1
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 35,
+        "setup_min": 0,
+        "k3_reduction_pct": 91.4
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 35,
+        "setup_min": 30,
+        "k3_reduction_pct": 84.2
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 35,
+        "setup_min": 60,
+        "k3_reduction_pct": 78.0
+      },
+      {
+        "dwell_min": 10,
+        "n_full_points": 35,
+        "setup_min": 120,
+        "k3_reduction_pct": 68.1
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 10,
+        "setup_min": 0,
+        "k3_reduction_pct": 70.0
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 10,
+        "setup_min": 30,
+        "k3_reduction_pct": 63.6
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 10,
+        "setup_min": 60,
+        "k3_reduction_pct": 58.3
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 10,
+        "setup_min": 120,
+        "k3_reduction_pct": 50.0
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 12,
+        "setup_min": 0,
+        "k3_reduction_pct": 75.0
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 12,
+        "setup_min": 30,
+        "k3_reduction_pct": 69.2
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 12,
+        "setup_min": 60,
+        "k3_reduction_pct": 64.3
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 12,
+        "setup_min": 120,
+        "k3_reduction_pct": 56.2
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 15,
+        "setup_min": 0,
+        "k3_reduction_pct": 80.0
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 15,
+        "setup_min": 30,
+        "k3_reduction_pct": 75.0
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 15,
+        "setup_min": 60,
+        "k3_reduction_pct": 70.6
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 15,
+        "setup_min": 120,
+        "k3_reduction_pct": 63.2
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 20,
+        "setup_min": 0,
+        "k3_reduction_pct": 85.0
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 20,
+        "setup_min": 30,
+        "k3_reduction_pct": 81.0
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 20,
+        "setup_min": 60,
+        "k3_reduction_pct": 77.3
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 20,
+        "setup_min": 120,
+        "k3_reduction_pct": 70.8
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 35,
+        "setup_min": 0,
+        "k3_reduction_pct": 91.4
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 35,
+        "setup_min": 30,
+        "k3_reduction_pct": 88.9
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 35,
+        "setup_min": 60,
+        "k3_reduction_pct": 86.5
+      },
+      {
+        "dwell_min": 30,
+        "n_full_points": 35,
+        "setup_min": 120,
+        "k3_reduction_pct": 82.1
+      }
+    ],
+    "k3_reduction_range_pct": [
+      2.8,
+      91.4
+    ],
+    "note": "reduction = 1 - (setup + K*dwell)/(setup + N*dwell); K=3"
+  },
+  "charles_raw_elapsed_auxiliary": [
+    {
+      "file": "VZ2_023_021_UK_D_0040_v1.txt",
+      "technique": "Staircase Voltammetry",
+      "n_points": 1083,
+      "elapsed_h": 12.24
+    },
+    {
+      "file": "VZ2_023_021_UK_D_0041_v1.txt",
+      "technique": "Staircase Voltammetry",
+      "n_points": 1083,
+      "elapsed_h": 12.28
+    },
+    {
+      "file": "VZ2_023_021_UK_D_0042_v1.txt",
+      "technique": "Staircase Voltammetry",
+      "n_points": 1083,
+      "elapsed_h": 12.54
+    },
+    {
+      "file": "VZ2_023_021_UK_D_0043_v1.txt",
+      "technique": "Staircase Voltammetry",
+      "n_points": 1083,
+      "elapsed_h": 12.29
+    }
+  ]
+}

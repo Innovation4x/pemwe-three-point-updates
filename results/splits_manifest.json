@@ -1,0 +1,5351 @@
+[
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiC",
+  "curve_group": "CharlesU_2024_Ir_TiC",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 928477280,
+  "train_idx": [
+   0,
+   1,
+   14
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiC",
+  "curve_group": "CharlesU_2024_Ir_TiC",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 525650752,
+  "train_idx": [
+   2,
+   5,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiC",
+  "curve_group": "CharlesU_2024_Ir_TiC",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 1940000475,
+  "train_idx": [
+   8,
+   11,
+   12
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiC",
+  "curve_group": "CharlesU_2024_Ir_TiC",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1538485347,
+  "train_idx": [
+   4,
+   8,
+   13
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   9,
+   10,
+   11,
+   12,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiC",
+  "curve_group": "CharlesU_2024_Ir_TiC",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1757476232,
+  "train_idx": [
+   2,
+   6,
+   7
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiC",
+  "curve_group": "CharlesU_2024_Ir_TiC",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 1550699352,
+  "train_idx": [
+   3,
+   5,
+   11
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiC",
+  "curve_group": "CharlesU_2024_Ir_TiC",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 1845160911,
+  "train_idx": [
+   2,
+   3,
+   4
+  ],
+  "test_idx": [
+   0,
+   1,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiC",
+  "curve_group": "CharlesU_2024_Ir_TiC",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 721486856,
+  "train_idx": [
+   10,
+   11,
+   12
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiC",
+  "curve_group": "CharlesU_2024_Ir_TiC",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 1977278778,
+  "train_idx": [
+   2,
+   7,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   6,
+   8,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiN",
+  "curve_group": "CharlesU_2024_Ir_TiN",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 215459843,
+  "train_idx": [
+   0,
+   1,
+   4
+  ],
+  "test_idx": [
+   2,
+   3
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiN",
+  "curve_group": "CharlesU_2024_Ir_TiN",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 1880784923,
+  "train_idx": [
+   1,
+   3,
+   4
+  ],
+  "test_idx": [
+   0,
+   2
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiN",
+  "curve_group": "CharlesU_2024_Ir_TiN",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 1271838906,
+  "train_idx": [
+   1,
+   2,
+   4
+  ],
+  "test_idx": [
+   0,
+   3
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiN",
+  "curve_group": "CharlesU_2024_Ir_TiN",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1826593595,
+  "train_idx": [
+   2,
+   3,
+   4
+  ],
+  "test_idx": [
+   0,
+   1
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiN",
+  "curve_group": "CharlesU_2024_Ir_TiN",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1058407644,
+  "train_idx": [
+   0,
+   1,
+   3
+  ],
+  "test_idx": [
+   2,
+   4
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiN",
+  "curve_group": "CharlesU_2024_Ir_TiN",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 1177917959,
+  "train_idx": [
+   0,
+   1,
+   4
+  ],
+  "test_idx": [
+   2,
+   3
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiN",
+  "curve_group": "CharlesU_2024_Ir_TiN",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 301855179,
+  "train_idx": [
+   0,
+   2,
+   3
+  ],
+  "test_idx": [
+   1,
+   4
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiN",
+  "curve_group": "CharlesU_2024_Ir_TiN",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 1494108361,
+  "train_idx": [
+   0,
+   2,
+   4
+  ],
+  "test_idx": [
+   1,
+   3
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiN",
+  "curve_group": "CharlesU_2024_Ir_TiN",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 957300266,
+  "train_idx": [
+   0,
+   1,
+   2
+  ],
+  "test_idx": [
+   3,
+   4
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiO2",
+  "curve_group": "CharlesU_2024_Ir_TiO2",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 2066143942,
+  "train_idx": [
+   0,
+   1,
+   14
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiO2",
+  "curve_group": "CharlesU_2024_Ir_TiO2",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 197995660,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiO2",
+  "curve_group": "CharlesU_2024_Ir_TiO2",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 571052934,
+  "train_idx": [
+   6,
+   7,
+   11
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiO2",
+  "curve_group": "CharlesU_2024_Ir_TiO2",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 1308332206,
+  "train_idx": [
+   2,
+   7,
+   13
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiO2",
+  "curve_group": "CharlesU_2024_Ir_TiO2",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1248181447,
+  "train_idx": [
+   1,
+   2,
+   8
+  ],
+  "test_idx": [
+   0,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiO2",
+  "curve_group": "CharlesU_2024_Ir_TiO2",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 377255796,
+  "train_idx": [
+   0,
+   10,
+   13
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   12,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiO2",
+  "curve_group": "CharlesU_2024_Ir_TiO2",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 931571974,
+  "train_idx": [
+   2,
+   3,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiO2",
+  "curve_group": "CharlesU_2024_Ir_TiO2",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 393222377,
+  "train_idx": [
+   0,
+   1,
+   7
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiO2",
+  "curve_group": "CharlesU_2024_Ir_TiO2",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 1316742467,
+  "train_idx": [
+   1,
+   10,
+   13
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   12,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_TiO2",
+  "curve_group": "CharlesU_2024_Ir_TiO2",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 768262488,
+  "train_idx": [
+   3,
+   10,
+   13
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   12,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_black",
+  "curve_group": "CharlesU_2024_Ir_black",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 1995708535,
+  "train_idx": [
+   0,
+   1,
+   14
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_black",
+  "curve_group": "CharlesU_2024_Ir_black",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 1917139839,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_black",
+  "curve_group": "CharlesU_2024_Ir_black",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 335793569,
+  "train_idx": [
+   4,
+   11,
+   14
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_black",
+  "curve_group": "CharlesU_2024_Ir_black",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 983194049,
+  "train_idx": [
+   1,
+   11,
+   14
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_black",
+  "curve_group": "CharlesU_2024_Ir_black",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 621268581,
+  "train_idx": [
+   1,
+   3,
+   14
+  ],
+  "test_idx": [
+   0,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_black",
+  "curve_group": "CharlesU_2024_Ir_black",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1507980252,
+  "train_idx": [
+   3,
+   6,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   7,
+   8,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_black",
+  "curve_group": "CharlesU_2024_Ir_black",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 105120541,
+  "train_idx": [
+   0,
+   6,
+   12
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_black",
+  "curve_group": "CharlesU_2024_Ir_black",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 1201369656,
+  "train_idx": [
+   4,
+   5,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_black",
+  "curve_group": "CharlesU_2024_Ir_black",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 2127193792,
+  "train_idx": [
+   3,
+   10,
+   12
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "CharlesU_2024",
+  "config": "CharlesU_2024_Ir_black",
+  "curve_group": "CharlesU_2024_Ir_black",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 1106441779,
+  "train_idx": [
+   1,
+   2,
+   9
+  ],
+  "test_idx": [
+   0,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R120 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R120",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 1852508154,
+  "train_idx": [
+   0,
+   1,
+   10
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R120 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R120",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 561247435,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R120 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R120",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 494841437,
+  "train_idx": [
+   1,
+   3,
+   9
+  ],
+  "test_idx": [
+   0,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R120 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R120",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 123388047,
+  "train_idx": [
+   0,
+   3,
+   9
+  ],
+  "test_idx": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R120 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R120",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1826639683,
+  "train_idx": [
+   3,
+   4,
+   7
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   5,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R120 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R120",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1384360491,
+  "train_idx": [
+   1,
+   2,
+   6
+  ],
+  "test_idx": [
+   0,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R120 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R120",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 7003534,
+  "train_idx": [
+   1,
+   3,
+   7
+  ],
+  "test_idx": [
+   0,
+   2,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R120 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R120",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 595193242,
+  "train_idx": [
+   1,
+   3,
+   6
+  ],
+  "test_idx": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R120 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R120",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 806957365,
+  "train_idx": [
+   3,
+   7,
+   8
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R120 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R120",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 1866839947,
+  "train_idx": [
+   0,
+   5,
+   9
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 534326734,
+  "train_idx": [
+   0,
+   1,
+   15
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 1799222990,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 2040574125,
+  "train_idx": [
+   4,
+   5,
+   12
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 2043876550,
+  "train_idx": [
+   1,
+   4,
+   14
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1171803474,
+  "train_idx": [
+   4,
+   9,
+   14
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   10,
+   11,
+   12,
+   13,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 778148120,
+  "train_idx": [
+   6,
+   10,
+   13
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   11,
+   12,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 1723738763,
+  "train_idx": [
+   5,
+   6,
+   11
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 1457442612,
+  "train_idx": [
+   2,
+   3,
+   13
+  ],
+  "test_idx": [
+   0,
+   1,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 2015503423,
+  "train_idx": [
+   0,
+   8,
+   12
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10,
+   11,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 627775141,
+  "train_idx": [
+   0,
+   2,
+   5
+  ],
+  "test_idx": [
+   1,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 642604901,
+  "train_idx": [
+   0,
+   1,
+   10
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 574365545,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 2112683470,
+  "train_idx": [
+   0,
+   6,
+   8
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 1706366346,
+  "train_idx": [
+   2,
+   4,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   5,
+   6,
+   7,
+   8,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1588797018,
+  "train_idx": [
+   0,
+   9,
+   10
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1630988579,
+  "train_idx": [
+   5,
+   9,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 15512096,
+  "train_idx": [
+   1,
+   2,
+   7
+  ],
+  "test_idx": [
+   0,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 732786368,
+  "train_idx": [
+   1,
+   2,
+   4
+  ],
+  "test_idx": [
+   0,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 252455353,
+  "train_idx": [
+   0,
+   8,
+   9
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 20wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 20wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 1902374184,
+  "train_idx": [
+   0,
+   5,
+   7
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 1093085795,
+  "train_idx": [
+   0,
+   1,
+   10
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 1606303891,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 1798545322,
+  "train_idx": [
+   4,
+   8,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 53880372,
+  "train_idx": [
+   6,
+   8,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1127387639,
+  "train_idx": [
+   0,
+   1,
+   7
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 2045645671,
+  "train_idx": [
+   4,
+   5,
+   7
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 1118200122,
+  "train_idx": [
+   3,
+   8,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 1177744098,
+  "train_idx": [
+   0,
+   2,
+   3
+  ],
+  "test_idx": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 1507746467,
+  "train_idx": [
+   0,
+   3,
+   4
+  ],
+  "test_idx": [
+   1,
+   2,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate A",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 489221854,
+  "train_idx": [
+   0,
+   2,
+   9
+  ],
+  "test_idx": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 238776706,
+  "train_idx": [
+   0,
+   1,
+   10
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 1764401680,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 1813186471,
+  "train_idx": [
+   6,
+   7,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   8,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 854536494,
+  "train_idx": [
+   0,
+   1,
+   4
+  ],
+  "test_idx": [
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 565171091,
+  "train_idx": [
+   0,
+   3,
+   9
+  ],
+  "test_idx": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 65742206,
+  "train_idx": [
+   0,
+   1,
+   9
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 596689496,
+  "train_idx": [
+   1,
+   3,
+   7
+  ],
+  "test_idx": [
+   0,
+   2,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 1364215763,
+  "train_idx": [
+   0,
+   3,
+   5
+  ],
+  "test_idx": [
+   1,
+   2,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 542385874,
+  "train_idx": [
+   2,
+   8,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Gravure, 30wt% IrO2, R80 :: replicate B",
+  "curve_group": "Gravure, 30wt% IrO2, R80",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 1531385401,
+  "train_idx": [
+   1,
+   5,
+   7
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   4,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 1689590793,
+  "train_idx": [
+   0,
+   1,
+   10
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 1462020804,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 1072619037,
+  "train_idx": [
+   0,
+   3,
+   10
+  ],
+  "test_idx": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 1726071367,
+  "train_idx": [
+   2,
+   6,
+   8
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   7,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 2045606840,
+  "train_idx": [
+   1,
+   3,
+   7
+  ],
+  "test_idx": [
+   0,
+   2,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1129138624,
+  "train_idx": [
+   3,
+   5,
+   7
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 568947918,
+  "train_idx": [
+   7,
+   9,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 1739903287,
+  "train_idx": [
+   2,
+   4,
+   7
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 830858736,
+  "train_idx": [
+   1,
+   2,
+   5
+  ],
+  "test_idx": [
+   0,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 1086901332,
+  "train_idx": [
+   1,
+   7,
+   9
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 2046695713,
+  "train_idx": [
+   0,
+   1,
+   10
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 1420027416,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 1935027406,
+  "train_idx": [
+   2,
+   3,
+   6
+  ],
+  "test_idx": [
+   0,
+   1,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 2108899236,
+  "train_idx": [
+   4,
+   7,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 827839921,
+  "train_idx": [
+   4,
+   5,
+   7
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1806296500,
+  "train_idx": [
+   6,
+   9,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 1697954803,
+  "train_idx": [
+   3,
+   4,
+   7
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   5,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 1945470589,
+  "train_idx": [
+   1,
+   3,
+   6
+  ],
+  "test_idx": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 2089311055,
+  "train_idx": [
+   1,
+   2,
+   8
+  ],
+  "test_idx": [
+   0,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 820393525,
+  "train_idx": [
+   3,
+   9,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 699890443,
+  "train_idx": [
+   0,
+   1,
+   15
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 410237352,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 1410265232,
+  "train_idx": [
+   3,
+   8,
+   14
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10,
+   11,
+   12,
+   13,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 664914542,
+  "train_idx": [
+   6,
+   12,
+   15
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1524150001,
+  "train_idx": [
+   6,
+   8,
+   12
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   9,
+   10,
+   11,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1096958643,
+  "train_idx": [
+   4,
+   6,
+   12
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 245218646,
+  "train_idx": [
+   1,
+   11,
+   15
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 1035287134,
+  "train_idx": [
+   8,
+   11,
+   12
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 78990202,
+  "train_idx": [
+   5,
+   10,
+   12
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   11,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 2.6 mL min-1 :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 1371949048,
+  "train_idx": [
+   4,
+   7,
+   13
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 1844596753,
+  "train_idx": [
+   0,
+   1,
+   10
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 757959634,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 749990736,
+  "train_idx": [
+   0,
+   6,
+   10
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 58343642,
+  "train_idx": [
+   0,
+   5,
+   10
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1722614970,
+  "train_idx": [
+   0,
+   5,
+   9
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1682505790,
+  "train_idx": [
+   4,
+   6,
+   8
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   7,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 1509147428,
+  "train_idx": [
+   1,
+   5,
+   6
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   4,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 840378065,
+  "train_idx": [
+   4,
+   8,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 1690030538,
+  "train_idx": [
+   0,
+   6,
+   9
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 1113566079,
+  "train_idx": [
+   1,
+   2,
+   10
+  ],
+  "test_idx": [
+   0,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 1129029954,
+  "train_idx": [
+   0,
+   1,
+   10
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 1144700001,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 530093521,
+  "train_idx": [
+   0,
+   5,
+   9
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 280954518,
+  "train_idx": [
+   5,
+   8,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1467191074,
+  "train_idx": [
+   1,
+   5,
+   8
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   4,
+   6,
+   7,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1664417160,
+  "train_idx": [
+   1,
+   2,
+   10
+  ],
+  "test_idx": [
+   0,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 1419026625,
+  "train_idx": [
+   3,
+   4,
+   5
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 615345849,
+  "train_idx": [
+   4,
+   5,
+   7
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 466700327,
+  "train_idx": [
+   4,
+   8,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+  "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 1338373147,
+  "train_idx": [
+   4,
+   5,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate A",
+  "curve_group": "Spray",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 1844798911,
+  "train_idx": [
+   0,
+   1,
+   10
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate A",
+  "curve_group": "Spray",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 1855064731,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate A",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 1927422790,
+  "train_idx": [
+   3,
+   8,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate A",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 553922100,
+  "train_idx": [
+   2,
+   5,
+   7
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   4,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate A",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 827924193,
+  "train_idx": [
+   2,
+   7,
+   8
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate A",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 446942361,
+  "train_idx": [
+   3,
+   5,
+   7
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate A",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 1745318365,
+  "train_idx": [
+   0,
+   3,
+   5
+  ],
+  "test_idx": [
+   1,
+   2,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate A",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 456726896,
+  "train_idx": [
+   5,
+   7,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate A",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 1723500336,
+  "train_idx": [
+   2,
+   6,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate A",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 200579034,
+  "train_idx": [
+   0,
+   3,
+   8
+  ],
+  "test_idx": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate B",
+  "curve_group": "Spray",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 1227426513,
+  "train_idx": [
+   0,
+   1,
+   10
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate B",
+  "curve_group": "Spray",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 2070001497,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate B",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 1905492404,
+  "train_idx": [
+   0,
+   8,
+   10
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate B",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 745536632,
+  "train_idx": [
+   1,
+   4,
+   10
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate B",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 456165487,
+  "train_idx": [
+   0,
+   4,
+   7
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate B",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1255825168,
+  "train_idx": [
+   4,
+   5,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate B",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 119662278,
+  "train_idx": [
+   1,
+   4,
+   8
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   7,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate B",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 1528838640,
+  "train_idx": [
+   1,
+   7,
+   9
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate B",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 1640778886,
+  "train_idx": [
+   1,
+   2,
+   7
+  ],
+  "test_idx": [
+   0,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "OEDI_8567",
+  "config": "Spray :: replicate B",
+  "curve_group": "Spray",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 2061614099,
+  "train_idx": [
+   2,
+   3,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve1",
+  "curve_group": "UCT_Prague_2024_curve1",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 1570093052,
+  "train_idx": [
+   0,
+   1,
+   10
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve1",
+  "curve_group": "UCT_Prague_2024_curve1",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 674386593,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve1",
+  "curve_group": "UCT_Prague_2024_curve1",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 105584199,
+  "train_idx": [
+   0,
+   5,
+   8
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve1",
+  "curve_group": "UCT_Prague_2024_curve1",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 362499745,
+  "train_idx": [
+   0,
+   5,
+   7
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve1",
+  "curve_group": "UCT_Prague_2024_curve1",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1896404463,
+  "train_idx": [
+   0,
+   9,
+   10
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve1",
+  "curve_group": "UCT_Prague_2024_curve1",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1587009665,
+  "train_idx": [
+   4,
+   8,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve1",
+  "curve_group": "UCT_Prague_2024_curve1",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 1039310788,
+  "train_idx": [
+   1,
+   6,
+   10
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve1",
+  "curve_group": "UCT_Prague_2024_curve1",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 307767368,
+  "train_idx": [
+   1,
+   4,
+   6
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   5,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve1",
+  "curve_group": "UCT_Prague_2024_curve1",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 2028801130,
+  "train_idx": [
+   3,
+   9,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve1",
+  "curve_group": "UCT_Prague_2024_curve1",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 1714004136,
+  "train_idx": [
+   0,
+   6,
+   7
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve2",
+  "curve_group": "UCT_Prague_2024_curve2",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 661386436,
+  "train_idx": [
+   0,
+   1,
+   10
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve2",
+  "curve_group": "UCT_Prague_2024_curve2",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 551053722,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve2",
+  "curve_group": "UCT_Prague_2024_curve2",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 822700328,
+  "train_idx": [
+   2,
+   7,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve2",
+  "curve_group": "UCT_Prague_2024_curve2",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 1653721304,
+  "train_idx": [
+   6,
+   8,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve2",
+  "curve_group": "UCT_Prague_2024_curve2",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 866037020,
+  "train_idx": [
+   3,
+   6,
+   8
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   7,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve2",
+  "curve_group": "UCT_Prague_2024_curve2",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 2134262863,
+  "train_idx": [
+   4,
+   7,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve2",
+  "curve_group": "UCT_Prague_2024_curve2",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 2142542796,
+  "train_idx": [
+   1,
+   8,
+   9
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve2",
+  "curve_group": "UCT_Prague_2024_curve2",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 200671755,
+  "train_idx": [
+   0,
+   5,
+   6
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve2",
+  "curve_group": "UCT_Prague_2024_curve2",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 1737071147,
+  "train_idx": [
+   0,
+   3,
+   7
+  ],
+  "test_idx": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve2",
+  "curve_group": "UCT_Prague_2024_curve2",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 804316007,
+  "train_idx": [
+   3,
+   4,
+   8
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   5,
+   6,
+   7,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve3",
+  "curve_group": "UCT_Prague_2024_curve3",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 758316570,
+  "train_idx": [
+   0,
+   1,
+   15
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve3",
+  "curve_group": "UCT_Prague_2024_curve3",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 1589877689,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve3",
+  "curve_group": "UCT_Prague_2024_curve3",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 1256096752,
+  "train_idx": [
+   4,
+   7,
+   15
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve3",
+  "curve_group": "UCT_Prague_2024_curve3",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 1653387327,
+  "train_idx": [
+   6,
+   8,
+   12
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   9,
+   10,
+   11,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve3",
+  "curve_group": "UCT_Prague_2024_curve3",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1578655082,
+  "train_idx": [
+   8,
+   10,
+   11
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve3",
+  "curve_group": "UCT_Prague_2024_curve3",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 494870380,
+  "train_idx": [
+   7,
+   11,
+   13
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   12,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve3",
+  "curve_group": "UCT_Prague_2024_curve3",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 437052450,
+  "train_idx": [
+   6,
+   8,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   9,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve3",
+  "curve_group": "UCT_Prague_2024_curve3",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 212725593,
+  "train_idx": [
+   0,
+   7,
+   11
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve3",
+  "curve_group": "UCT_Prague_2024_curve3",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 1656926369,
+  "train_idx": [
+   2,
+   14,
+   15
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve3",
+  "curve_group": "UCT_Prague_2024_curve3",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 1757005506,
+  "train_idx": [
+   6,
+   10,
+   11
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve4",
+  "curve_group": "UCT_Prague_2024_curve4",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 303582505,
+  "train_idx": [
+   0,
+   1,
+   9
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve4",
+  "curve_group": "UCT_Prague_2024_curve4",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 1760742536,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve4",
+  "curve_group": "UCT_Prague_2024_curve4",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 550859075,
+  "train_idx": [
+   1,
+   2,
+   8
+  ],
+  "test_idx": [
+   0,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve4",
+  "curve_group": "UCT_Prague_2024_curve4",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 1978501011,
+  "train_idx": [
+   0,
+   5,
+   8
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve4",
+  "curve_group": "UCT_Prague_2024_curve4",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1816050803,
+  "train_idx": [
+   1,
+   7,
+   9
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve4",
+  "curve_group": "UCT_Prague_2024_curve4",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1069305982,
+  "train_idx": [
+   2,
+   7,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   6,
+   8
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve4",
+  "curve_group": "UCT_Prague_2024_curve4",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 867087282,
+  "train_idx": [
+   5,
+   6,
+   7
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve4",
+  "curve_group": "UCT_Prague_2024_curve4",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 1643287494,
+  "train_idx": [
+   3,
+   7,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   8
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve4",
+  "curve_group": "UCT_Prague_2024_curve4",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 436351949,
+  "train_idx": [
+   1,
+   4,
+   6
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   5,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve4",
+  "curve_group": "UCT_Prague_2024_curve4",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 987769553,
+  "train_idx": [
+   2,
+   4,
+   8
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   5,
+   6,
+   7,
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve5",
+  "curve_group": "UCT_Prague_2024_curve5",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 1535243045,
+  "train_idx": [
+   0,
+   1,
+   11
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve5",
+  "curve_group": "UCT_Prague_2024_curve5",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 711719898,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve5",
+  "curve_group": "UCT_Prague_2024_curve5",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 1413880076,
+  "train_idx": [
+   4,
+   5,
+   11
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve5",
+  "curve_group": "UCT_Prague_2024_curve5",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 554792993,
+  "train_idx": [
+   0,
+   6,
+   9
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   10,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve5",
+  "curve_group": "UCT_Prague_2024_curve5",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 890880380,
+  "train_idx": [
+   7,
+   8,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   10,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve5",
+  "curve_group": "UCT_Prague_2024_curve5",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1811970439,
+  "train_idx": [
+   2,
+   3,
+   8
+  ],
+  "test_idx": [
+   0,
+   1,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve5",
+  "curve_group": "UCT_Prague_2024_curve5",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 1913917647,
+  "train_idx": [
+   1,
+   4,
+   8
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   7,
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve5",
+  "curve_group": "UCT_Prague_2024_curve5",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 735179342,
+  "train_idx": [
+   0,
+   4,
+   10
+  ],
+  "test_idx": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve5",
+  "curve_group": "UCT_Prague_2024_curve5",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 1581507747,
+  "train_idx": [
+   5,
+   8,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   9,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve5",
+  "curve_group": "UCT_Prague_2024_curve5",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 1359171196,
+  "train_idx": [
+   3,
+   10,
+   11
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve6",
+  "curve_group": "UCT_Prague_2024_curve6",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 912910124,
+  "train_idx": [
+   0,
+   1,
+   11
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve6",
+  "curve_group": "UCT_Prague_2024_curve6",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 678192117,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve6",
+  "curve_group": "UCT_Prague_2024_curve6",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 1506756033,
+  "train_idx": [
+   3,
+   4,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve6",
+  "curve_group": "UCT_Prague_2024_curve6",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 1182705672,
+  "train_idx": [
+   6,
+   7,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   8,
+   10,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve6",
+  "curve_group": "UCT_Prague_2024_curve6",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1580736969,
+  "train_idx": [
+   8,
+   10,
+   11
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve6",
+  "curve_group": "UCT_Prague_2024_curve6",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1844696681,
+  "train_idx": [
+   4,
+   7,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   10,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve6",
+  "curve_group": "UCT_Prague_2024_curve6",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 1791519475,
+  "train_idx": [
+   1,
+   5,
+   7
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   4,
+   6,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve6",
+  "curve_group": "UCT_Prague_2024_curve6",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 1214406163,
+  "train_idx": [
+   1,
+   5,
+   11
+  ],
+  "test_idx": [
+   0,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve6",
+  "curve_group": "UCT_Prague_2024_curve6",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 395546080,
+  "train_idx": [
+   0,
+   2,
+   11
+  ],
+  "test_idx": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve6",
+  "curve_group": "UCT_Prague_2024_curve6",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 1935140952,
+  "train_idx": [
+   2,
+   4,
+   7
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve7",
+  "curve_group": "UCT_Prague_2024_curve7",
+  "regime": "anchor",
+  "rep": 0,
+  "seed": 996584742,
+  "train_idx": [
+   0,
+   1,
+   12
+  ],
+  "test_idx": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve7",
+  "curve_group": "UCT_Prague_2024_curve7",
+  "regime": "low2_only",
+  "rep": 0,
+  "seed": 1172193096,
+  "train_idx": [
+   0,
+   1
+  ],
+  "test_idx": [
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve7",
+  "curve_group": "UCT_Prague_2024_curve7",
+  "regime": "random_K3",
+  "rep": 0,
+  "seed": 588234974,
+  "train_idx": [
+   3,
+   5,
+   12
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve7",
+  "curve_group": "UCT_Prague_2024_curve7",
+  "regime": "random_K3",
+  "rep": 1,
+  "seed": 1101314499,
+  "train_idx": [
+   8,
+   9,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   11,
+   12
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve7",
+  "curve_group": "UCT_Prague_2024_curve7",
+  "regime": "random_K3",
+  "rep": 2,
+  "seed": 1872415435,
+  "train_idx": [
+   4,
+   9,
+   10
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   11,
+   12
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve7",
+  "curve_group": "UCT_Prague_2024_curve7",
+  "regime": "random_K3",
+  "rep": 3,
+  "seed": 1029828874,
+  "train_idx": [
+   1,
+   2,
+   7
+  ],
+  "test_idx": [
+   0,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve7",
+  "curve_group": "UCT_Prague_2024_curve7",
+  "regime": "random_K3",
+  "rep": 4,
+  "seed": 697032971,
+  "train_idx": [
+   7,
+   8,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve7",
+  "curve_group": "UCT_Prague_2024_curve7",
+  "regime": "random_K3",
+  "rep": 5,
+  "seed": 1361052921,
+  "train_idx": [
+   3,
+   7,
+   11
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   12
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve7",
+  "curve_group": "UCT_Prague_2024_curve7",
+  "regime": "random_K3",
+  "rep": 6,
+  "seed": 1197550094,
+  "train_idx": [
+   3,
+   7,
+   9
+  ],
+  "test_idx": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   8,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "system": "UCT_Prague_2024",
+  "config": "UCT_Prague_2024_curve7",
+  "curve_group": "UCT_Prague_2024_curve7",
+  "regime": "random_K3",
+  "rep": 7,
+  "seed": 1149563054,
+  "train_idx": [
+   2,
+   9,
+   12
+  ],
+  "test_idx": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   11
+  ]
+ }
+]

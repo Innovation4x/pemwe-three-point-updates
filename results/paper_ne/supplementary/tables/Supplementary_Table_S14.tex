@@ -1,0 +1,34 @@
+\begin{table}[!p]
+\centering
+\fontsize{6.2}{7.4}\selectfont
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.08}
+\textbf{a\quad Canonical fixed-command-current $K=3$ reconstruction}\par\vspace{2pt}
+\begin{tabular}{rrrrr}
+\toprule
+\textbf{Command (A)} & \textbf{Observed (Vdc)} & \textbf{Predicted (Vdc)} & \textbf{Residual (Vdc)} & \textbf{$|$Residual$|$ (Vdc)} \\
+\midrule
+900 & 342.703 & 342.648 & -0.055 & 0.055 \\
+1,200 & 352.603 & 352.449 & -0.155 & 0.155 \\
+1,500 & 362.159 & 362.020 & -0.139 & 0.139 \\
+1,800 & 371.551 & 371.445 & -0.105 & 0.105 \\
+2,100 & 380.703 & 380.771 & +0.068 & 0.068 \\
+2,400 & 389.999 & 390.022 & +0.024 & 0.024 \\
+2,700 & 399.273 & 399.218 & -0.055 & 0.055 \\
+\bottomrule
+\end{tabular}
+\par\vspace{7pt}
+\textbf{b\quad Fully enumerated extraction sensitivity}\par\vspace{2pt}
+\begin{tabular}{llrr}
+\toprule
+\textbf{Window} & \textbf{Statistic} & \textbf{RMSE (Vdc)} & \textbf{Maximum $|$error$|$ (Vdc)} \\
+\midrule
+Central trim 60 s & Mean & 0.097 & 0.155 \\
+Central trim 60 s & Median & 0.117 & 0.229 \\
+Final 300 rows & Mean & 0.200 & 0.312 \\
+Final 300 rows & Median & 0.286 & 0.446 \\
+\bottomrule
+\end{tabular}
+\caption[Post-hoc MC250 within-record reconstruction]{Post-hoc MC250 within-record reconstruction at fixed command-current coordinates. The authoritative native-stack record contains ten 30-min command holds. The canonical extraction is the arithmetic mean of the inclusive central window after 60~s is removed from both ends of each hold. A three-coefficient reduced Tafel--ohmic model fitted at 300, 600 and 3,000~A gives 0.097~Vdc RMSE over the same seven omitted command levels in panel a. Panel b reports the complete two-window by two-statistic post-hoc sensitivity grid; command current is the predictor in every cell. The record contains 18,000 samples at 1~Hz ($N/f_s=18{,}000$~s, or 5.0~h; first-to-last timestamp span, 17,999~s), and the three selected holds contain 5,400 samples (1.5~h of three-anchor dwell arithmetic). Boundary-response telemetry is retained, but no separate transition or stabilization allowance or criterion was defined or quantified. No three-hold schedule or elapsed-time saving was tested. Raw-sample variation within a hold is not an estimate of protocol repeatability and is not used as a gate.}
+\label{tab:si-mc250holdout}
+\end{table}

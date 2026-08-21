@@ -1,0 +1,18 @@
+\begin{table}[!p]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{p{34mm}p{66mm}p{72mm}}
+\toprule
+\textbf{Item} & \textbf{Finding} & \textbf{Counting rule} \\
+\midrule
+Schneider zip pairs & 5 bit-identical I--V archive members (42 records; 37 unique) & SHA-256 equality defines duplicates; only the 37 unique records enter curve counts \\ \addlinespace[2pt]
+FEKKSS vs wind-profile records & FZ-Juelich-linked provenance & shared provenance is disclosed; no independent physical-facility replication is inferred \\ \addlinespace[2pt]
+OEDI vs NREL MC250 & distinct data sources and shared-provenance blocks; both NREL-associated & no physical measurement-facility independence claim is made \\ \addlinespace[2pt]
+Huang 2025 & 1 publication /\hspace{0pt} 4 catalyst configurations & duplicate relationship to the 105-record eligibility inventory is unresolved; excluded from the analysed population \\ \addlinespace[2pt]
+Mendeley 29,160 rows & scenario-expanded evaluation rows & 721,439 scenario rows reduce to 1,080 distinct I--V points (4 cells x 9 cycles); scenario rows are not independent units \\ \addlinespace[2pt]\bottomrule
+\end{tabular}
+\caption[Duplicate-record and shared-provenance-overlap accounting]{Duplicate-record and shared-provenance-overlap accounting. Bit-identical Schneider archive members are deduplicated at load by SHA-256; the NREL-associated and FZ-J\"ulich provenance links are disclosed and never counted as independent physical-facility evidence; the Mendeley scenario-expanded row count is never reported as a raw sample size. This accounting explains why curve, configuration and source counts are reported per hierarchy level rather than as independent units. The 105-record ledger named in the Huang row is the measured-source eligibility inventory; the 147-record hierarchy is the analysis-unit registry used for the reported counts.}
+\label{tab:si-duplicates}
+\end{table}

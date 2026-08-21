@@ -1,0 +1,251 @@
+{
+  "assertions": {
+    "G_pred_range": [
+      0.869606308021611,
+      65.6513162893936
+    ],
+    "all_candidate_below_high_G_groups": 17,
+    "audit_RMSE_mV_range": [
+      0.165801344771982,
+      766.233666448373
+    ],
+    "audit_metric": "TO-Fit RMSE on the fixed complementary audit set; strictly positive",
+    "basis_invariance_threshold": 1e-10,
+    "candidate_design_rank": 3,
+    "candidate_designs": 1124,
+    "candidate_metric": "G_pred; strictly positive",
+    "candidate_rows_used_as_independent_inference_units": false,
+    "causal_placement_effect_claimed": false,
+    "complementary_fold_candidate_counts": {
+      "even_menu_odd_audit": 661,
+      "odd_menu_even_audit": 463
+    },
+    "complementary_folds_used_as_independent_inference_units": false,
+    "curve_positive_rho": 22,
+    "eligibility_rule": "both complementary folds require at least four candidate-menu currents, so more than one K3 candidate is available",
+    "eligible_configuration_groups": 17,
+    "eligible_curves": 22,
+    "exact_minimum_G_optimality_claimed": false,
+    "excluded_curve_count": 1,
+    "excluded_curve_points": 5,
+    "group_equal_mean_rho": 0.5981385714995258,
+    "group_median_RMSE_mV": {
+      "all_candidate": 1.18400620307817,
+      "high_G_quartile": 2.36691423564571,
+      "low_G_quartile": 1.05307688947952
+    },
+    "group_positive_rho": 17,
+    "inferential_stars_displayed": false,
+    "low_G_below_all_candidate_groups": 17,
+    "low_G_below_high_G_groups": 17,
+    "maximum_G_basis_invariance_relative_error": 2.79122443487901e-14,
+    "minimum_font_pt_observed": 5.0,
+    "paired_group_denominator": 17,
+    "panel_a_candidate_current_hollow": true,
+    "panel_a_classification_box_bounds_axes": [
+      0.69,
+      0.57,
+      0.3,
+      0.31
+    ],
+    "panel_a_classification_execution": "separate within curve-fold",
+    "panel_a_classifier_text": [
+      "enumerate every K=3 set from each menu",
+      "within-fold rank by Gpred",
+      "voltages not used"
+    ],
+    "panel_a_current_rank_bounds_axes": [
+      0.13,
+      0.59
+    ],
+    "panel_a_enclosing_frame": true,
+    "panel_a_fixed_current_facecolor": "#8C6BB1",
+    "panel_a_fixed_current_matches_OEDI_encoding": false,
+    "panel_a_flow_actual_outline_gap_axes": 0.058999999999999955,
+    "panel_a_flow_box_lefts_axes": [
+      0.02,
+      0.365,
+      0.71
+    ],
+    "panel_a_flow_box_patch_pad_axes": 0.008,
+    "panel_a_flow_box_width_axes": 0.27,
+    "panel_a_flow_connector_clearance_axes": 0.008,
+    "panel_a_flow_connector_count": 2,
+    "panel_a_flow_connector_direction": "left-to-right",
+    "panel_a_flow_connector_gids": [
+      "panel-a-flow-connector-1",
+      "panel-a-flow-connector-2"
+    ],
+    "panel_a_flow_connector_linewidth_pt": 0.65,
+    "panel_a_flow_connector_mutation_scale_pt": 7.0,
+    "panel_a_flow_connector_shaft_length_axes": 0.04299999999999993,
+    "panel_a_flow_equal_gap_axes": 0.07499999999999996,
+    "panel_a_flow_order": [
+      "ordered currents",
+      "Gpred strata",
+      "voltage scoring"
+    ],
+    "panel_a_fold_arrow_direction": "left-to-right",
+    "panel_a_fold_arrow_head_x_axes": 0.674,
+    "panel_a_fold_arrow_linewidth_pt": 0.7,
+    "panel_a_fold_arrow_mutation_scale_pt": 7.0,
+    "panel_a_fold_arrow_shaft_length_axes": 0.06400000000000006,
+    "panel_a_fold_arrow_tail_x_axes": 0.61,
+    "panel_a_fold_arrow_y_axes": [
+      0.79,
+      0.63
+    ],
+    "panel_a_fold_arrows_merge_before_classifier": false,
+    "panel_a_fold_merge_spine_rendered": false,
+    "panel_a_fold_order": [
+      "Fold 1: even-menu/odd-audit",
+      "Fold 2: odd-menu/even-audit"
+    ],
+    "panel_a_fold_row_y_axes": [
+      0.79,
+      0.63
+    ],
+    "panel_a_fold_specific_fixed_audit_support": true,
+    "panel_a_fold_to_classifier_arrow_count": 2,
+    "panel_a_fold_to_classifier_arrow_gids": [
+      "panel-a-fold-1-to-classifier",
+      "panel-a-fold-2-to-classifier"
+    ],
+    "panel_a_frame_bounds_axes": [
+      -0.055,
+      0.01,
+      1.09,
+      0.995
+    ],
+    "panel_a_frame_color": "#CACACA",
+    "panel_a_frame_linewidth_pt": 0.5,
+    "panel_a_frame_rounding_axes": 0.014,
+    "panel_a_joint_G_pred_ranking": false,
+    "panel_a_joint_candidate_pooling": false,
+    "panel_a_label_anchor_axes": [
+      -0.055,
+      1.025
+    ],
+    "panel_a_legend_anchor_axes": [
+      0.02,
+      0.565
+    ],
+    "panel_a_legend_labels": [
+      "candidate-menu current",
+      "fixed evaluation current"
+    ],
+    "panel_a_legend_owner": "panel a",
+    "panel_a_order_annotation": "increasing current rank",
+    "panel_a_order_guide_rendered": true,
+    "panel_a_shared_classification_rule": true,
+    "panel_d_annotation_block_count": 1,
+    "panel_d_combined_legend_anchor_axes": [
+      0.97,
+      0.025
+    ],
+    "panel_d_combined_legend_encodings": [
+      "group-equal mean",
+      "source-stratified descriptive interval",
+      "horizontal bars: source medians"
+    ],
+    "panel_d_combined_legend_gid": "panel-d-combined-legend",
+    "panel_d_combined_legend_location": "lower right",
+    "panel_d_individual_point_area_pt2": 11.0,
+    "panel_d_individual_point_edgewidth_pt": 0.35,
+    "panel_d_jitter_exceeds_median_bar_for_separation": true,
+    "panel_d_jitter_half_width_category": 0.22,
+    "panel_d_point_area_between_panels_b_and_c": true,
+    "panel_d_separate_top_annotation_removed": true,
+    "panel_d_source_median_half_width_category": 0.17,
+    "panel_d_source_median_linewidth_pt": 0.625,
+    "panel_d_summary_marker_unchanged": true,
+    "panel_grid_hspace": 0.26,
+    "panel_grid_wspace": 0.18,
+    "panel_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "panel_titles_rendered": false,
+    "prospective_guarantee_claimed": false,
+    "rank_trend_aggregation": "median within curve-fold fractional-G-rank bin, then median across curve-fold cells within source",
+    "rank_trend_points": 24,
+    "raw_candidates_retained": 1124,
+    "raw_outlier_display": "all retained; logarithmic axes and low-opacity marks",
+    "rho_interval_interpretation": "source-stratified configuration-group bootstrap; descriptive heterogeneity interval, not a new-source guarantee",
+    "rho_source_stratified_descriptive_interval_95": [
+      0.5302617915305723,
+      0.6616615786477834
+    ],
+    "right_column_panel_label_x_axes": -0.08,
+    "source_group_counts": {
+      "CharlesU_2024": 3,
+      "OEDI_8567": 7,
+      "UCT_Prague_2024": 7
+    },
+    "sources": 3
+  },
+  "canvas_mm": {
+    "height": 151.0,
+    "width": 183.0
+  },
+  "figure": "Figure3_fixed_support",
+  "generator": "results/paper_ne/figures/scripts/make_figure3_fixed_support.py",
+  "generator_sha256": "1d18a1abcaff758073cd7c954a31ac1ae69e65d1b31cccb13a538c22728756a8",
+  "inputs": [
+    {
+      "bytes": 39784,
+      "path": "results/fixed_support_design.json",
+      "sha256": "a0293e2fb6757a1fa2ba5cf780767578ead5288d672d1891f5789414e5dc60f1"
+    },
+    {
+      "bytes": 435856,
+      "path": "results/fixed_support_design_per_candidate.csv",
+      "sha256": "e3a119a1d2c66cb0bfab784a811e0908d25c7e93ac77283d0697c2a9f274553a"
+    },
+    {
+      "bytes": 15722,
+      "path": "results/fixed_support_design_per_curve.csv",
+      "sha256": "807e0414914eeedfbaec7e77a03032765aa52a0aef40c64880e9333b8acc1f45"
+    },
+    {
+      "bytes": 6157,
+      "path": "results/fixed_support_design_per_group.csv",
+      "sha256": "daa675e30efb93921f9dccc0ee360d5049042064f0d2f4d92d93d412d6fcd42e"
+    }
+  ],
+  "minimum_font_pt": 5.0,
+  "outputs": [
+    {
+      "bytes": 97406,
+      "format": "pdf",
+      "path": "results/paper_ne/figures/Figure3_fixed_support.pdf",
+      "sha256": "8425488961cfea030c3683471ee0e210a6d388fd8669eeaa6cb97d953e2a4e9f"
+    },
+    {
+      "bytes": 292762,
+      "format": "svg",
+      "path": "results/paper_ne/figures/Figure3_fixed_support.svg",
+      "sha256": "12732f083956eb0a0f7b4ccdc2ad954efda2a8bc8b36ae454452005af92736a0"
+    },
+    {
+      "bytes": 933873,
+      "format": "png",
+      "path": "results/paper_ne/figures/Figure3_fixed_support.png",
+      "sha256": "1dad433f1017de75ef1e75bd063e2144c4c4a9fd26e39665fb183a9493461fbc"
+    }
+  ],
+  "provenance_helper": "results/paper_ne/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "634b75f6cee5655b5925347e5068528ca63a1d8b681b9c3e52c7114e0c0b442f",
+  "shared_helper": "results/paper_ne/figures/scripts/figure_common.py",
+  "shared_helper_sha256": "dd8448c6478309d122898034696c5c1143bdd3b1277f4f4528576f71a179e292",
+  "source_data": "results/paper_ne/figures/source_data/Figure3_fixed_support_source_data.csv",
+  "source_data_sha256": "f9f26a05b98407db2b6792a20d19865bac2bc426fe7ac2c8e45d6b4f09e86998",
+  "vector_contract": {
+    "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
+    "editable_svg_text": true,
+    "svg_raster_image_nodes": 0,
+    "svg_text_nodes": 86
+  }
+}

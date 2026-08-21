@@ -1,0 +1,6 @@
+analysis,unit,rule,candidate,excluded,included,notes,affected_cells,unique_groups_excluded,excluded_group_ids
+broad regime pool,configuration group,measured/laboratory-profile electrolyzer groups,76,0,76,K=3 free fit: 75 eligible (48-cell group lacks distinct anchors),,,
+nested-K cohort (gate14c),curve,n_pts >= 12,81,17,64,81 electrolyzer curves -> 17 excluded (IDs in gate14_nested_k_summary.json cohort.attrition) -> 64 analysed; chemistry composition 25 PEM + 39 alkaline groups,,,
+nested-K cell-level finite exclusions,aggregate cell,design-rank / estimator status per cell,140,0,140,NO cell is dropped: 16 of 140 aggregate cells merely report n_groups_finite=63 because ONE duplicate-J group (listed) is non-finite in them; per-point status in gate14_nested_k_pointlevel.csv,16.0,1.0,AEL_AWE|xia_2023|commercial_AWE_48cell_40C
+n-sweep cohort (CONTEXT ONLY; separate estimand),curve,eligible at every K<=12 in the own-support n-sweep file,,,47,NOT a further attrition stage of the nested-K cohort; different support contract; never the point-count verdict,,,
+matched-support candidates (gate13b),candidate subset,candidate -> support-eligible(>=2 in-span-both) -> finite pairs,648/648/640 (K2/K3/K4),176/54/42,472/594/598,finite pair rows 2360/2962/2990 (gate13_attrition_flow.csv),,,

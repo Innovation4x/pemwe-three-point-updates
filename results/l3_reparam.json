@@ -1,0 +1,234 @@
+{
+  "purpose": "L3 identifiability-aware reparameterization + profile likelihood; separates the joint offset--intercept structural null from the non-flat alpha_a profile and checks the practical rank under the same locally pushed-forward physical perturbation metric.",
+  "prior": "one frozen all-OEDI source prior; in-home fits/sensitivity grids are diagnostic, not target-held-out",
+  "sigma_V": 0.005,
+  "T_ref_K": 353.15,
+  "n_curves": 23,
+  "n_configuration_groups": 18,
+  "params_original": [
+    "E_rev0",
+    "log10_j0a",
+    "alpha_a",
+    "R_contact"
+  ],
+  "params_natural": [
+    "E_rev0",
+    "log10_j0a",
+    "b_Tafel",
+    "R_contact"
+  ],
+  "local_perturbation_widths": {
+    "E_rev0": 0.05,
+    "log10_j0a": 1.0,
+    "alpha_a": 0.5,
+    "R_contact": 0.03
+  },
+  "diagnostic_refit_box": {
+    "E_rev0": [
+      1.15,
+      1.32
+    ],
+    "log10_j0a": [
+      -8.5,
+      -3.0
+    ],
+    "alpha_a": [
+      0.25,
+      5.0
+    ],
+    "R_contact": [
+      0.0,
+      0.4
+    ]
+  },
+  "diagnostic_profile_sweeps": {
+    "E_rev0": [
+      1.17,
+      1.3,
+      13
+    ],
+    "log10_j0a": [
+      -8.0,
+      -3.0,
+      13
+    ],
+    "alpha_a": [
+      0.3,
+      3.0,
+      13
+    ],
+    "R_contact": [
+      0.0,
+      0.3,
+      13
+    ]
+  },
+  "theta0_prior": {
+    "E_rev0": 1.32,
+    "log10_j0a": -13.68986,
+    "alpha_a": 5.0,
+    "R_contact": 0.01518
+  },
+  "b_Tafel_prior_Vdec": 0.014,
+  "A_reparam_invariance": {
+    "original_coords": {
+      "median_eff_rank": 2,
+      "eff_rank_dist": {
+        "2": 18
+      },
+      "median_cond": 27100000000000.0,
+      "n_configuration_groups": 18,
+      "n_curves": 23
+    },
+    "natural_coords": {
+      "median_eff_rank": 2,
+      "eff_rank_dist": {
+        "2": 18
+      },
+      "median_cond": 27100000000000.0,
+      "n_configuration_groups": 18,
+      "n_curves": 23
+    },
+    "note": "The alpha_a width is pushed through the local coordinate Jacobian before the comparison. Equality therefore checks the implementation under the same physical perturbation metric; it is not invariance to an arbitrary prior metric."
+  },
+  "C_effective_anchor": {
+    "n_home_configs": 7,
+    "n_home_configuration_groups": 7,
+    "n_home_curves": 12,
+    "median_free_RMSE_mV": 5.32,
+    "median_physical_RMSE_mV": 110.11,
+    "physical_penalty_mV": 104.78,
+    "median_free_alpha_a": 3.0115,
+    "median_physical_log10_j0a": -3.0,
+    "per_group": [
+      {
+        "curve_group": "Gravure, 20wt% IrO2, R120",
+        "free_rmse": 0.003839202778806254,
+        "phys_rmse": 0.07348553172273023,
+        "alpha_free": 2.701540515101964,
+        "logj0_phys": -3.000000001560897
+      },
+      {
+        "curve_group": "Gravure, 20wt% IrO2, R80",
+        "free_rmse": 0.005777544875619321,
+        "phys_rmse": 0.11336584162561597,
+        "alpha_free": 3.0115326556504733,
+        "logj0_phys": -3.000000000000023
+      },
+      {
+        "curve_group": "Gravure, 30wt% IrO2, R80",
+        "free_rmse": 0.005770978774418481,
+        "phys_rmse": 0.12178995187103275,
+        "alpha_free": 3.2895677770655127,
+        "logj0_phys": -3.0000000414737444
+      },
+      {
+        "curve_group": "Slot, 20wt% IrO2, 1.73 mL min-1",
+        "free_rmse": 0.0047619899141739044,
+        "phys_rmse": 0.10812017910238925,
+        "alpha_free": 3.091014991408811,
+        "logj0_phys": -3.0000000000000777
+      },
+      {
+        "curve_group": "Slot, 20wt% IrO2, 2.6 mL min-1",
+        "free_rmse": 0.005909243470691946,
+        "phys_rmse": 0.110106758578774,
+        "alpha_free": 3.002207857251059,
+        "logj0_phys": -3.0000000000000275
+      },
+      {
+        "curve_group": "Slot, 20wt% IrO2, 3.47 mL min-",
+        "free_rmse": 0.0053240344064777664,
+        "phys_rmse": 0.12702797955840503,
+        "alpha_free": 3.26765473854757,
+        "logj0_phys": -3.000000026706558
+      },
+      {
+        "curve_group": "Spray",
+        "free_rmse": 0.005212345765789206,
+        "phys_rmse": 0.08765429734716962,
+        "alpha_free": 2.822830562156477,
+        "logj0_phys": -3.0000000005896705
+      }
+    ],
+    "physical_Tafel_slope_mVdec": 140.1,
+    "physical_Tafel_slope_reference_T_K": 353.15,
+    "constraint_interpretation": "textbook symmetric single-step Butler--Volmer reference; not asserted to be the true multistep IrOx OER kinetics",
+    "verdict": "Imposing the textbook alpha_a/E_rev0 reference constraint inflates the home-curve refit RMSE and rails j0_a to the diagnostic box's upper bound, so that particular constraint does not reproduce the effective fit; this is not evidence that the one-parameter alpha_a profile is flat or that the constraint represents true kinetics. The EPB is used as an EFFECTIVE physics-structured anchor, and its individual fitted parameters are not interpreted. Within the tested current/noise window, interpretation is restricted to the practical 2-D coordinate (kinetic intercept + ohmic R)."
+  },
+  "B_profile_likelihood": {
+    "full_curve": {
+      "E_rev0": {
+        "n": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "frac_flat_nonident": 0.778,
+        "median_max_rise_mV": 3.58,
+        "median_band_frac": 1.0
+      },
+      "log10_j0a": {
+        "n": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "frac_flat_nonident": 0.056,
+        "median_max_rise_mV": 14.13,
+        "median_band_frac": 0.667
+      },
+      "alpha_a": {
+        "n": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "frac_flat_nonident": 0.0,
+        "median_max_rise_mV": 254.53,
+        "median_band_frac": 0.333
+      },
+      "R_contact": {
+        "n": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "frac_flat_nonident": 0.0,
+        "median_max_rise_mV": 240.03,
+        "median_band_frac": 0.0
+      }
+    },
+    "anchor_K3": {
+      "E_rev0": {
+        "n": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "frac_flat_nonident": 0.556,
+        "median_max_rise_mV": 3.77,
+        "median_band_frac": 1.0
+      },
+      "log10_j0a": {
+        "n": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "frac_flat_nonident": 0.056,
+        "median_max_rise_mV": 23.81,
+        "median_band_frac": 0.562
+      },
+      "alpha_a": {
+        "n": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "frac_flat_nonident": 0.0,
+        "median_max_rise_mV": 232.79,
+        "median_band_frac": 0.312
+      },
+      "R_contact": {
+        "n": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "frac_flat_nonident": 0.0,
+        "median_max_rise_mV": 375.63,
+        "median_band_frac": 0.0
+      }
+    },
+    "legend": {
+      "frac_flat_nonident": "fraction of configs where RMSE never rises past sigma_V over the declared diagnostic sweep => parameter practically non-identifiable",
+      "median_band_frac": "median fraction of the diagnostic sweep within rmse0 + sigma_V (1.0 => entirely flat / unconstrained)"
+    }
+  },
+  "interpretation": "The one-parameter profiles must be read separately from the joint null: E_rev0 is flat in most configurations, whereas alpha_a is not flat. The exact structural non-identifiability is the correlated offset--kinetic-intercept direction, not alpha_a alone. Conditional on the fitted effective slope, current window and noise floor, the robustly resolved directions are the Tafel-line intercept and ohmic R, matching the protocol's practical low-dimensional residual coordinate."
+}

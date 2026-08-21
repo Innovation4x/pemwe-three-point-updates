@@ -1,0 +1,42 @@
+{
+  "schema_version": "mc250-timing-validation-v1",
+  "status": "PASS",
+  "checks": {
+    "authoritative_input_hash": true,
+    "ten_holds": true,
+    "four_grid_cells": true,
+    "forty_plateau_records": true,
+    "twenty_eight_fixed_support_residuals": true,
+    "same_anchors_in_every_grid_cell": true,
+    "same_audit_support_in_every_grid_cell": true,
+    "canonical_raw_native_rmse": true,
+    "legacy_diagnostic_separately_labelled": true,
+    "legacy_value_not_in_si_table": true,
+    "no_repeatability_comparison_in_si_table": true,
+    "no_gate_pass_in_si_table": true,
+    "no_k_frontier_in_si_table": true,
+    "no_k2_physical_interpretation_in_si_table": true,
+    "no_shortened_schedule_validation_in_si_table": true,
+    "s14_generated_unconditionally": true,
+    "retired_frontier_absent": true
+  },
+  "failed_checks": [],
+  "numerical_receipt": {
+    "canonical_raw_native_fixed_command_rmse_Vdc": 0.09687794286096821,
+    "legacy_terminal_median_measured_current_rmse_Vdc": 0.28583410227072814,
+    "sensitivity_grid_rmse_Vdc": {
+      "central_trim60_mean": 0.09687794286096821,
+      "central_trim60_median": 0.11691734072537352,
+      "terminal_last300_mean": 0.1997659706263996,
+      "terminal_last300_median": 0.28583410217625
+    }
+  },
+  "artifact_sha256": {
+    "results/paper_ne/endpoint/mc250_timing_disposition.json": "b13cb88cf5ff0f19ffefac64e0b7f1d7c5e19f8d0da123aad71ca2fcd1795202",
+    "results/mc250_holdout_fidelity.json": "f1c16eb2285ed288aec87c47364a7c785b3fbdb043354ca0fa7662c5ec5325c0",
+    "results/mc250_holdout_fidelity_plateaus.csv": "f55f6528362e3d1231884920efcae4ec5a167f39fcfc6c38e91e42addef332f8",
+    "results/mc250_holdout_extraction_grid.csv": "894046eac0afecf1e64f8a41d4ed75191f40a7d88c636dfa1ac8f6fc50672cd7",
+    "results/mc250_holdout_extraction_residuals.csv": "811abea67963725a706f2cf2cd8dd737d3bc27e3bdc0e3197d51928c7fd08cf5"
+  },
+  "publication_artifact_binding": "The final formatted Supplementary Table S14 and its released Source Data are byte-bound by the independent adversarial validation after the publication-table builder runs."
+}

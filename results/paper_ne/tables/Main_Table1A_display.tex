@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{>{\raggedright\arraybackslash}p{31.0mm}>{\raggedright\arraybackslash}p{27.0mm}>{\raggedright\arraybackslash}p{37.0mm}>{\raggedright\arraybackslash}p{39.0mm}>{\raggedright\arraybackslash}p{38.0mm}}
+\toprule
+\textbf{Measurements (K; placement)} & \textbf{Scored region} & \textbf{Free update} & \textbf{Constraint or check} & \textbf{Evidence boundary} \\
+\midrule
+0; none & Whole curve & No target update & None & No target evidence for adaptation \\
+2; spanning & Within anchor span & Three-coefficient fit inadmissible & An explicit constraint is required & Target data alone do not validate beyond-span prediction \\
+3; spanning & Within anchor span & Three reduced coefficients (A, B\_eff, R\_eff) if design rank = 3 & Three distinct informative current levels & Algebraic identification is not empirical accuracy \\
+4; spanning & Within anchor span & Three reduced coefficients; overdetermined & First internal consistency check & Same rank-3 condition; no universal extrapolation claim \\
+2; low-current & High-current extrapolation & Three-coefficient fit inadmissible & Injected slope is not supported at high current & High-current direction is unidentified from two low-current points \\
+3-4; low-current & Fit in low-J window; score at high J & Rank-3 update within low-J window only & Extra point checks in-window consistency & Beyond-window direction remains unsupported by target data \\
+\bottomrule
+\end{tabular}
+\caption{Algebraic admissibility of sparse target updates.}
+\label{tab:main-admissibility}
+\par\vspace{2pt}\raggedright\footnotesize Rank-3 of the design matrix [1, log10(J/J\_ref), J], with J\_ref = 1 A cm\textasciicircum{}-2, identifies only the three reduced regression coefficients (composite intercept A, effective slope B\_eff and effective resistance R\_eff); it does not resolve their physical decomposition into reversible potential, exchange current, electrode-specific slopes or individual resistance components. Predictions beyond the observed target-current span are not validated by target data alone. Random-placement K=2-4 rows are retained in the complete regime analysis and Extended Data evidence ledger.
+\end{table*}

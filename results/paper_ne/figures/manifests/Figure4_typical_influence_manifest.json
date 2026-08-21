@@ -1,0 +1,262 @@
+{
+  "assertions": {
+    "all_group_holm_adjusted_p": 0.51412964,
+    "common_legend_anchor_figure": [
+      0.5,
+      0.075
+    ],
+    "evidence_tier": "T1 primary (23 curves/18 groups/3 sources/2 conservative shared-provenance sensitivity blocks)",
+    "interval_interpretation": "descriptive_group_resampling_interval_mV = 2.5-97.5 percentile of the paired MEAN effect under iid resampling of the 18 recorded configuration groups; conditional on those groups and NOT a population 95% CI (physical-unit independence is unresolved)",
+    "median_of_source_medians_mV": -4.96,
+    "minimum_font_pt_observed": 5.0,
+    "paired_configuration_groups": 18,
+    "paired_mean_descriptive_interval_mV": [
+      -19.15,
+      3.0
+    ],
+    "paired_mean_difference_mV": -9.1317,
+    "panel_a_all_oedi_markers_same_size": true,
+    "panel_a_collision_display_offsets_pt": {
+      "Gravure, 20wt% IrO2, R80": [
+        -2.0,
+        -2.0
+      ],
+      "Gravure, 30wt% IrO2, R80": [
+        2.0,
+        2.0
+      ]
+    },
+    "panel_a_collision_groups": [
+      "Gravure, 20wt% IrO2, R80",
+      "Gravure, 30wt% IrO2, R80"
+    ],
+    "panel_a_collision_numerical_coordinates_changed": false,
+    "panel_a_collision_offsets_are_display_only": true,
+    "panel_a_equality_label_anchor_axes": [
+      0.24,
+      0.24
+    ],
+    "panel_a_equality_label_boxed": true,
+    "panel_a_equality_label_rotation_deg": 0.0,
+    "panel_a_equality_line_label": "equal RMSE",
+    "panel_a_influential_annotation": "Ir/TiN; 114.5 mV (target-only)",
+    "panel_a_influential_marker_area_pt2": 18.0,
+    "panel_a_influential_ring_area_pt2": 64.0,
+    "panel_a_influential_text_anchor_axes": [
+      0.965,
+      0.6
+    ],
+    "panel_a_marker_bbox_minimum_clearance_pair": [
+      "Gravure, 30wt% IrO2, R80",
+      "Slot, 20wt% IrO2, 2.6 mL min-1"
+    ],
+    "panel_a_marker_bbox_minimum_clearance_pt": 0.8229884857112784,
+    "panel_a_marker_bbox_overlap_count": 0,
+    "panel_a_source_marker_area_pt2": {
+      "CharlesU_2024": 14.0,
+      "OEDI_8567": 7.5,
+      "UCT_Prague_2024": 9.5
+    },
+    "panel_a_source_marker_edgewidth_pt": {
+      "CharlesU_2024": 0.35,
+      "OEDI_8567": 0.25,
+      "UCT_Prague_2024": 0.25
+    },
+    "panel_a_uct_oedi_optically_matched": true,
+    "panel_a_ylabel_labelpad_pt": 4.0,
+    "panel_b_influential_annotation": "Ir/TiN influential case; delta RMSE +70.1 mV",
+    "panel_b_influential_encoding_matches_panel_a": true,
+    "panel_b_influential_text_offset_pt": [
+      -8.0,
+      -12.0
+    ],
+    "panel_b_influential_text_relpos": [
+      0.96,
+      1.0
+    ],
+    "panel_b_paired_mean_marker_color": "#171717",
+    "panel_b_paired_mean_marker_fill": "#FFFFFF",
+    "panel_b_paired_mean_matches_source_equal_encoding": false,
+    "panel_b_structural_separator_label": "paired mean below",
+    "panel_b_structural_separator_label_boxed": true,
+    "panel_b_structural_separator_rendered": true,
+    "panel_b_structural_separator_y": -0.52,
+    "panel_b_summary_anchor_axes": [
+      0.97,
+      0.105
+    ],
+    "panel_b_summary_fields": [
+      "paired mean",
+      "descriptive interval",
+      "14/18 direction",
+      "Holm-adjusted sensitivity P"
+    ],
+    "panel_b_summary_line_count": 4,
+    "panel_b_y_limits": [
+      -2.1,
+      18.8
+    ],
+    "panel_b_zero_reference_label": "zero difference",
+    "panel_b_zero_reference_label_boxed": true,
+    "panel_b_zero_reference_label_data_x": 0.0,
+    "panel_b_zero_reference_label_y_axes": 0.958,
+    "panel_b_zero_reference_linewidth_pt": 0.35,
+    "panel_c_floating_sign_note_rendered": false,
+    "panel_c_internal_label_dy": 0.13,
+    "panel_c_internal_label_x_axes": 0.025,
+    "panel_c_sign_definition_location": "x-axis label",
+    "panel_c_source_equal_annotation_boxed": true,
+    "panel_c_source_equal_annotation_on_reference": true,
+    "panel_c_source_equal_color": "#171717",
+    "panel_c_source_equal_label_y_axes": 0.105,
+    "panel_c_source_equal_line_extent_axes": [
+      0.0,
+      1.0
+    ],
+    "panel_c_source_equal_linewidth_pt": 0.65,
+    "panel_c_source_labels_inside_axes": true,
+    "panel_c_zero_reference_label": "zero difference",
+    "panel_c_zero_reference_label_boxed": true,
+    "panel_c_zero_reference_label_data_x": 0.0,
+    "panel_c_zero_reference_label_y_axes": 0.958,
+    "panel_c_zero_reference_linewidth_pt": 0.35,
+    "panel_grid_bounds_figure": [
+      0.072,
+      0.987,
+      0.925,
+      0.22
+    ],
+    "panel_grid_width_ratios": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "panel_grid_wspace": 0.18,
+    "panel_label_anchor_axes": [
+      0.0,
+      1.025
+    ],
+    "panel_label_horizontal_alignment": "left",
+    "panel_labels": [
+      "a",
+      "b",
+      "c"
+    ],
+    "panel_titles_rendered": false,
+    "physical_measurement_laboratory_count_reported": false,
+    "raw_recomputed_paired_mean_difference_mV": -9.131666666666668,
+    "raw_recomputed_source_median_differences_mV": {
+      "CharlesU_2024": 2.844,
+      "OEDI_8567": -4.955,
+      "UCT_Prague_2024": -30.883
+    },
+    "ridge_group_median_mV": 8.00575,
+    "robustness_location": "Extended Data: configuration-group deletion, source LOSO and shared-provenance-block deletion; physical measurement-laboratory LOO is not estimable",
+    "scoring_support": "held-out points of the same curve (per split)",
+    "shared_provenance_blocks": 2,
+    "source_equal_mean_of_source_medians_mV": -11.0,
+    "source_group_counts": {
+      "CharlesU_2024": 4,
+      "OEDI_8567": 7,
+      "UCT_Prague_2024": 7
+    },
+    "source_legend_marker_sizes_pt": {
+      "CharlesU_2024": 4.8,
+      "OEDI_8567": 3.7,
+      "UCT_Prague_2024": 4.2
+    },
+    "source_marker_styles": {
+      "CharlesU_2024": {
+        "color": "#009E73",
+        "label": "CharlesU",
+        "marker": "^"
+      },
+      "OEDI_8567": {
+        "color": "#E69F00",
+        "label": "OEDI",
+        "marker": "s"
+      },
+      "UCT_Prague_2024": {
+        "color": "#1769AA",
+        "label": "UCT Prague",
+        "marker": "o"
+      }
+    },
+    "target_only_group_median_mV": 2.2327500000000002,
+    "target_only_observed_maximum_mV": 114.534,
+    "win_count_target_only": 14,
+    "win_denominator": 18
+  },
+  "canvas_mm": {
+    "height": 108.0,
+    "width": 183.0
+  },
+  "figure": "Figure4_typical_influence",
+  "generator": "results/paper_ne/figures/scripts/make_figure4_typical_influence.py",
+  "generator_sha256": "35043fbfb012d3cf8590cd343b89833ef4229bb352ed5702b3321472d8279b10",
+  "inputs": [
+    {
+      "bytes": 4075,
+      "path": "analysis/primary_benchmark/fig4a_primary_distribution.csv",
+      "sha256": "ff4f0454bad3d7bb08a5dd9d4d9d1543a830a9f6bfff24afb7dfca51582cd07b"
+    },
+    {
+      "bytes": 8281,
+      "path": "analysis/primary_benchmark/fig4b_paired_diff.csv",
+      "sha256": "69b493531394e402ed6cdd4ea372c4c4d2530d8cc9510b3802ddf3dc68cc180c"
+    },
+    {
+      "bytes": 790,
+      "path": "analysis/primary_benchmark/fig4c_per_source.csv",
+      "sha256": "830e99706be864119953f311d0e52052302f6b3c0c420ef70b5691b8495b58d8"
+    },
+    {
+      "bytes": 101811,
+      "path": "analysis/cohort_registry/experimental_unit_registry.csv",
+      "sha256": "c1188a4c7762b3fc21288310d2297e92e13307cc355b41289683fc3a5b9fcbfb"
+    },
+    {
+      "bytes": 4931,
+      "path": "analysis/primary_benchmark/main_table_1B_confirmatory.csv",
+      "sha256": "a026e5a3bb9caeb5d5c0a1bd7aa09d5e412a95cc491278682757aa34c3b84596"
+    },
+    {
+      "bytes": 1208,
+      "path": "analysis/source_weighting/SI_table_S4_source_weighted.csv",
+      "sha256": "341257b8a44ee53752db35f50922a4b00618ad524d329bafc99c628adec0f8a8"
+    }
+  ],
+  "minimum_font_pt": 5.0,
+  "outputs": [
+    {
+      "bytes": 59193,
+      "format": "pdf",
+      "path": "results/paper_ne/figures/Figure4_typical_influence.pdf",
+      "sha256": "950fe787bb86762174f35f72b15129ff0228b2300ea4f3526aa91edf43ef632e"
+    },
+    {
+      "bytes": 74229,
+      "format": "svg",
+      "path": "results/paper_ne/figures/Figure4_typical_influence.svg",
+      "sha256": "7811bd4df3c3cf2ecef589bba9ea467c5e3c7215b6df5f5cb5dd8267fe8255dd"
+    },
+    {
+      "bytes": 342599,
+      "format": "png",
+      "path": "results/paper_ne/figures/Figure4_typical_influence.png",
+      "sha256": "4767f03fc952ea19d08d7c67441994d9a13179fd43366989e9808a67970ec2d3"
+    }
+  ],
+  "provenance_helper": "results/paper_ne/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "634b75f6cee5655b5925347e5068528ca63a1d8b681b9c3e52c7114e0c0b442f",
+  "shared_helper": "results/paper_ne/figures/scripts/figure_common.py",
+  "shared_helper_sha256": "dd8448c6478309d122898034696c5c1143bdd3b1277f4f4528576f71a179e292",
+  "source_data": "results/paper_ne/figures/source_data/Figure4_typical_influence_source_data.csv",
+  "source_data_sha256": "fc09fe6da09c972da65e0e48b4c05bac2a36ee34d7729947b12b4462b2ec7339",
+  "vector_contract": {
+    "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
+    "editable_svg_text": true,
+    "svg_raster_image_nodes": 0,
+    "svg_text_nodes": 53
+  }
+}

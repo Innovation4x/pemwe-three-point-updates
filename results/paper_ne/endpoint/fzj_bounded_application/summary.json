@@ -1,0 +1,1547 @@
+{
+  "schema_version": "fzj-bounded-application-summary-v1",
+  "contract_payload_sha256": "e309c0ad7fac3beffba4ed755ce83903f767fcfd2c17f33eab6def7d88a084ae",
+  "analysis_status": "technically_completed",
+  "scientific_scope": "bounded forward calculation on laboratory dynamic operation under a semi-synthetic wind-derived profile",
+  "interpretation": "Continuous recorded-support errors and calculated DC-energy biases are reported without a preservation/pass threshold. The four channels are not treated as independent population units.",
+  "metric_status_counts": {
+    "technically_completed": 40
+  },
+  "segmentation": {
+    "static_rows": 16731,
+    "dynamic_rows": 649822,
+    "static_median_positive_dt_s": 5.0,
+    "dynamic_median_positive_dt_s": 5.0,
+    "static_session_rows": [
+      1859,
+      1859,
+      1859,
+      1859,
+      1859,
+      1859,
+      1859,
+      1859,
+      1859
+    ],
+    "dynamic_block_rows": [
+      251957,
+      53991,
+      53991,
+      53991,
+      53991,
+      53991,
+      40737,
+      13334,
+      46879,
+      26960
+    ],
+    "dynamic_duplicate_timestamp_intervals": 1,
+    "dynamic_inter_block_gap_count": 9,
+    "dynamic_inter_block_gap_duration_s": 238040.0,
+    "dynamic_observed_block_duration_s": 3224030.0
+  },
+  "primary_direct_handoff_charge_pooled": {
+    "status": "technically_completed",
+    "per_cell": {
+      "2": {
+        "status": "technically_completed",
+        "blocks": [
+          "D0",
+          "D2",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "aggregation": "sum numerators and denominators, then form ratio",
+        "Q_support_C": 52653443.19000002,
+        "E_measured_support_J": 93362856.97830951,
+        "dense_abs_error_numerator_VC": 402988.97896292777,
+        "K3_abs_error_numerator_VC": 639850.7928601087,
+        "K3_dense_abs_displacement_numerator_VC": 237881.62726064553,
+        "dense_signed_bias_numerator_J": -401443.4100447113,
+        "K3_signed_bias_numerator_J": -639313.3534511819,
+        "K3_dense_signed_difference_numerator_J": -237869.94340647044,
+        "eV_dense_V": 0.007653611132490263,
+        "eV_K3_V": 0.012152116824558011,
+        "delta_eV_K3_minus_dense_V": 0.0044985056920677485,
+        "dV_K3_dense_V": 0.004517874099937764,
+        "bE_dense_fraction": -0.004299819254009938,
+        "bE_K3_fraction": -0.00684761985807386,
+        "delta_bE_K3_minus_dense_fraction": -0.002547800604063921
+      },
+      "3": {
+        "status": "technically_completed",
+        "blocks": [
+          "D0",
+          "D2",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "aggregation": "sum numerators and denominators, then form ratio",
+        "Q_support_C": 48931370.87099999,
+        "E_measured_support_J": 86717190.79234502,
+        "dense_abs_error_numerator_VC": 295907.94173186045,
+        "K3_abs_error_numerator_VC": 450338.512510292,
+        "K3_dense_abs_displacement_numerator_VC": 200371.21767530055,
+        "dense_signed_bias_numerator_J": -248938.16505644767,
+        "K3_signed_bias_numerator_J": -449276.70021785947,
+        "K3_dense_signed_difference_numerator_J": -200338.5351614118,
+        "eV_dense_V": 0.006047407551935875,
+        "eV_K3_V": 0.009203472220255998,
+        "delta_eV_K3_minus_dense_V": 0.0031560646683201233,
+        "dV_K3_dense_V": 0.004094943879736137,
+        "bE_dense_fraction": -0.002870689914904655,
+        "bE_K3_fraction": -0.005180941588545088,
+        "delta_bE_K3_minus_dense_fraction": -0.0023102516736404326
+      },
+      "4": {
+        "status": "technically_completed",
+        "blocks": [
+          "D0",
+          "D2",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "aggregation": "sum numerators and denominators, then form ratio",
+        "Q_support_C": 57498973.265999995,
+        "E_measured_support_J": 101961594.5285445,
+        "dense_abs_error_numerator_VC": 393297.27779225743,
+        "K3_abs_error_numerator_VC": 643962.566683487,
+        "K3_dense_abs_displacement_numerator_VC": 251374.68826357805,
+        "dense_signed_bias_numerator_J": -392115.21856533457,
+        "K3_signed_bias_numerator_J": -643477.068779572,
+        "K3_dense_signed_difference_numerator_J": -251361.85021423758,
+        "eV_dense_V": 0.006840074795297606,
+        "eV_K3_V": 0.011199548967672989,
+        "delta_eV_K3_minus_dense_V": 0.0043594741723753825,
+        "dV_K3_dense_V": 0.004371811773067253,
+        "bE_dense_fraction": -0.003845714853503596,
+        "bE_K3_fraction": -0.006310974948507974,
+        "delta_bE_K3_minus_dense_fraction": -0.002465260095004379
+      },
+      "5": {
+        "status": "technically_completed",
+        "blocks": [
+          "D0",
+          "D2",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "aggregation": "sum numerators and denominators, then form ratio",
+        "Q_support_C": 49031030.953499995,
+        "E_measured_support_J": 86278018.70293,
+        "dense_abs_error_numerator_VC": 738838.4956761315,
+        "K3_abs_error_numerator_VC": 1493869.7769515086,
+        "K3_dense_abs_displacement_numerator_VC": 1073350.880250876,
+        "dense_signed_bias_numerator_J": 388684.6273497815,
+        "K3_signed_bias_numerator_J": 1461966.7415890198,
+        "K3_dense_signed_difference_numerator_J": 1073282.1142392382,
+        "eV_dense_V": 0.015068793808900948,
+        "eV_K3_V": 0.030467843484022667,
+        "delta_eV_K3_minus_dense_V": 0.015399049675121719,
+        "dV_K3_dense_V": 0.02189125660581805,
+        "bE_dense_fraction": 0.004505024955291211,
+        "bE_K3_fraction": 0.016944834426748042,
+        "delta_bE_K3_minus_dense_fraction": 0.01243980947145683
+      }
+    },
+    "four_cell_descriptive_summary": {
+      "eV_dense_V": {
+        "median": 0.007246842963893935,
+        "min": 0.006047407551935875,
+        "max": 0.015068793808900948
+      },
+      "eV_K3_V": {
+        "median": 0.0116758328961155,
+        "min": 0.009203472220255998,
+        "max": 0.030467843484022667
+      },
+      "delta_eV_K3_minus_dense_V": {
+        "median": 0.004428989932221565,
+        "min": 0.0031560646683201233,
+        "max": 0.015399049675121719
+      },
+      "dV_K3_dense_V": {
+        "median": 0.004444842936502508,
+        "min": 0.004094943879736137,
+        "max": 0.02189125660581805
+      },
+      "bE_dense_fraction": {
+        "median": -0.0033582023842041253,
+        "min": -0.004299819254009938,
+        "max": 0.004505024955291211
+      },
+      "bE_K3_fraction": {
+        "median": -0.0057459582685265315,
+        "min": -0.00684761985807386,
+        "max": 0.016944834426748042
+      },
+      "delta_bE_K3_minus_dense_fraction": {
+        "median": -0.0023877558843224058,
+        "min": -0.002547800604063921,
+        "max": 0.01243980947145683
+      }
+    },
+    "inference": "descriptive median and full range only; no population interval or row-level P value because the channels share a rig and profile"
+  },
+  "primary_direct_handoff_support_attrition": {
+    "status": "technically_completed",
+    "per_cell": {
+      "2": {
+        "status": "technically_completed",
+        "blocks": [
+          "D0",
+          "D2",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "aggregation": "sum nested-set numerators and denominators, then form ratio",
+        "U_time_duration_s": 2341388.0,
+        "U_QC_duration_s": 2341378.0,
+        "U_support_duration_s": 2339691.0,
+        "U_QC_charge_C": 52671488.17599999,
+        "U_support_charge_C": 52653443.19000002,
+        "U_QC_measured_energy_J": 93396931.858568,
+        "U_support_measured_energy_J": 93362856.97830951,
+        "qc_valid_time_fraction": 0.9999957290291058,
+        "support_time_fraction_of_U_QC": 0.9992794841328483,
+        "support_charge_fraction_of_U_QC": 0.9996574050473062,
+        "support_measured_energy_fraction_of_U_QC": 0.9996351606034545,
+        "qc_invalid_charge_energy_status": "undefined because required measurement is invalid; only U_QC charge and measured energy enter support denominators"
+      },
+      "3": {
+        "status": "technically_completed",
+        "blocks": [
+          "D0",
+          "D2",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "aggregation": "sum nested-set numerators and denominators, then form ratio",
+        "U_time_duration_s": 2341388.0,
+        "U_QC_duration_s": 2232866.0,
+        "U_support_duration_s": 2085960.0,
+        "U_QC_charge_C": 49019650.6295,
+        "U_support_charge_C": 48931370.87099999,
+        "U_QC_measured_energy_J": 86872799.682375,
+        "U_support_measured_energy_J": 86717190.79234502,
+        "qc_valid_time_fraction": 0.9536505696620978,
+        "support_time_fraction_of_U_QC": 0.9342074266883906,
+        "support_charge_fraction_of_U_QC": 0.9981990944985054,
+        "support_measured_energy_fraction_of_U_QC": 0.9982087731649156,
+        "qc_invalid_charge_energy_status": "undefined because required measurement is invalid; only U_QC charge and measured energy enter support denominators"
+      },
+      "4": {
+        "status": "technically_completed",
+        "blocks": [
+          "D0",
+          "D2",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "aggregation": "sum nested-set numerators and denominators, then form ratio",
+        "U_time_duration_s": 2341388.0,
+        "U_QC_duration_s": 2341388.0,
+        "U_support_duration_s": 2340307.0,
+        "U_QC_charge_C": 57515665.8285,
+        "U_support_charge_C": 57498973.265999995,
+        "U_QC_measured_energy_J": 101993756.03654301,
+        "U_support_measured_energy_J": 101961594.5285445,
+        "qc_valid_time_fraction": 1.0,
+        "support_time_fraction_of_U_QC": 0.9995383080463384,
+        "support_charge_fraction_of_U_QC": 0.9997097736371551,
+        "support_measured_energy_fraction_of_U_QC": 0.9996846717951343,
+        "qc_invalid_charge_energy_status": "undefined because required measurement is invalid; only U_QC charge and measured energy enter support denominators"
+      },
+      "5": {
+        "status": "technically_completed",
+        "blocks": [
+          "D0",
+          "D2",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "aggregation": "sum nested-set numerators and denominators, then form ratio",
+        "U_time_duration_s": 2341388.0,
+        "U_QC_duration_s": 2341307.0,
+        "U_support_duration_s": 2283407.0,
+        "U_QC_charge_C": 51137727.6725,
+        "U_support_charge_C": 49031030.953499995,
+        "U_QC_measured_energy_J": 90376374.37239398,
+        "U_support_measured_energy_J": 86278018.70293,
+        "qc_valid_time_fraction": 0.999965405135757,
+        "support_time_fraction_of_U_QC": 0.9752702229993759,
+        "support_charge_fraction_of_U_QC": 0.9588034741689763,
+        "support_measured_energy_fraction_of_U_QC": 0.9546523557962528,
+        "qc_invalid_charge_energy_status": "undefined because required measurement is invalid; only U_QC charge and measured energy enter support denominators"
+      }
+    },
+    "four_cell_descriptive_summary": {
+      "qc_valid_time_fraction": {
+        "median": 0.9999805670824314,
+        "min": 0.9536505696620978,
+        "max": 1.0
+      },
+      "support_time_fraction_of_U_QC": {
+        "median": 0.9872748535661121,
+        "min": 0.9342074266883906,
+        "max": 0.9995383080463384
+      },
+      "support_charge_fraction_of_U_QC": {
+        "median": 0.9989282497729057,
+        "min": 0.9588034741689763,
+        "max": 0.9997097736371551
+      },
+      "support_measured_energy_fraction_of_U_QC": {
+        "median": 0.9989219668841851,
+        "min": 0.9546523557962528,
+        "max": 0.9996846717951343
+      }
+    },
+    "inference": "descriptive median and full range only; the four channels share a rig and recorded profile"
+  },
+  "duration_dominance_equal_direct_block_sensitivity": {
+    "status": "technically_completed",
+    "per_cell": {
+      "2": {
+        "status": "technically_completed",
+        "blocks": [
+          "D0",
+          "D2",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "aggregation": "median of equally weighted block-level ratios",
+        "eV_dense_V": 0.005144881411393928,
+        "eV_K3_V": 0.010259062837112434,
+        "delta_eV_K3_minus_dense_V": 0.004554751693409593,
+        "dV_K3_dense_V": 0.004563237084799323,
+        "bE_dense_fraction": -0.0028591357288363984,
+        "bE_K3_fraction": -0.005781431393778932,
+        "delta_bE_K3_minus_dense_fraction": -0.0025733713905337066
+      },
+      "3": {
+        "status": "technically_completed",
+        "blocks": [
+          "D0",
+          "D2",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "aggregation": "median of equally weighted block-level ratios",
+        "eV_dense_V": 0.00580482875278685,
+        "eV_K3_V": 0.009168303051695352,
+        "delta_eV_K3_minus_dense_V": 0.0032302269443590247,
+        "dV_K3_dense_V": 0.003243992387955614,
+        "bE_dense_fraction": -0.003239080752150945,
+        "bE_K3_fraction": -0.0051638397499801335,
+        "delta_bE_K3_minus_dense_fraction": -0.0018295985116652995
+      },
+      "4": {
+        "status": "technically_completed",
+        "blocks": [
+          "D0",
+          "D2",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "aggregation": "median of equally weighted block-level ratios",
+        "eV_dense_V": 0.005047545660325545,
+        "eV_K3_V": 0.009687034606868428,
+        "delta_eV_K3_minus_dense_V": 0.004343911380133729,
+        "dV_K3_dense_V": 0.00436366777697492,
+        "bE_dense_fraction": -0.002817379950501178,
+        "bE_K3_fraction": -0.0054538557176545994,
+        "delta_bE_K3_minus_dense_fraction": -0.002460764459497151
+      },
+      "5": {
+        "status": "technically_completed",
+        "blocks": [
+          "D0",
+          "D2",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "aggregation": "median of equally weighted block-level ratios",
+        "eV_dense_V": 0.0068902780598402566,
+        "eV_K3_V": 0.017031854939859405,
+        "delta_eV_K3_minus_dense_V": 0.01020583848685179,
+        "dV_K3_dense_V": 0.02002610176346553,
+        "bE_dense_fraction": -0.0023104495177397313,
+        "bE_K3_fraction": 0.009021158020184519,
+        "delta_bE_K3_minus_dense_fraction": 0.01133160753792425
+      }
+    },
+    "four_cell_descriptive_summary": {
+      "eV_dense_V": {
+        "median": 0.005474855082090389,
+        "min": 0.005047545660325545,
+        "max": 0.0068902780598402566
+      },
+      "eV_K3_V": {
+        "median": 0.009973048721990431,
+        "min": 0.009168303051695352,
+        "max": 0.017031854939859405
+      },
+      "delta_eV_K3_minus_dense_V": {
+        "median": 0.004449331536771661,
+        "min": 0.0032302269443590247,
+        "max": 0.01020583848685179
+      },
+      "dV_K3_dense_V": {
+        "median": 0.004463452430887122,
+        "min": 0.003243992387955614,
+        "max": 0.02002610176346553
+      },
+      "bE_dense_fraction": {
+        "median": -0.002838257839668788,
+        "min": -0.003239080752150945,
+        "max": -0.0023104495177397313
+      },
+      "bE_K3_fraction": {
+        "median": -0.0053088477338173665,
+        "min": -0.005781431393778932,
+        "max": 0.009021158020184519
+      },
+      "delta_bE_K3_minus_dense_fraction": {
+        "median": -0.0021451814855812253,
+        "min": -0.0025733713905337066,
+        "max": 0.01133160753792425
+      }
+    },
+    "inference": "descriptive median and full range only; no population interval or row-level P value because the channels share a rig and profile"
+  },
+  "gap_sensitivity": {
+    "direct_six_charge_pooled": {
+      "status": "technically_completed",
+      "per_cell": {
+        "2": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D2",
+            "D4",
+            "D5",
+            "D6",
+            "D7"
+          ],
+          "aggregation": "sum numerators and denominators, then form ratio",
+          "Q_support_C": 52653443.19000002,
+          "E_measured_support_J": 93362856.97830951,
+          "dense_abs_error_numerator_VC": 402988.97896292777,
+          "K3_abs_error_numerator_VC": 639850.7928601087,
+          "K3_dense_abs_displacement_numerator_VC": 237881.62726064553,
+          "dense_signed_bias_numerator_J": -401443.4100447113,
+          "K3_signed_bias_numerator_J": -639313.3534511819,
+          "K3_dense_signed_difference_numerator_J": -237869.94340647044,
+          "eV_dense_V": 0.007653611132490263,
+          "eV_K3_V": 0.012152116824558011,
+          "delta_eV_K3_minus_dense_V": 0.0044985056920677485,
+          "dV_K3_dense_V": 0.004517874099937764,
+          "bE_dense_fraction": -0.004299819254009938,
+          "bE_K3_fraction": -0.00684761985807386,
+          "delta_bE_K3_minus_dense_fraction": -0.002547800604063921
+        },
+        "3": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D2",
+            "D4",
+            "D5",
+            "D6",
+            "D7"
+          ],
+          "aggregation": "sum numerators and denominators, then form ratio",
+          "Q_support_C": 48931370.87099999,
+          "E_measured_support_J": 86717190.79234502,
+          "dense_abs_error_numerator_VC": 295907.94173186045,
+          "K3_abs_error_numerator_VC": 450338.512510292,
+          "K3_dense_abs_displacement_numerator_VC": 200371.21767530055,
+          "dense_signed_bias_numerator_J": -248938.16505644767,
+          "K3_signed_bias_numerator_J": -449276.70021785947,
+          "K3_dense_signed_difference_numerator_J": -200338.5351614118,
+          "eV_dense_V": 0.006047407551935875,
+          "eV_K3_V": 0.009203472220255998,
+          "delta_eV_K3_minus_dense_V": 0.0031560646683201233,
+          "dV_K3_dense_V": 0.004094943879736137,
+          "bE_dense_fraction": -0.002870689914904655,
+          "bE_K3_fraction": -0.005180941588545088,
+          "delta_bE_K3_minus_dense_fraction": -0.0023102516736404326
+        },
+        "4": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D2",
+            "D4",
+            "D5",
+            "D6",
+            "D7"
+          ],
+          "aggregation": "sum numerators and denominators, then form ratio",
+          "Q_support_C": 57498973.265999995,
+          "E_measured_support_J": 101961594.5285445,
+          "dense_abs_error_numerator_VC": 393297.27779225743,
+          "K3_abs_error_numerator_VC": 643962.566683487,
+          "K3_dense_abs_displacement_numerator_VC": 251374.68826357805,
+          "dense_signed_bias_numerator_J": -392115.21856533457,
+          "K3_signed_bias_numerator_J": -643477.068779572,
+          "K3_dense_signed_difference_numerator_J": -251361.85021423758,
+          "eV_dense_V": 0.006840074795297606,
+          "eV_K3_V": 0.011199548967672989,
+          "delta_eV_K3_minus_dense_V": 0.0043594741723753825,
+          "dV_K3_dense_V": 0.004371811773067253,
+          "bE_dense_fraction": -0.003845714853503596,
+          "bE_K3_fraction": -0.006310974948507974,
+          "delta_bE_K3_minus_dense_fraction": -0.002465260095004379
+        },
+        "5": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D2",
+            "D4",
+            "D5",
+            "D6",
+            "D7"
+          ],
+          "aggregation": "sum numerators and denominators, then form ratio",
+          "Q_support_C": 49031030.953499995,
+          "E_measured_support_J": 86278018.70293,
+          "dense_abs_error_numerator_VC": 738838.4956761315,
+          "K3_abs_error_numerator_VC": 1493869.7769515086,
+          "K3_dense_abs_displacement_numerator_VC": 1073350.880250876,
+          "dense_signed_bias_numerator_J": 388684.6273497815,
+          "K3_signed_bias_numerator_J": 1461966.7415890198,
+          "K3_dense_signed_difference_numerator_J": 1073282.1142392382,
+          "eV_dense_V": 0.015068793808900948,
+          "eV_K3_V": 0.030467843484022667,
+          "delta_eV_K3_minus_dense_V": 0.015399049675121719,
+          "dV_K3_dense_V": 0.02189125660581805,
+          "bE_dense_fraction": 0.004505024955291211,
+          "bE_K3_fraction": 0.016944834426748042,
+          "delta_bE_K3_minus_dense_fraction": 0.01243980947145683
+        }
+      },
+      "four_cell_descriptive_summary": {
+        "eV_dense_V": {
+          "median": 0.007246842963893935,
+          "min": 0.006047407551935875,
+          "max": 0.015068793808900948
+        },
+        "eV_K3_V": {
+          "median": 0.0116758328961155,
+          "min": 0.009203472220255998,
+          "max": 0.030467843484022667
+        },
+        "delta_eV_K3_minus_dense_V": {
+          "median": 0.004428989932221565,
+          "min": 0.0031560646683201233,
+          "max": 0.015399049675121719
+        },
+        "dV_K3_dense_V": {
+          "median": 0.004444842936502508,
+          "min": 0.004094943879736137,
+          "max": 0.02189125660581805
+        },
+        "bE_dense_fraction": {
+          "median": -0.0033582023842041253,
+          "min": -0.004299819254009938,
+          "max": 0.004505024955291211
+        },
+        "bE_K3_fraction": {
+          "median": -0.0057459582685265315,
+          "min": -0.00684761985807386,
+          "max": 0.016944834426748042
+        },
+        "delta_bE_K3_minus_dense_fraction": {
+          "median": -0.0023877558843224058,
+          "min": -0.002547800604063921,
+          "max": 0.01243980947145683
+        }
+      },
+      "inference": "descriptive median and full range only; no population interval or row-level P value because the channels share a rig and profile"
+    },
+    "direct_six_equal_block": {
+      "status": "technically_completed",
+      "per_cell": {
+        "2": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D2",
+            "D4",
+            "D5",
+            "D6",
+            "D7"
+          ],
+          "aggregation": "median of equally weighted block-level ratios",
+          "eV_dense_V": 0.005144881411393928,
+          "eV_K3_V": 0.010259062837112434,
+          "delta_eV_K3_minus_dense_V": 0.004554751693409593,
+          "dV_K3_dense_V": 0.004563237084799323,
+          "bE_dense_fraction": -0.0028591357288363984,
+          "bE_K3_fraction": -0.005781431393778932,
+          "delta_bE_K3_minus_dense_fraction": -0.0025733713905337066
+        },
+        "3": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D2",
+            "D4",
+            "D5",
+            "D6",
+            "D7"
+          ],
+          "aggregation": "median of equally weighted block-level ratios",
+          "eV_dense_V": 0.00580482875278685,
+          "eV_K3_V": 0.009168303051695352,
+          "delta_eV_K3_minus_dense_V": 0.0032302269443590247,
+          "dV_K3_dense_V": 0.003243992387955614,
+          "bE_dense_fraction": -0.003239080752150945,
+          "bE_K3_fraction": -0.0051638397499801335,
+          "delta_bE_K3_minus_dense_fraction": -0.0018295985116652995
+        },
+        "4": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D2",
+            "D4",
+            "D5",
+            "D6",
+            "D7"
+          ],
+          "aggregation": "median of equally weighted block-level ratios",
+          "eV_dense_V": 0.005047545660325545,
+          "eV_K3_V": 0.009687034606868428,
+          "delta_eV_K3_minus_dense_V": 0.004343911380133729,
+          "dV_K3_dense_V": 0.00436366777697492,
+          "bE_dense_fraction": -0.002817379950501178,
+          "bE_K3_fraction": -0.0054538557176545994,
+          "delta_bE_K3_minus_dense_fraction": -0.002460764459497151
+        },
+        "5": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D2",
+            "D4",
+            "D5",
+            "D6",
+            "D7"
+          ],
+          "aggregation": "median of equally weighted block-level ratios",
+          "eV_dense_V": 0.0068902780598402566,
+          "eV_K3_V": 0.017031854939859405,
+          "delta_eV_K3_minus_dense_V": 0.01020583848685179,
+          "dV_K3_dense_V": 0.02002610176346553,
+          "bE_dense_fraction": -0.0023104495177397313,
+          "bE_K3_fraction": 0.009021158020184519,
+          "delta_bE_K3_minus_dense_fraction": 0.01133160753792425
+        }
+      },
+      "four_cell_descriptive_summary": {
+        "eV_dense_V": {
+          "median": 0.005474855082090389,
+          "min": 0.005047545660325545,
+          "max": 0.0068902780598402566
+        },
+        "eV_K3_V": {
+          "median": 0.009973048721990431,
+          "min": 0.009168303051695352,
+          "max": 0.017031854939859405
+        },
+        "delta_eV_K3_minus_dense_V": {
+          "median": 0.004449331536771661,
+          "min": 0.0032302269443590247,
+          "max": 0.01020583848685179
+        },
+        "dV_K3_dense_V": {
+          "median": 0.004463452430887122,
+          "min": 0.003243992387955614,
+          "max": 0.02002610176346553
+        },
+        "bE_dense_fraction": {
+          "median": -0.002838257839668788,
+          "min": -0.003239080752150945,
+          "max": -0.0023104495177397313
+        },
+        "bE_K3_fraction": {
+          "median": -0.0053088477338173665,
+          "min": -0.005781431393778932,
+          "max": 0.009021158020184519
+        },
+        "delta_bE_K3_minus_dense_fraction": {
+          "median": -0.0021451814855812253,
+          "min": -0.0025733713905337066,
+          "max": 0.01133160753792425
+        }
+      },
+      "inference": "descriptive median and full range only; no population interval or row-level P value because the channels share a rig and profile"
+    },
+    "delayed_four_charge_pooled": {
+      "status": "technically_completed",
+      "per_cell": {
+        "2": {
+          "status": "technically_completed",
+          "blocks": [
+            "D1",
+            "D3",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum numerators and denominators, then form ratio",
+          "Q_support_C": 19946823.016000003,
+          "E_measured_support_J": 35362844.898598,
+          "dense_abs_error_numerator_VC": 105391.14560153906,
+          "K3_abs_error_numerator_VC": 195968.94643815726,
+          "K3_dense_abs_displacement_numerator_VC": 95483.10434017828,
+          "dense_signed_bias_numerator_J": -99207.84857546035,
+          "K3_signed_bias_numerator_J": -194685.9407699947,
+          "K3_dense_signed_difference_numerator_J": -95478.09219453434,
+          "eV_dense_V": 0.005283605590574567,
+          "eV_K3_V": 0.009824569370318477,
+          "delta_eV_K3_minus_dense_V": 0.00454096377974391,
+          "dV_K3_dense_V": 0.004786882816556207,
+          "bE_dense_fraction": -0.002805426114893645,
+          "bE_K3_fraction": -0.005505381179830167,
+          "delta_bE_K3_minus_dense_fraction": -0.0026999550649365227
+        },
+        "3": {
+          "status": "technically_completed",
+          "blocks": [
+            "D1",
+            "D3",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum numerators and denominators, then form ratio",
+          "Q_support_C": 21164400.8205,
+          "E_measured_support_J": 37491549.5999765,
+          "dense_abs_error_numerator_VC": 127816.62851587674,
+          "K3_abs_error_numerator_VC": 181525.1237448138,
+          "K3_dense_abs_displacement_numerator_VC": 56796.494091639295,
+          "dense_signed_bias_numerator_J": -121997.33481674061,
+          "K3_signed_bias_numerator_J": -178790.89676979504,
+          "K3_dense_signed_difference_numerator_J": -56793.56195305443,
+          "eV_dense_V": 0.0060392273610728716,
+          "eV_K3_V": 0.008576908237770057,
+          "delta_eV_K3_minus_dense_V": 0.002537680876697185,
+          "dV_K3_dense_V": 0.0026835862055979293,
+          "bE_dense_fraction": -0.0032539955301505346,
+          "bE_K3_fraction": -0.004768831874847528,
+          "delta_bE_K3_minus_dense_fraction": -0.0015148363446969933
+        },
+        "4": {
+          "status": "technically_completed",
+          "blocks": [
+            "D1",
+            "D3",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum numerators and denominators, then form ratio",
+          "Q_support_C": 21632204.118,
+          "E_measured_support_J": 38360080.5003995,
+          "dense_abs_error_numerator_VC": 122267.46978856773,
+          "K3_abs_error_numerator_VC": 217153.67703230862,
+          "K3_dense_abs_displacement_numerator_VC": 97869.44148070482,
+          "dense_signed_bias_numerator_J": -118832.74930146773,
+          "K3_signed_bias_numerator_J": -216696.00383453286,
+          "K3_dense_signed_difference_numerator_J": -97863.25453306516,
+          "eV_dense_V": 0.005652104109300164,
+          "eV_K3_V": 0.01003844434195296,
+          "delta_eV_K3_minus_dense_V": 0.004386340232652795,
+          "dV_K3_dense_V": 0.004524247318805038,
+          "bE_dense_fraction": -0.0030978232514457353,
+          "bE_K3_fraction": -0.005648997630030419,
+          "delta_bE_K3_minus_dense_fraction": -0.0025511743785846842
+        },
+        "5": {
+          "status": "technically_completed",
+          "blocks": [
+            "D1",
+            "D3",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum numerators and denominators, then form ratio",
+          "Q_support_C": 19397994.018999998,
+          "E_measured_support_J": 34190506.3677745,
+          "dense_abs_error_numerator_VC": 237679.85367049143,
+          "K3_abs_error_numerator_VC": 430207.921391538,
+          "K3_dense_abs_displacement_numerator_VC": 374683.91825195873,
+          "dense_signed_bias_numerator_J": 6407.7521757903,
+          "K3_signed_bias_numerator_J": 381071.11680009007,
+          "K3_dense_signed_difference_numerator_J": 374663.36462429987,
+          "eV_dense_V": 0.012252805802377717,
+          "eV_K3_V": 0.022177959276106426,
+          "delta_eV_K3_minus_dense_V": 0.00992515347372871,
+          "dV_K3_dense_V": 0.01931560128768791,
+          "bE_dense_fraction": 0.00018741319905778825,
+          "bE_K3_fraction": 0.011145524219531891,
+          "delta_bE_K3_minus_dense_fraction": 0.010958111020474106
+        }
+      },
+      "four_cell_descriptive_summary": {
+        "eV_dense_V": {
+          "median": 0.0058456657351865175,
+          "min": 0.005283605590574567,
+          "max": 0.012252805802377717
+        },
+        "eV_K3_V": {
+          "median": 0.009931506856135718,
+          "min": 0.008576908237770057,
+          "max": 0.022177959276106426
+        },
+        "delta_eV_K3_minus_dense_V": {
+          "median": 0.004463652006198353,
+          "min": 0.002537680876697185,
+          "max": 0.00992515347372871
+        },
+        "dV_K3_dense_V": {
+          "median": 0.004655565067680623,
+          "min": 0.0026835862055979293,
+          "max": 0.01931560128768791
+        },
+        "bE_dense_fraction": {
+          "median": -0.00295162468316969,
+          "min": -0.0032539955301505346,
+          "max": 0.00018741319905778825
+        },
+        "bE_K3_fraction": {
+          "median": -0.005137106527338848,
+          "min": -0.005648997630030419,
+          "max": 0.011145524219531891
+        },
+        "delta_bE_K3_minus_dense_fraction": {
+          "median": -0.002033005361640839,
+          "min": -0.0026999550649365227,
+          "max": 0.010958111020474106
+        }
+      },
+      "inference": "descriptive median and full range only; no population interval or row-level P value because the channels share a rig and profile"
+    },
+    "delayed_four_equal_block": {
+      "status": "technically_completed",
+      "per_cell": {
+        "2": {
+          "status": "technically_completed",
+          "blocks": [
+            "D1",
+            "D3",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "median of equally weighted block-level ratios",
+          "eV_dense_V": 0.005443743554598588,
+          "eV_K3_V": 0.010008971196104095,
+          "delta_eV_K3_minus_dense_V": 0.0045652276415055065,
+          "dV_K3_dense_V": 0.004797116558670685,
+          "bE_dense_fraction": -0.0029090131183951377,
+          "bE_K3_fraction": -0.005614245866522276,
+          "delta_bE_K3_minus_dense_fraction": -0.002705232748127139
+        },
+        "3": {
+          "status": "technically_completed",
+          "blocks": [
+            "D1",
+            "D3",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "median of equally weighted block-level ratios",
+          "eV_dense_V": 0.005949158321613202,
+          "eV_K3_V": 0.008586989090632775,
+          "delta_eV_K3_minus_dense_V": 0.0026378307690195744,
+          "dV_K3_dense_V": 0.0027989322865167596,
+          "bE_dense_fraction": -0.0032204885367109063,
+          "bE_K3_fraction": -0.0047998910270609894,
+          "delta_bE_K3_minus_dense_fraction": -0.0015794024903500843
+        },
+        "4": {
+          "status": "technically_completed",
+          "blocks": [
+            "D1",
+            "D3",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "median of equally weighted block-level ratios",
+          "eV_dense_V": 0.005152219259059291,
+          "eV_K3_V": 0.009726860288555001,
+          "delta_eV_K3_minus_dense_V": 0.0042183041989980845,
+          "dV_K3_dense_V": 0.004353939689371672,
+          "bE_dense_fraction": -0.002818855582214591,
+          "bE_K3_fraction": -0.005471521258028658,
+          "delta_bE_K3_minus_dense_fraction": -0.0024548969521998674
+        },
+        "5": {
+          "status": "technically_completed",
+          "blocks": [
+            "D1",
+            "D3",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "median of equally weighted block-level ratios",
+          "eV_dense_V": 0.011759167592212344,
+          "eV_K3_V": 0.02498345829953795,
+          "delta_eV_K3_minus_dense_V": 0.01629184923645017,
+          "dV_K3_dense_V": 0.020762037287288343,
+          "bE_dense_fraction": 0.002093067275919316,
+          "bE_K3_fraction": 0.014077743904793154,
+          "delta_bE_K3_minus_dense_fraction": 0.011796254669896073
+        }
+      },
+      "four_cell_descriptive_summary": {
+        "eV_dense_V": {
+          "median": 0.0056964509381058955,
+          "min": 0.005152219259059291,
+          "max": 0.011759167592212344
+        },
+        "eV_K3_V": {
+          "median": 0.009867915742329548,
+          "min": 0.008586989090632775,
+          "max": 0.02498345829953795
+        },
+        "delta_eV_K3_minus_dense_V": {
+          "median": 0.0043917659202517955,
+          "min": 0.0026378307690195744,
+          "max": 0.01629184923645017
+        },
+        "dV_K3_dense_V": {
+          "median": 0.0045755281240211785,
+          "min": 0.0027989322865167596,
+          "max": 0.020762037287288343
+        },
+        "bE_dense_fraction": {
+          "median": -0.0028639343503048644,
+          "min": -0.0032204885367109063,
+          "max": 0.002093067275919316
+        },
+        "bE_K3_fraction": {
+          "median": -0.0051357061425448235,
+          "min": -0.005614245866522276,
+          "max": 0.014077743904793154
+        },
+        "delta_bE_K3_minus_dense_fraction": {
+          "median": -0.0020171497212749757,
+          "min": -0.002705232748127139,
+          "max": 0.011796254669896073
+        }
+      },
+      "inference": "descriptive median and full range only; no population interval or row-level P value because the channels share a rig and profile"
+    },
+    "all_ten_charge_pooled": {
+      "status": "technically_completed",
+      "per_cell": {
+        "2": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum numerators and denominators, then form ratio",
+          "Q_support_C": 72600266.20600003,
+          "E_measured_support_J": 128725701.8769075,
+          "dense_abs_error_numerator_VC": 508380.1245644668,
+          "K3_abs_error_numerator_VC": 835819.7392982659,
+          "K3_dense_abs_displacement_numerator_VC": 333364.7316008238,
+          "dense_signed_bias_numerator_J": -500651.25862017163,
+          "K3_signed_bias_numerator_J": -833999.2942211765,
+          "K3_dense_signed_difference_numerator_J": -333348.0356010049,
+          "eV_dense_V": 0.007002455378358542,
+          "eV_K3_V": 0.01151262637146074,
+          "delta_eV_K3_minus_dense_V": 0.0045101709931021985,
+          "dV_K3_dense_V": 0.0045917838738347904,
+          "bE_dense_fraction": -0.0038892874641220736,
+          "bE_K3_fraction": -0.006478887138006666,
+          "delta_bE_K3_minus_dense_fraction": -0.0025895996738845924
+        },
+        "3": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum numerators and denominators, then form ratio",
+          "Q_support_C": 70095771.6915,
+          "E_measured_support_J": 124208740.3923215,
+          "dense_abs_error_numerator_VC": 423724.5702477372,
+          "K3_abs_error_numerator_VC": 631863.6362551058,
+          "K3_dense_abs_displacement_numerator_VC": 257167.71176693984,
+          "dense_signed_bias_numerator_J": -370935.49987318827,
+          "K3_signed_bias_numerator_J": -628067.5969876546,
+          "K3_dense_signed_difference_numerator_J": -257132.09711446625,
+          "eV_dense_V": 0.006044937662040451,
+          "eV_K3_V": 0.009014290320335076,
+          "delta_eV_K3_minus_dense_V": 0.0029693526582946243,
+          "dV_K3_dense_V": 0.0036688049159194105,
+          "bE_dense_fraction": -0.0029863880649748484,
+          "bE_K3_fraction": -0.0050565491204875085,
+          "delta_bE_K3_minus_dense_fraction": -0.00207016105551266
+        },
+        "4": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum numerators and denominators, then form ratio",
+          "Q_support_C": 79131177.38399997,
+          "E_measured_support_J": 140321675.028944,
+          "dense_abs_error_numerator_VC": 515564.7475808252,
+          "K3_abs_error_numerator_VC": 861116.2437157957,
+          "K3_dense_abs_displacement_numerator_VC": 349244.12974428287,
+          "dense_signed_bias_numerator_J": -510947.96786680224,
+          "K3_signed_bias_numerator_J": -860173.0726141048,
+          "K3_dense_signed_difference_numerator_J": -349225.1047473027,
+          "eV_dense_V": 0.00651531753507146,
+          "eV_K3_V": 0.010882136121102504,
+          "delta_eV_K3_minus_dense_V": 0.004366818586031044,
+          "dV_K3_dense_V": 0.004413483298112771,
+          "bE_dense_fraction": -0.0036412618917313353,
+          "bE_K3_fraction": -0.006130008585178861,
+          "delta_bE_K3_minus_dense_fraction": -0.002488746693447527
+        },
+        "5": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum numerators and denominators, then form ratio",
+          "Q_support_C": 68429024.9725,
+          "E_measured_support_J": 120468525.0707045,
+          "dense_abs_error_numerator_VC": 976518.3493466229,
+          "K3_abs_error_numerator_VC": 1924077.6983430465,
+          "K3_dense_abs_displacement_numerator_VC": 1448034.7985028347,
+          "dense_signed_bias_numerator_J": 395092.3795255718,
+          "K3_signed_bias_numerator_J": 1843037.85838911,
+          "K3_dense_signed_difference_numerator_J": 1447945.478863538,
+          "eV_dense_V": 0.014270528474416557,
+          "eV_K3_V": 0.02811785933112868,
+          "delta_eV_K3_minus_dense_V": 0.013847330856712121,
+          "dV_K3_dense_V": 0.02116111984767817,
+          "bE_dense_fraction": 0.003279631582553925,
+          "bE_K3_fraction": 0.015298916105326332,
+          "delta_bE_K3_minus_dense_fraction": 0.012019284522772405
+        }
+      },
+      "four_cell_descriptive_summary": {
+        "eV_dense_V": {
+          "median": 0.006758886456715001,
+          "min": 0.006044937662040451,
+          "max": 0.014270528474416557
+        },
+        "eV_K3_V": {
+          "median": 0.011197381246281623,
+          "min": 0.009014290320335076,
+          "max": 0.02811785933112868
+        },
+        "delta_eV_K3_minus_dense_V": {
+          "median": 0.004438494789566622,
+          "min": 0.0029693526582946243,
+          "max": 0.013847330856712121
+        },
+        "dV_K3_dense_V": {
+          "median": 0.004502633585973781,
+          "min": 0.0036688049159194105,
+          "max": 0.02116111984767817
+        },
+        "bE_dense_fraction": {
+          "median": -0.003313824978353092,
+          "min": -0.0038892874641220736,
+          "max": 0.003279631582553925
+        },
+        "bE_K3_fraction": {
+          "median": -0.005593278852833184,
+          "min": -0.006478887138006666,
+          "max": 0.015298916105326332
+        },
+        "delta_bE_K3_minus_dense_fraction": {
+          "median": -0.0022794538744800932,
+          "min": -0.0025895996738845924,
+          "max": 0.012019284522772405
+        }
+      },
+      "inference": "descriptive median and full range only; no population interval or row-level P value because the channels share a rig and profile"
+    },
+    "all_ten_equal_block": {
+      "status": "technically_completed",
+      "per_cell": {
+        "2": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "median of equally weighted block-level ratios",
+          "eV_dense_V": 0.005144881411393928,
+          "eV_K3_V": 0.010259062837112434,
+          "delta_eV_K3_minus_dense_V": 0.0045652276415055065,
+          "dV_K3_dense_V": 0.004765867990649817,
+          "bE_dense_fraction": -0.0028591357288363984,
+          "bE_K3_fraction": -0.005780323897873416,
+          "delta_bE_K3_minus_dense_fraction": -0.002687678835037224
+        },
+        "3": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "median of equally weighted block-level ratios",
+          "eV_dense_V": 0.00580482875278685,
+          "eV_K3_V": 0.008800335075678206,
+          "delta_eV_K3_minus_dense_V": 0.003058903134584185,
+          "dV_K3_dense_V": 0.0031216590475741427,
+          "bE_dense_fraction": -0.003239080752150945,
+          "bE_K3_fraction": -0.004927705702428514,
+          "delta_bE_K3_minus_dense_fraction": -0.0017606585091537337
+        },
+        "4": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "median of equally weighted block-level ratios",
+          "eV_dense_V": 0.005047545660325545,
+          "eV_K3_V": 0.009687034606868428,
+          "delta_eV_K3_minus_dense_V": 0.004343911380133729,
+          "dV_K3_dense_V": 0.00436366777697492,
+          "bE_dense_fraction": -0.002817379950501178,
+          "bE_K3_fraction": -0.0054538557176545994,
+          "delta_bE_K3_minus_dense_fraction": -0.002460764459497151
+        },
+        "5": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "median of equally weighted block-level ratios",
+          "eV_dense_V": 0.008376901507157468,
+          "eV_K3_V": 0.018467336151296025,
+          "delta_eV_K3_minus_dense_V": 0.011577058091455768,
+          "dV_K3_dense_V": 0.0202829003327356,
+          "bE_dense_fraction": -0.0019343368017806597,
+          "bE_K3_fraction": 0.0100150560662351,
+          "delta_bE_K3_minus_dense_fraction": 0.011481857135484662
+        }
+      },
+      "four_cell_descriptive_summary": {
+        "eV_dense_V": {
+          "median": 0.005474855082090389,
+          "min": 0.005047545660325545,
+          "max": 0.008376901507157468
+        },
+        "eV_K3_V": {
+          "median": 0.009973048721990431,
+          "min": 0.008800335075678206,
+          "max": 0.018467336151296025
+        },
+        "delta_eV_K3_minus_dense_V": {
+          "median": 0.004454569510819618,
+          "min": 0.003058903134584185,
+          "max": 0.011577058091455768
+        },
+        "dV_K3_dense_V": {
+          "median": 0.004564767883812369,
+          "min": 0.0031216590475741427,
+          "max": 0.0202829003327356
+        },
+        "bE_dense_fraction": {
+          "median": -0.002838257839668788,
+          "min": -0.003239080752150945,
+          "max": -0.0019343368017806597
+        },
+        "bE_K3_fraction": {
+          "median": -0.005190780710041557,
+          "min": -0.005780323897873416,
+          "max": 0.0100150560662351
+        },
+        "delta_bE_K3_minus_dense_fraction": {
+          "median": -0.0021107114843254425,
+          "min": -0.002687678835037224,
+          "max": 0.011481857135484662
+        }
+      },
+      "inference": "descriptive median and full range only; no population interval or row-level P value because the channels share a rig and profile"
+    },
+    "delayed_four_support_attrition": {
+      "status": "technically_completed",
+      "per_cell": {
+        "2": {
+          "status": "technically_completed",
+          "blocks": [
+            "D1",
+            "D3",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum nested-set numerators and denominators, then form ratio",
+          "U_time_duration_s": 882642.0,
+          "U_QC_duration_s": 882642.0,
+          "U_support_duration_s": 881934.0,
+          "U_QC_charge_C": 19957276.909999996,
+          "U_support_charge_C": 19946823.016000003,
+          "U_QC_measured_energy_J": 35382997.0578515,
+          "U_support_measured_energy_J": 35362844.898598,
+          "qc_valid_time_fraction": 1.0,
+          "support_time_fraction_of_U_QC": 0.9991978627801532,
+          "support_charge_fraction_of_U_QC": 0.9994761863531214,
+          "support_measured_energy_fraction_of_U_QC": 0.99943045640762,
+          "qc_invalid_charge_energy_status": "undefined because required measurement is invalid; only U_QC charge and measured energy enter support denominators"
+        },
+        "3": {
+          "status": "technically_completed",
+          "blocks": [
+            "D1",
+            "D3",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum nested-set numerators and denominators, then form ratio",
+          "U_time_duration_s": 882642.0,
+          "U_QC_duration_s": 882642.0,
+          "U_support_duration_s": 882024.0,
+          "U_QC_charge_C": 21175536.312999997,
+          "U_support_charge_C": 21164400.8205,
+          "U_QC_measured_energy_J": 37513053.592470005,
+          "U_support_measured_energy_J": 37491549.5999765,
+          "qc_valid_time_fraction": 1.0,
+          "support_time_fraction_of_U_QC": 0.9992998293758965,
+          "support_charge_fraction_of_U_QC": 0.9994741340981688,
+          "support_measured_energy_fraction_of_U_QC": 0.9994267597426988,
+          "qc_invalid_charge_energy_status": "undefined because required measurement is invalid; only U_QC charge and measured energy enter support denominators"
+        },
+        "4": {
+          "status": "technically_completed",
+          "blocks": [
+            "D1",
+            "D3",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum nested-set numerators and denominators, then form ratio",
+          "U_time_duration_s": 882642.0,
+          "U_QC_duration_s": 882642.0,
+          "U_support_duration_s": 882095.0,
+          "U_QC_charge_C": 21641426.1715,
+          "U_support_charge_C": 21632204.118,
+          "U_QC_measured_energy_J": 38377847.56589,
+          "U_support_measured_energy_J": 38360080.5003995,
+          "qc_valid_time_fraction": 1.0,
+          "support_time_fraction_of_U_QC": 0.9993802696903161,
+          "support_charge_fraction_of_U_QC": 0.9995738703435292,
+          "support_measured_energy_fraction_of_U_QC": 0.999537048932721,
+          "qc_invalid_charge_energy_status": "undefined because required measurement is invalid; only U_QC charge and measured energy enter support denominators"
+        },
+        "5": {
+          "status": "technically_completed",
+          "blocks": [
+            "D1",
+            "D3",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum nested-set numerators and denominators, then form ratio",
+          "U_time_duration_s": 882642.0,
+          "U_QC_duration_s": 882633.0,
+          "U_support_duration_s": 869053.0,
+          "U_QC_charge_C": 19957869.8685,
+          "U_support_charge_C": 19397994.018999998,
+          "U_QC_measured_energy_J": 35284313.264519505,
+          "U_support_measured_energy_J": 34190506.3677745,
+          "qc_valid_time_fraction": 0.9999898033404256,
+          "support_time_fraction_of_U_QC": 0.9846142167809271,
+          "support_charge_fraction_of_U_QC": 0.9719471139360584,
+          "support_measured_energy_fraction_of_U_QC": 0.9690001931298776,
+          "qc_invalid_charge_energy_status": "undefined because required measurement is invalid; only U_QC charge and measured energy enter support denominators"
+        }
+      },
+      "four_cell_descriptive_summary": {
+        "qc_valid_time_fraction": {
+          "median": 1.0,
+          "min": 0.9999898033404256,
+          "max": 1.0
+        },
+        "support_time_fraction_of_U_QC": {
+          "median": 0.9992488460780249,
+          "min": 0.9846142167809271,
+          "max": 0.9993802696903161
+        },
+        "support_charge_fraction_of_U_QC": {
+          "median": 0.9994751602256451,
+          "min": 0.9719471139360584,
+          "max": 0.9995738703435292
+        },
+        "support_measured_energy_fraction_of_U_QC": {
+          "median": 0.9994286080751593,
+          "min": 0.9690001931298776,
+          "max": 0.999537048932721
+        }
+      },
+      "inference": "descriptive median and full range only; the four channels share a rig and recorded profile"
+    },
+    "all_ten_support_attrition": {
+      "status": "technically_completed",
+      "per_cell": {
+        "2": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum nested-set numerators and denominators, then form ratio",
+          "U_time_duration_s": 3224030.0,
+          "U_QC_duration_s": 3224020.0,
+          "U_support_duration_s": 3221625.0,
+          "U_QC_charge_C": 72628765.086,
+          "U_support_charge_C": 72600266.20600003,
+          "U_QC_measured_energy_J": 128779928.9164195,
+          "U_support_measured_energy_J": 128725701.8769075,
+          "qc_valid_time_fraction": 0.9999968982918893,
+          "support_time_fraction_of_U_QC": 0.9992571386033585,
+          "support_charge_fraction_of_U_QC": 0.999607608914096,
+          "support_measured_energy_fraction_of_U_QC": 0.9995789169945326,
+          "qc_invalid_charge_energy_status": "undefined because required measurement is invalid; only U_QC charge and measured energy enter support denominators"
+        },
+        "3": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum nested-set numerators and denominators, then form ratio",
+          "U_time_duration_s": 3224030.0,
+          "U_QC_duration_s": 3115508.0,
+          "U_support_duration_s": 2967984.0,
+          "U_QC_charge_C": 70195186.94250001,
+          "U_support_charge_C": 70095771.6915,
+          "U_QC_measured_energy_J": 124385853.27484502,
+          "U_support_measured_energy_J": 124208740.3923215,
+          "qc_valid_time_fraction": 0.9663396432415331,
+          "support_time_fraction_of_U_QC": 0.9526484926374768,
+          "support_charge_fraction_of_U_QC": 0.9985837312310109,
+          "support_measured_energy_fraction_of_U_QC": 0.9985761010769274,
+          "qc_invalid_charge_energy_status": "undefined because required measurement is invalid; only U_QC charge and measured energy enter support denominators"
+        },
+        "4": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum nested-set numerators and denominators, then form ratio",
+          "U_time_duration_s": 3224030.0,
+          "U_QC_duration_s": 3224030.0,
+          "U_support_duration_s": 3222402.0,
+          "U_QC_charge_C": 79157092.0,
+          "U_support_charge_C": 79131177.38399997,
+          "U_QC_measured_energy_J": 140371603.602433,
+          "U_support_measured_energy_J": 140321675.028944,
+          "qc_valid_time_fraction": 1.0,
+          "support_time_fraction_of_U_QC": 0.9994950419195852,
+          "support_charge_fraction_of_U_QC": 0.9996726178874784,
+          "support_measured_energy_fraction_of_U_QC": 0.9996443114404362,
+          "qc_invalid_charge_energy_status": "undefined because required measurement is invalid; only U_QC charge and measured energy enter support denominators"
+        },
+        "5": {
+          "status": "technically_completed",
+          "blocks": [
+            "D0",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "D9"
+          ],
+          "aggregation": "sum nested-set numerators and denominators, then form ratio",
+          "U_time_duration_s": 3224030.0,
+          "U_QC_duration_s": 3223940.0,
+          "U_support_duration_s": 3152460.0,
+          "U_QC_charge_C": 71095597.54100001,
+          "U_support_charge_C": 68429024.9725,
+          "U_QC_measured_energy_J": 125660687.63691348,
+          "U_support_measured_energy_J": 120468525.0707045,
+          "qc_valid_time_fraction": 0.999972084627004,
+          "support_time_fraction_of_U_QC": 0.9778283714957474,
+          "support_charge_fraction_of_U_QC": 0.9624931407748246,
+          "support_measured_energy_fraction_of_U_QC": 0.9586810906111598,
+          "qc_invalid_charge_energy_status": "undefined because required measurement is invalid; only U_QC charge and measured energy enter support denominators"
+        }
+      },
+      "four_cell_descriptive_summary": {
+        "qc_valid_time_fraction": {
+          "median": 0.9999844914594467,
+          "min": 0.9663396432415331,
+          "max": 1.0
+        },
+        "support_time_fraction_of_U_QC": {
+          "median": 0.9885427550495529,
+          "min": 0.9526484926374768,
+          "max": 0.9994950419195852
+        },
+        "support_charge_fraction_of_U_QC": {
+          "median": 0.9990956700725534,
+          "min": 0.9624931407748246,
+          "max": 0.9996726178874784
+        },
+        "support_measured_energy_fraction_of_U_QC": {
+          "median": 0.99907750903573,
+          "min": 0.9586810906111598,
+          "max": 0.9996443114404362
+        }
+      },
+      "inference": "descriptive median and full range only; the four channels share a rig and recorded profile"
+    }
+  },
+  "claim_ceiling": [
+    "not a field deployment",
+    "not a measured energy saving",
+    "not a hydrogen-production estimate",
+    "not a controller replay",
+    "not a plant intervention",
+    "not a prospective validation of a universal three-point protocol"
+  ],
+  "sample_size_statement": "Four PEMWE measurement channels (Cells 2-5) on one shared laboratory rig/profile; timestamp rows and blocks are not independent population replicates.",
+  "internal_verification": {
+    "status": "pass",
+    "checks": [
+      "session_map_has_exact_D0_to_D9_order",
+      "latest_preceding_static_map_exact",
+      "six_direct_handoff_blocks_exact",
+      "no_future_static_or_session_pooling",
+      "all_612_static_plateaux_audited",
+      "all_40_cell_block_results_present",
+      "raw_adjacency_no_bridging",
+      "nested_U_time_U_QC_U_support_counts",
+      "nonnegative_sparse_dense_displacement",
+      "signed_delta_eV_identity",
+      "signed_delta_bE_identity",
+      "primary_summary_has_machine_readable_terminal_state"
+    ]
+  }
+}

@@ -1,0 +1,2495 @@
+{
+  "script": "results\\paper_ne\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate12_pem_robustness.py",
+  "generated": "2026-07-29 19:09:41",
+  "status_label": "RETROSPECTIVE ROBUSTNESS; outcome-inspected population; does not replace the primary Holm-adjusted P=0.514",
+  "t1_source_to_shared_provenance_block": {
+    "OEDI_8567": "US-DOE-OEDI",
+    "UCT_Prague_2024": "Prague-ECOStor-linked",
+    "CharlesU_2024": "Prague-ECOStor-linked"
+  },
+  "t1_provenance_policy": "three publication/data sources and two conservative shared-provenance sensitivity blocks; the UCT--Charles physical measurement-facility relation is unresolved",
+  "deletion_sensitivity_status": "source-LOO and shared-provenance-block deletion are related descriptive sensitivities, not independent replications or population-robustness evidence",
+  "leave_one_measurement_lab_out": "not estimable from available provenance",
+  "comparator_note": "diff = comparator - ridge (negative favours comparator). The K=2/extrapolation comparator is a reduced two-coefficient fit with the numerical slope held at the registered value. It is a different estimator from the free three-coefficient fit, does not identify a physical transfer coefficient and is never merged across K.",
+  "strata": {
+    "T1_primary_dev_PEM": {
+      "fewshot_K2": {
+        "n_groups": 18,
+        "n_sources": 3,
+        "n_shared_provenance_blocks": 2,
+        "ridge_median_mV": 8.079,
+        "comp_median_mV": 37.568,
+        "diff_median_mV": 27.593,
+        "descriptive_group_resampling_interval_mV": [
+          -19.498,
+          32.281
+        ],
+        "win_share_comp": 0.389,
+        "largest_group_error_comp_mV": 164.342,
+        "largest_group_error_comp_id": "CharlesU_2024_Ir_TiN",
+        "largest_group_error_ridge_mV": 175.641,
+        "wilcoxon_p_group_level": 0.010406494140625,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 4,
+            "ridge_median": 20.561,
+            "comp_median": 53.827,
+            "diff_median": 29.876
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 6.497,
+            "comp_median": 37.844,
+            "diff_median": 32.27
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 7,
+            "ridge_median": 40.349,
+            "comp_median": 21.908,
+            "diff_median": -20.21
+          }
+        ],
+        "source_equal_diff_median_mV": 13.979,
+        "leave_one_source_out_diff_median": {
+          "CharlesU_2024": 26.072,
+          "OEDI_8567": -18.893,
+          "UCT_Prague_2024": 32.27
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "Prague-ECOStor-linked": 32.27,
+          "US-DOE-OEDI": -18.893
+        },
+        "comparator_arm": "reduced fixed-slope two-point fit (constrained arm; free 3-coef not identifiable)"
+      },
+      "fewshot_K3": {
+        "n_groups": 18,
+        "n_sources": 3,
+        "n_shared_provenance_blocks": 2,
+        "ridge_median_mV": 8.008,
+        "comp_median_mV": 2.233,
+        "diff_median_mV": -5.832,
+        "descriptive_group_resampling_interval_mV": [
+          -28.658,
+          -2.375
+        ],
+        "win_share_comp": 0.778,
+        "largest_group_error_comp_mV": 114.534,
+        "largest_group_error_comp_id": "CharlesU_2024_Ir_TiN",
+        "largest_group_error_ridge_mV": 48.439,
+        "wilcoxon_p_group_level": 0.0076904296875,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 4,
+            "ridge_median": 21.377,
+            "comp_median": 24.221,
+            "diff_median": 2.844
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 6.665,
+            "comp_median": 0.895,
+            "diff_median": -4.96
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 7,
+            "ridge_median": 34.484,
+            "comp_median": 2.567,
+            "diff_median": -30.883
+          }
+        ],
+        "source_equal_diff_median_mV": -11.0,
+        "leave_one_source_out_diff_median": {
+          "CharlesU_2024": -7.305,
+          "OEDI_8567": -26.71,
+          "UCT_Prague_2024": -4.117
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "Prague-ECOStor-linked": -4.96,
+          "US-DOE-OEDI": -26.71
+        },
+        "comparator_arm": "free target-only Tafel-ohmic fit"
+      },
+      "fewshot_K4": {
+        "n_groups": 17,
+        "n_sources": 3,
+        "n_shared_provenance_blocks": 2,
+        "ridge_median_mV": 6.938,
+        "comp_median_mV": 0.729,
+        "diff_median_mV": -4.814,
+        "descriptive_group_resampling_interval_mV": [
+          -20.832,
+          -2.742
+        ],
+        "win_share_comp": 0.941,
+        "largest_group_error_comp_mV": 28.169,
+        "largest_group_error_comp_id": "CharlesU_2024_Ir_TiC",
+        "largest_group_error_ridge_mV": 31.426,
+        "wilcoxon_p_group_level": 4.57763671875e-05,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 3,
+            "ridge_median": 8.351,
+            "comp_median": 10.112,
+            "diff_median": -0.602
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 5.246,
+            "comp_median": 0.684,
+            "diff_median": -4.387
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 7,
+            "ridge_median": 22.168,
+            "comp_median": 0.832,
+            "diff_median": -21.495
+          }
+        ],
+        "source_equal_diff_median_mV": -8.828,
+        "leave_one_source_out_diff_median": {
+          "CharlesU_2024": -5.22,
+          "OEDI_8567": -20.079,
+          "UCT_Prague_2024": -4.287
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "Prague-ECOStor-linked": -4.387,
+          "US-DOE-OEDI": -20.079
+        },
+        "comparator_arm": "free target-only Tafel-ohmic fit"
+      },
+      "extrap_paper": {
+        "n_groups": 15,
+        "n_sources": 3,
+        "n_shared_provenance_blocks": 2,
+        "ridge_median_mV": 84.476,
+        "comp_median_mV": 577.395,
+        "diff_median_mV": 556.35,
+        "descriptive_group_resampling_interval_mV": [
+          105.283,
+          585.109
+        ],
+        "win_share_comp": 0.0,
+        "largest_group_error_comp_mV": 1051.056,
+        "largest_group_error_comp_id": "CharlesU_2024_Ir_TiO2",
+        "largest_group_error_ridge_mV": 158.488,
+        "wilcoxon_p_group_level": 6.103515625e-05,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 2,
+            "ridge_median": 92.624,
+            "comp_median": 957.834,
+            "diff_median": 865.21
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 21.045,
+            "comp_median": 601.587,
+            "diff_median": 580.609
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 6,
+            "ridge_median": 152.908,
+            "comp_median": 253.295,
+            "diff_median": 101.715
+          }
+        ],
+        "source_equal_diff_median_mV": 515.845,
+        "leave_one_source_out_diff_median": {
+          "CharlesU_2024": 495.235,
+          "OEDI_8567": 142.972,
+          "UCT_Prague_2024": 585.109
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "Prague-ECOStor-linked": 580.609,
+          "US-DOE-OEDI": 142.972
+        },
+        "comparator_arm": "reduced fixed-slope two-point fit (constrained arm)"
+      },
+      "zeroshot": {
+        "n_groups": 18,
+        "n_sources": 3,
+        "n_shared_provenance_blocks": 2,
+        "ridge_median_mV": 105.906,
+        "comp_median_mV": 106.087,
+        "diff_median_mV": 0.355,
+        "descriptive_group_resampling_interval_mV": [
+          -0.543,
+          2.025
+        ],
+        "win_share_comp": 0.5,
+        "largest_group_error_comp_mV": 361.098,
+        "largest_group_error_comp_id": "UCT_Prague_2024_curve1",
+        "largest_group_error_ridge_mV": 359.02,
+        "wilcoxon_p_group_level": 0.15404510498046875,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 4,
+            "ridge_median": 120.277,
+            "comp_median": 122.406,
+            "diff_median": 1.151
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 16.726,
+            "comp_median": 15.667,
+            "diff_median": -0.722
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 7,
+            "ridge_median": 327.325,
+            "comp_median": 329.494,
+            "diff_median": 2.078
+          }
+        ],
+        "source_equal_diff_median_mV": 0.836,
+        "leave_one_source_out_diff_median": {
+          "CharlesU_2024": -0.124,
+          "OEDI_8567": 2.024,
+          "UCT_Prague_2024": -0.34
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "Prague-ECOStor-linked": -0.722,
+          "US-DOE-OEDI": 2.024
+        },
+        "comparator_arm": "source-pooled Tafel line (source-model baseline)"
+      }
+    },
+    "T2_NREL_stack": {
+      "fewshot_K2": {
+        "n_groups": 1,
+        "n_sources": 1,
+        "n_shared_provenance_blocks": 1,
+        "ridge_median_mV": 4.721,
+        "comp_median_mV": 18.252,
+        "diff_median_mV": 13.531,
+        "descriptive_group_resampling_interval_mV": null,
+        "win_share_comp": 0.0,
+        "largest_group_error_comp_mV": 18.252,
+        "largest_group_error_comp_id": "NREL_ARIES_MC250_2025_wind_characterization",
+        "largest_group_error_ridge_mV": 4.721,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 4.721,
+            "comp_median": 18.252,
+            "diff_median": 13.531
+          }
+        ],
+        "source_equal_diff_median_mV": 13.531,
+        "comparator_arm": "reduced fixed-slope two-point fit (constrained arm; free 3-coef not identifiable)"
+      },
+      "fewshot_K3": {
+        "n_groups": 1,
+        "n_sources": 1,
+        "n_shared_provenance_blocks": 1,
+        "ridge_median_mV": 3.747,
+        "comp_median_mV": 0.485,
+        "diff_median_mV": -3.262,
+        "descriptive_group_resampling_interval_mV": null,
+        "win_share_comp": 1.0,
+        "largest_group_error_comp_mV": 0.485,
+        "largest_group_error_comp_id": "NREL_ARIES_MC250_2025_wind_characterization",
+        "largest_group_error_ridge_mV": 3.747,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 3.747,
+            "comp_median": 0.485,
+            "diff_median": -3.262
+          }
+        ],
+        "source_equal_diff_median_mV": -3.262,
+        "comparator_arm": "free target-only Tafel-ohmic fit"
+      },
+      "fewshot_K4": {
+        "n_groups": 1,
+        "n_sources": 1,
+        "n_shared_provenance_blocks": 1,
+        "ridge_median_mV": 2.778,
+        "comp_median_mV": 0.368,
+        "diff_median_mV": -2.41,
+        "descriptive_group_resampling_interval_mV": null,
+        "win_share_comp": 1.0,
+        "largest_group_error_comp_mV": 0.368,
+        "largest_group_error_comp_id": "NREL_ARIES_MC250_2025_wind_characterization",
+        "largest_group_error_ridge_mV": 2.778,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 2.778,
+            "comp_median": 0.368,
+            "diff_median": -2.41
+          }
+        ],
+        "source_equal_diff_median_mV": -2.41,
+        "comparator_arm": "free target-only Tafel-ohmic fit"
+      },
+      "extrap_paper": {
+        "n_groups": 1,
+        "n_sources": 1,
+        "n_shared_provenance_blocks": 1,
+        "ridge_median_mV": 72.125,
+        "comp_median_mV": 132.558,
+        "diff_median_mV": 60.433,
+        "descriptive_group_resampling_interval_mV": null,
+        "win_share_comp": 0.0,
+        "largest_group_error_comp_mV": 132.558,
+        "largest_group_error_comp_id": "NREL_ARIES_MC250_2025_wind_characterization",
+        "largest_group_error_ridge_mV": 72.125,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 72.125,
+            "comp_median": 132.558,
+            "diff_median": 60.433
+          }
+        ],
+        "source_equal_diff_median_mV": 60.433,
+        "comparator_arm": "reduced fixed-slope two-point fit (constrained arm)"
+      },
+      "zeroshot": {
+        "n_groups": 1,
+        "n_sources": 1,
+        "n_shared_provenance_blocks": 1,
+        "ridge_median_mV": 75.909,
+        "comp_median_mV": 182.862,
+        "diff_median_mV": 106.952,
+        "descriptive_group_resampling_interval_mV": null,
+        "win_share_comp": 0.0,
+        "largest_group_error_comp_mV": 182.862,
+        "largest_group_error_comp_id": "NREL_ARIES_MC250_2025_wind_characterization",
+        "largest_group_error_ridge_mV": 75.909,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 75.909,
+            "comp_median": 182.862,
+            "diff_median": 106.952
+          }
+        ],
+        "source_equal_diff_median_mV": 106.952,
+        "comparator_arm": "source-pooled Tafel line (source-model baseline)"
+      }
+    },
+    "T3_external_PEM": {
+      "fewshot_K2": {
+        "n_groups": 12,
+        "n_sources": 3,
+        "n_shared_provenance_blocks": 3,
+        "ridge_median_mV": 38.277,
+        "comp_median_mV": 44.99,
+        "diff_median_mV": 13.542,
+        "descriptive_group_resampling_interval_mV": [
+          2.535,
+          63.854
+        ],
+        "win_share_comp": 0.083,
+        "largest_group_error_comp_mV": 107.453,
+        "largest_group_error_comp_id": "Brundiers_PtNano",
+        "largest_group_error_ridge_mV": 50.22,
+        "wilcoxon_p_group_level": 0.0068359375,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 19.884,
+            "comp_median": 88.246,
+            "diff_median": 68.414
+          },
+          {
+            "source": "Krammer_AIT_2026",
+            "n_groups": 6,
+            "ridge_median": 42.648,
+            "comp_median": 42.68,
+            "diff_median": 2.535
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 11.083,
+            "comp_median": 35.592,
+            "diff_median": 24.508
+          }
+        ],
+        "source_equal_diff_median_mV": 31.819,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": 3.148,
+          "Krammer_AIT_2026": 63.854,
+          "Tan_NatComm_2025": 4.291
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "source::Brundiers_LUH_2025": 3.148,
+          "source::Krammer_AIT_2026": 63.854,
+          "source::Tan_NatComm_2025": 4.291
+        },
+        "comparator_arm": "reduced fixed-slope two-point fit (constrained arm; free 3-coef not identifiable)"
+      },
+      "fewshot_K3": {
+        "n_groups": 12,
+        "n_sources": 3,
+        "n_shared_provenance_blocks": 3,
+        "ridge_median_mV": 32.817,
+        "comp_median_mV": 8.103,
+        "diff_median_mV": -17.695,
+        "descriptive_group_resampling_interval_mV": [
+          -30.069,
+          -3.414
+        ],
+        "win_share_comp": 1.0,
+        "largest_group_error_comp_mV": 36.062,
+        "largest_group_error_comp_id": "Brundiers_PtNano",
+        "largest_group_error_ridge_mV": 45.51,
+        "wilcoxon_p_group_level": 0.00048828125,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 18.948,
+            "comp_median": 14.364,
+            "diff_median": -5.038
+          },
+          {
+            "source": "Krammer_AIT_2026",
+            "n_groups": 6,
+            "ridge_median": 36.253,
+            "comp_median": 5.89,
+            "diff_median": -30.069
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 8.989,
+            "comp_median": 8.103,
+            "diff_median": -0.886
+          }
+        ],
+        "source_equal_diff_median_mV": -11.998,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": -28.412,
+          "Krammer_AIT_2026": -3.414,
+          "Tan_NatComm_2025": -26.782
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "source::Brundiers_LUH_2025": -28.412,
+          "source::Krammer_AIT_2026": -3.414,
+          "source::Tan_NatComm_2025": -26.782
+        },
+        "comparator_arm": "free target-only Tafel-ohmic fit"
+      },
+      "fewshot_K4": {
+        "n_groups": 12,
+        "n_sources": 3,
+        "n_shared_provenance_blocks": 3,
+        "ridge_median_mV": 22.515,
+        "comp_median_mV": 3.649,
+        "diff_median_mV": -11.804,
+        "descriptive_group_resampling_interval_mV": [
+          -21.894,
+          -3.355
+        ],
+        "win_share_comp": 1.0,
+        "largest_group_error_comp_mV": 37.907,
+        "largest_group_error_comp_id": "Brundiers_PtNano",
+        "largest_group_error_ridge_mV": 42.075,
+        "wilcoxon_p_group_level": 0.00048828125,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 18.749,
+            "comp_median": 15.394,
+            "diff_median": -3.578
+          },
+          {
+            "source": "Krammer_AIT_2026",
+            "n_groups": 6,
+            "ridge_median": 23.983,
+            "comp_median": 2.478,
+            "diff_median": -21.894
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 6.025,
+            "comp_median": 4.649,
+            "diff_median": -1.377
+          }
+        ],
+        "source_equal_diff_median_mV": -8.95,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": -20.518,
+          "Krammer_AIT_2026": -3.355,
+          "Tan_NatComm_2025": -19.642
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "source::Brundiers_LUH_2025": -20.518,
+          "source::Krammer_AIT_2026": -3.355,
+          "source::Tan_NatComm_2025": -19.642
+        },
+        "comparator_arm": "free target-only Tafel-ohmic fit"
+      },
+      "extrap_paper": {
+        "n_groups": 6,
+        "n_sources": 2,
+        "n_shared_provenance_blocks": 2,
+        "ridge_median_mV": 108.912,
+        "comp_median_mV": 1437.496,
+        "diff_median_mV": 1391.447,
+        "descriptive_group_resampling_interval_mV": [
+          781.46,
+          1400.728
+        ],
+        "win_share_comp": 0.0,
+        "largest_group_error_comp_mV": 1550.52,
+        "largest_group_error_comp_id": "Brundiers_PtNano",
+        "largest_group_error_ridge_mV": 163.572,
+        "wilcoxon_p_group_level": 0.03125,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 75.195,
+            "comp_median": 1472.908,
+            "diff_median": 1397.714
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 122.993,
+            "comp_median": 904.452,
+            "diff_median": 781.46
+          }
+        ],
+        "source_equal_diff_median_mV": 1089.587,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": 781.46,
+          "Tan_NatComm_2025": 1397.714
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "source::Brundiers_LUH_2025": 781.46,
+          "source::Tan_NatComm_2025": 1397.714
+        },
+        "comparator_arm": "reduced fixed-slope two-point fit (constrained arm)"
+      },
+      "zeroshot": {
+        "n_groups": 12,
+        "n_sources": 3,
+        "n_shared_provenance_blocks": 3,
+        "ridge_median_mV": 56.585,
+        "comp_median_mV": 85.311,
+        "diff_median_mV": 24.214,
+        "descriptive_group_resampling_interval_mV": [
+          23.342,
+          30.915
+        ],
+        "win_share_comp": 0.0,
+        "largest_group_error_comp_mV": 124.248,
+        "largest_group_error_comp_id": "Brundiers_PtNano",
+        "largest_group_error_ridge_mV": 110.364,
+        "wilcoxon_p_group_level": 0.00048828125,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 51.343,
+            "comp_median": 86.301,
+            "diff_median": 33.443
+          },
+          {
+            "source": "Krammer_AIT_2026",
+            "n_groups": 6,
+            "ridge_median": 46.627,
+            "comp_median": 70.179,
+            "diff_median": 23.705
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 108.376,
+            "comp_median": 109.204,
+            "diff_median": 0.828
+          }
+        ],
+        "source_equal_diff_median_mV": 19.325,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": 23.504,
+          "Krammer_AIT_2026": 30.915,
+          "Tan_NatComm_2025": 25.529
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "source::Brundiers_LUH_2025": 23.504,
+          "source::Krammer_AIT_2026": 30.915,
+          "source::Tan_NatComm_2025": 25.529
+        },
+        "comparator_arm": "source-pooled Tafel line (source-model baseline)"
+      }
+    },
+    "T4_field_PEM": {
+      "fewshot_K2": {
+        "n_groups": 4,
+        "n_sources": 1,
+        "n_shared_provenance_blocks": 1,
+        "ridge_median_mV": 7.108,
+        "comp_median_mV": 45.798,
+        "diff_median_mV": 37.278,
+        "descriptive_group_resampling_interval_mV": [
+          34.264,
+          40.104
+        ],
+        "win_share_comp": 0.0,
+        "largest_group_error_comp_mV": 49.72,
+        "largest_group_error_comp_id": "PEM_Cell5",
+        "largest_group_error_ridge_mV": 15.097,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "FZJ_wind",
+            "n_groups": 4,
+            "ridge_median": 7.108,
+            "comp_median": 45.798,
+            "diff_median": 37.278
+          }
+        ],
+        "source_equal_diff_median_mV": 37.278,
+        "comparator_arm": "reduced fixed-slope two-point fit (constrained arm; free 3-coef not identifiable)"
+      },
+      "fewshot_K3": {
+        "n_groups": 4,
+        "n_sources": 1,
+        "n_shared_provenance_blocks": 1,
+        "ridge_median_mV": 5.211,
+        "comp_median_mV": 5.424,
+        "diff_median_mV": 0.039,
+        "descriptive_group_resampling_interval_mV": [
+          -1.669,
+          1.354
+        ],
+        "win_share_comp": 0.25,
+        "largest_group_error_comp_mV": 14.733,
+        "largest_group_error_comp_id": "PEM_Cell5",
+        "largest_group_error_ridge_mV": 16.402,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "FZJ_wind",
+            "n_groups": 4,
+            "ridge_median": 5.211,
+            "comp_median": 5.424,
+            "diff_median": 0.039
+          }
+        ],
+        "source_equal_diff_median_mV": 0.039,
+        "comparator_arm": "free target-only Tafel-ohmic fit"
+      },
+      "fewshot_K4": {
+        "n_groups": 4,
+        "n_sources": 1,
+        "n_shared_provenance_blocks": 1,
+        "ridge_median_mV": 5.791,
+        "comp_median_mV": 6.718,
+        "diff_median_mV": 0.927,
+        "descriptive_group_resampling_interval_mV": [
+          -1.824,
+          1.619
+        ],
+        "win_share_comp": 0.25,
+        "largest_group_error_comp_mV": 10.47,
+        "largest_group_error_comp_id": "PEM_Cell5",
+        "largest_group_error_ridge_mV": 12.295,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "FZJ_wind",
+            "n_groups": 4,
+            "ridge_median": 5.791,
+            "comp_median": 6.718,
+            "diff_median": 0.927
+          }
+        ],
+        "source_equal_diff_median_mV": 0.927,
+        "comparator_arm": "free target-only Tafel-ohmic fit"
+      },
+      "extrap_paper": {
+        "n_groups": 4,
+        "n_sources": 1,
+        "n_shared_provenance_blocks": 1,
+        "ridge_median_mV": 47.961,
+        "comp_median_mV": 886.491,
+        "diff_median_mV": 838.53,
+        "descriptive_group_resampling_interval_mV": [
+          614.553,
+          929.389
+        ],
+        "win_share_comp": 0.0,
+        "largest_group_error_comp_mV": 955.952,
+        "largest_group_error_comp_id": "PEM_Cell4",
+        "largest_group_error_ridge_mV": 74.422,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "FZJ_wind",
+            "n_groups": 4,
+            "ridge_median": 47.961,
+            "comp_median": 886.491,
+            "diff_median": 838.53
+          }
+        ],
+        "source_equal_diff_median_mV": 838.53,
+        "comparator_arm": "reduced fixed-slope two-point fit (constrained arm)"
+      },
+      "zeroshot": {
+        "n_groups": 4,
+        "n_sources": 1,
+        "n_shared_provenance_blocks": 1,
+        "ridge_median_mV": 40.837,
+        "comp_median_mV": 41.897,
+        "diff_median_mV": 1.059,
+        "descriptive_group_resampling_interval_mV": [
+          0.661,
+          1.632
+        ],
+        "win_share_comp": 0.0,
+        "largest_group_error_comp_mV": 54.944,
+        "largest_group_error_comp_id": "PEM_Cell5",
+        "largest_group_error_ridge_mV": 53.311,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "FZJ_wind",
+            "n_groups": 4,
+            "ridge_median": 40.837,
+            "comp_median": 41.897,
+            "diff_median": 1.059
+          }
+        ],
+        "source_equal_diff_median_mV": 1.059,
+        "comparator_arm": "source-pooled Tafel line (source-model baseline)"
+      }
+    },
+    "AllPEM_T1T2T3T4": {
+      "fewshot_K2": {
+        "n_groups": 35,
+        "n_sources": 8,
+        "n_shared_provenance_blocks": 7,
+        "ridge_median_mV": 16.838,
+        "comp_median_mV": 39.405,
+        "diff_median_mV": 26.789,
+        "descriptive_group_resampling_interval_mV": [
+          3.725,
+          32.291
+        ],
+        "win_share_comp": 0.229,
+        "largest_group_error_comp_mV": 164.342,
+        "largest_group_error_comp_id": "CharlesU_2024_Ir_TiN",
+        "largest_group_error_ridge_mV": 175.641,
+        "wilcoxon_p_group_level": 5.452072946354747e-05,
+        "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 19.884,
+            "comp_median": 88.246,
+            "diff_median": 68.414
+          },
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 4,
+            "ridge_median": 20.561,
+            "comp_median": 53.827,
+            "diff_median": 29.876
+          },
+          {
+            "source": "FZJ_wind",
+            "n_groups": 4,
+            "ridge_median": 7.108,
+            "comp_median": 45.798,
+            "diff_median": 37.278
+          },
+          {
+            "source": "Krammer_AIT_2026",
+            "n_groups": 6,
+            "ridge_median": 42.648,
+            "comp_median": 42.68,
+            "diff_median": 2.535
+          },
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 4.721,
+            "comp_median": 18.252,
+            "diff_median": 13.531
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 6.497,
+            "comp_median": 37.844,
+            "diff_median": 32.27
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 11.083,
+            "comp_median": 35.592,
+            "diff_median": 24.508
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 7,
+            "ridge_median": 40.349,
+            "comp_median": 21.908,
+            "diff_median": -20.21
+          }
+        ],
+        "source_equal_diff_median_mV": 23.525,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": 22.86,
+          "CharlesU_2024": 26.789,
+          "FZJ_wind": 22.86,
+          "Krammer_AIT_2026": 31.926,
+          "NREL_MC250": 28.037,
+          "OEDI_8567": 17.879,
+          "Tan_NatComm_2025": 29.284,
+          "UCT_Prague_2024": 32.098
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "source::Brundiers_LUH_2025": 22.86,
+          "Prague-ECOStor-linked": 32.098,
+          "US-DOE-OEDI": 17.879,
+          "source::Krammer_AIT_2026": 31.926,
+          "NREL-MC250": 28.037,
+          "FZ-Juelich-linked": 22.86,
+          "source::Tan_NatComm_2025": 29.284
+        },
+        "comparator_arm": "reduced fixed-slope two-point fit (constrained arm; free 3-coef not identifiable)"
+      },
+      "fewshot_K3": {
+        "n_groups": 35,
+        "n_sources": 8,
+        "n_shared_provenance_blocks": 7,
+        "ridge_median_mV": 15.693,
+        "comp_median_mV": 5.356,
+        "diff_median_mV": -4.96,
+        "descriptive_group_resampling_interval_mV": [
+          -25.71,
+          -2.961
+        ],
+        "win_share_comp": 0.8,
+        "largest_group_error_comp_mV": 114.534,
+        "largest_group_error_comp_id": "CharlesU_2024_Ir_TiN",
+        "largest_group_error_ridge_mV": 48.439,
+        "wilcoxon_p_group_level": 1.188291935250163e-05,
+        "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 18.948,
+            "comp_median": 14.364,
+            "diff_median": -5.038
+          },
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 4,
+            "ridge_median": 21.377,
+            "comp_median": 24.221,
+            "diff_median": 2.844
+          },
+          {
+            "source": "FZJ_wind",
+            "n_groups": 4,
+            "ridge_median": 5.211,
+            "comp_median": 5.424,
+            "diff_median": 0.039
+          },
+          {
+            "source": "Krammer_AIT_2026",
+            "n_groups": 6,
+            "ridge_median": 36.253,
+            "comp_median": 5.89,
+            "diff_median": -30.069
+          },
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 3.747,
+            "comp_median": 0.485,
+            "diff_median": -3.262
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 6.665,
+            "comp_median": 0.895,
+            "diff_median": -4.96
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 8.989,
+            "comp_median": 8.103,
+            "diff_median": -0.886
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 7,
+            "ridge_median": 34.484,
+            "comp_median": 2.567,
+            "diff_median": -30.883
+          }
+        ],
+        "source_equal_diff_median_mV": -9.027,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": -4.96,
+          "CharlesU_2024": -6.704,
+          "FZJ_wind": -6.704,
+          "Krammer_AIT_2026": -3.867,
+          "NREL_MC250": -5.584,
+          "OEDI_8567": -5.038,
+          "Tan_NatComm_2025": -6.208,
+          "UCT_Prague_2024": -3.992
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "source::Brundiers_LUH_2025": -4.96,
+          "Prague-ECOStor-linked": -4.618,
+          "US-DOE-OEDI": -5.038,
+          "source::Krammer_AIT_2026": -3.867,
+          "NREL-MC250": -5.584,
+          "FZ-Juelich-linked": -6.704,
+          "source::Tan_NatComm_2025": -6.208
+        },
+        "comparator_arm": "free target-only Tafel-ohmic fit"
+      },
+      "fewshot_K4": {
+        "n_groups": 34,
+        "n_sources": 8,
+        "n_shared_provenance_blocks": 7,
+        "ridge_median_mV": 11.6,
+        "comp_median_mV": 2.102,
+        "diff_median_mV": -4.287,
+        "descriptive_group_resampling_interval_mV": [
+          -19.327,
+          -2.742
+        ],
+        "win_share_comp": 0.882,
+        "largest_group_error_comp_mV": 37.907,
+        "largest_group_error_comp_id": "Brundiers_PtNano",
+        "largest_group_error_ridge_mV": 42.075,
+        "wilcoxon_p_group_level": 2.4097971618175507e-08,
+        "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 18.749,
+            "comp_median": 15.394,
+            "diff_median": -3.578
+          },
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 3,
+            "ridge_median": 8.351,
+            "comp_median": 10.112,
+            "diff_median": -0.602
+          },
+          {
+            "source": "FZJ_wind",
+            "n_groups": 4,
+            "ridge_median": 5.791,
+            "comp_median": 6.718,
+            "diff_median": 0.927
+          },
+          {
+            "source": "Krammer_AIT_2026",
+            "n_groups": 6,
+            "ridge_median": 23.983,
+            "comp_median": 2.478,
+            "diff_median": -21.894
+          },
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 2.778,
+            "comp_median": 0.368,
+            "diff_median": -2.41
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 5.246,
+            "comp_median": 0.684,
+            "diff_median": -4.387
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 6.025,
+            "comp_median": 4.649,
+            "diff_median": -1.377
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 7,
+            "ridge_median": 22.168,
+            "comp_median": 0.832,
+            "diff_median": -21.495
+          }
+        ],
+        "source_equal_diff_median_mV": -6.852,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": -4.601,
+          "CharlesU_2024": -4.387,
+          "FZJ_wind": -4.601,
+          "Krammer_AIT_2026": -3.578,
+          "NREL_MC250": -4.302,
+          "OEDI_8567": -3.768,
+          "Tan_NatComm_2025": -4.344,
+          "UCT_Prague_2024": -3.768
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "source::Brundiers_LUH_2025": -4.601,
+          "Prague-ECOStor-linked": -4.22,
+          "US-DOE-OEDI": -3.768,
+          "source::Krammer_AIT_2026": -3.578,
+          "NREL-MC250": -4.302,
+          "FZ-Juelich-linked": -4.601,
+          "source::Tan_NatComm_2025": -4.344
+        },
+        "comparator_arm": "free target-only Tafel-ohmic fit"
+      },
+      "extrap_paper": {
+        "n_groups": 26,
+        "n_sources": 7,
+        "n_shared_provenance_blocks": 6,
+        "ridge_median_mV": 73.274,
+        "comp_median_mV": 620.057,
+        "diff_median_mV": 599.375,
+        "descriptive_group_resampling_interval_mV": [
+          535.69,
+          804.298
+        ],
+        "win_share_comp": 0.0,
+        "largest_group_error_comp_mV": 1550.52,
+        "largest_group_error_comp_id": "Brundiers_PtNano",
+        "largest_group_error_ridge_mV": 163.572,
+        "wilcoxon_p_group_level": 2.9802322387695312e-08,
+        "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 75.195,
+            "comp_median": 1472.908,
+            "diff_median": 1397.714
+          },
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 2,
+            "ridge_median": 92.624,
+            "comp_median": 957.834,
+            "diff_median": 865.21
+          },
+          {
+            "source": "FZJ_wind",
+            "n_groups": 4,
+            "ridge_median": 47.961,
+            "comp_median": 886.491,
+            "diff_median": 838.53
+          },
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 72.125,
+            "comp_median": 132.558,
+            "diff_median": 60.433
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 21.045,
+            "comp_median": 601.587,
+            "diff_median": 580.609
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 122.993,
+            "comp_median": 904.452,
+            "diff_median": 781.46
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 6,
+            "ridge_median": 152.908,
+            "comp_median": 253.295,
+            "diff_median": 101.715
+          }
+        ],
+        "source_equal_diff_median_mV": 660.81,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": 582.859,
+          "CharlesU_2024": 586.809,
+          "FZJ_wind": 582.859,
+          "NREL_MC250": 610.241,
+          "OEDI_8567": 780.136,
+          "Tan_NatComm_2025": 586.809,
+          "UCT_Prague_2024": 776.356
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "source::Brundiers_LUH_2025": 582.859,
+          "Prague-ECOStor-linked": 693.564,
+          "US-DOE-OEDI": 780.136,
+          "NREL-MC250": 610.241,
+          "FZ-Juelich-linked": 582.859,
+          "source::Tan_NatComm_2025": 586.809
+        },
+        "comparator_arm": "reduced fixed-slope two-point fit (constrained arm)"
+      },
+      "zeroshot": {
+        "n_groups": 35,
+        "n_sources": 8,
+        "n_shared_provenance_blocks": 7,
+        "ridge_median_mV": 55.176,
+        "comp_median_mV": 78.527,
+        "diff_median_mV": 1.941,
+        "descriptive_group_resampling_interval_mV": [
+          0.803,
+          3.532
+        ],
+        "win_share_comp": 0.257,
+        "largest_group_error_comp_mV": 361.098,
+        "largest_group_error_comp_id": "UCT_Prague_2024_curve1",
+        "largest_group_error_ridge_mV": 359.02,
+        "wilcoxon_p_group_level": 2.156151458621025e-05,
+        "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 51.343,
+            "comp_median": 86.301,
+            "diff_median": 33.443
+          },
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 4,
+            "ridge_median": 120.277,
+            "comp_median": 122.406,
+            "diff_median": 1.151
+          },
+          {
+            "source": "FZJ_wind",
+            "n_groups": 4,
+            "ridge_median": 40.837,
+            "comp_median": 41.897,
+            "diff_median": 1.059
+          },
+          {
+            "source": "Krammer_AIT_2026",
+            "n_groups": 6,
+            "ridge_median": 46.627,
+            "comp_median": 70.179,
+            "diff_median": 23.705
+          },
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 75.909,
+            "comp_median": 182.862,
+            "diff_median": 106.952
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 16.726,
+            "comp_median": 15.667,
+            "diff_median": -0.722
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 108.376,
+            "comp_median": 109.204,
+            "diff_median": 0.828
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 7,
+            "ridge_median": 327.325,
+            "comp_median": 329.494,
+            "diff_median": 2.078
+          }
+        ],
+        "source_equal_diff_median_mV": 21.062,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": 1.576,
+          "CharlesU_2024": 2.024,
+          "FZJ_wind": 2.078,
+          "Krammer_AIT_2026": 1.1,
+          "NREL_MC250": 1.787,
+          "OEDI_8567": 2.128,
+          "Tan_NatComm_2025": 2.024,
+          "UCT_Prague_2024": 1.338
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "source::Brundiers_LUH_2025": 1.576,
+          "Prague-ECOStor-linked": 1.366,
+          "US-DOE-OEDI": 2.128,
+          "source::Krammer_AIT_2026": 1.1,
+          "NREL-MC250": 1.787,
+          "FZ-Juelich-linked": 2.078,
+          "source::Tan_NatComm_2025": 2.024
+        },
+        "comparator_arm": "source-pooled Tafel line (source-model baseline)"
+      }
+    },
+    "T5alk_alkaline": {
+      "fewshot_K2": {
+        "n_groups": 41,
+        "n_sources": 8,
+        "n_shared_provenance_blocks": 8,
+        "ridge_median_mV": 27.458,
+        "comp_median_mV": 17.872,
+        "diff_median_mV": -14.399,
+        "descriptive_group_resampling_interval_mV": [
+          -19.284,
+          -2.647
+        ],
+        "win_share_comp": 0.659,
+        "largest_group_error_comp_mV": 220.733,
+        "largest_group_error_comp_id": "commercial_AWE_48cell_80C",
+        "largest_group_error_ridge_mV": 212.015,
+        "wilcoxon_p_group_level": 0.0002881436976167606,
+        "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+        "per_source": [
+          {
+            "source": "FZJ_wind",
+            "n_groups": 1,
+            "ridge_median": 83.666,
+            "comp_median": 73.343,
+            "diff_median": -10.323
+          },
+          {
+            "source": "hodges_2022_capillary_fed_alkaline",
+            "n_groups": 1,
+            "ridge_median": 18.619,
+            "comp_median": 9.682,
+            "diff_median": -8.937
+          },
+          {
+            "source": "mendeley_raney_ni_tthzg5wf2f",
+            "n_groups": 1,
+            "ridge_median": 24.091,
+            "comp_median": 6.995,
+            "diff_median": -17.096
+          },
+          {
+            "source": "ppuranen_electrolyzer_modelling_toolbox",
+            "n_groups": 1,
+            "ridge_median": 36.818,
+            "comp_median": 6.439,
+            "diff_median": -30.38
+          },
+          {
+            "source": "wan_2022_oriented_intergrowth_awe",
+            "n_groups": 18,
+            "ridge_median": 23.62,
+            "comp_median": 19.38,
+            "diff_median": -11.44
+          },
+          {
+            "source": "xia_2023",
+            "n_groups": 3,
+            "ridge_median": 170.967,
+            "comp_median": 186.223,
+            "diff_median": 8.718
+          },
+          {
+            "source": "you_2025_pmcm_industrial_awe",
+            "n_groups": 8,
+            "ridge_median": 36.188,
+            "comp_median": 19.417,
+            "diff_median": -19.7
+          },
+          {
+            "source": "zuo_2023_ru_cu_ael",
+            "n_groups": 8,
+            "ridge_median": 27.498,
+            "comp_median": 8.931,
+            "diff_median": -20.129
+          }
+        ],
+        "source_equal_diff_median_mV": -13.661,
+        "leave_one_source_out_diff_median": {
+          "FZJ_wind": -14.434,
+          "hodges_2022_capillary_fed_alkaline": -14.434,
+          "mendeley_raney_ni_tthzg5wf2f": -14.124,
+          "ppuranen_electrolyzer_modelling_toolbox": -14.124,
+          "wan_2022_oriented_intergrowth_awe": -17.096,
+          "xia_2023": -14.948,
+          "you_2025_pmcm_industrial_awe": -13.85,
+          "zuo_2023_ru_cu_ael": -10.579
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "FZ-Juelich-linked": -14.434,
+          "source::ppuranen_electrolyzer_modelling_toolbox": -14.124,
+          "source::hodges_2022_capillary_fed_alkaline": -14.434,
+          "source::zuo_2023_ru_cu_ael": -10.579,
+          "source::wan_2022_oriented_intergrowth_awe": -17.096,
+          "source::you_2025_pmcm_industrial_awe": -13.85,
+          "source::mendeley_raney_ni_tthzg5wf2f": -14.124,
+          "source::xia_2023": -14.948
+        },
+        "comparator_arm": "reduced fixed-slope two-point fit (constrained arm; free 3-coef not identifiable)"
+      },
+      "fewshot_K3": {
+        "n_groups": 40,
+        "n_sources": 8,
+        "n_shared_provenance_blocks": 8,
+        "ridge_median_mV": 25.503,
+        "comp_median_mV": 11.806,
+        "diff_median_mV": -13.113,
+        "descriptive_group_resampling_interval_mV": [
+          -20.739,
+          -4.867
+        ],
+        "win_share_comp": 0.75,
+        "largest_group_error_comp_mV": 1636.307,
+        "largest_group_error_comp_id": "AlkaliData.mat::AlkaliUI_first_column",
+        "largest_group_error_ridge_mV": 220.378,
+        "wilcoxon_p_group_level": 0.00024816789118631277,
+        "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+        "per_source": [
+          {
+            "source": "FZJ_wind",
+            "n_groups": 1,
+            "ridge_median": 88.035,
+            "comp_median": 72.031,
+            "diff_median": -16.004
+          },
+          {
+            "source": "hodges_2022_capillary_fed_alkaline",
+            "n_groups": 1,
+            "ridge_median": 20.075,
+            "comp_median": 12.432,
+            "diff_median": -7.644
+          },
+          {
+            "source": "mendeley_raney_ni_tthzg5wf2f",
+            "n_groups": 1,
+            "ridge_median": 20.351,
+            "comp_median": 4.297,
+            "diff_median": -16.055
+          },
+          {
+            "source": "ppuranen_electrolyzer_modelling_toolbox",
+            "n_groups": 1,
+            "ridge_median": 35.349,
+            "comp_median": 1636.307,
+            "diff_median": 1600.957
+          },
+          {
+            "source": "wan_2022_oriented_intergrowth_awe",
+            "n_groups": 18,
+            "ridge_median": 18.916,
+            "comp_median": 11.221,
+            "diff_median": -6.285
+          },
+          {
+            "source": "xia_2023",
+            "n_groups": 2,
+            "ridge_median": 206.8,
+            "comp_median": 717.654,
+            "diff_median": 510.855
+          },
+          {
+            "source": "you_2025_pmcm_industrial_awe",
+            "n_groups": 8,
+            "ridge_median": 26.389,
+            "comp_median": 10.79,
+            "diff_median": -17.78
+          },
+          {
+            "source": "zuo_2023_ru_cu_ael",
+            "n_groups": 8,
+            "ridge_median": 26.6,
+            "comp_median": 12.155,
+            "diff_median": -13.348
+          }
+        ],
+        "source_equal_diff_median_mV": 254.337,
+        "leave_one_source_out_diff_median": {
+          "FZJ_wind": -12.918,
+          "hodges_2022_capillary_fed_alkaline": -13.309,
+          "mendeley_raney_ni_tthzg5wf2f": -12.918,
+          "ppuranen_electrolyzer_modelling_toolbox": -13.309,
+          "wan_2022_oriented_intergrowth_awe": -13.95,
+          "xia_2023": -13.113,
+          "you_2025_pmcm_industrial_awe": -11.014,
+          "zuo_2023_ru_cu_ael": -7.51
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "FZ-Juelich-linked": -12.918,
+          "source::ppuranen_electrolyzer_modelling_toolbox": -13.309,
+          "source::hodges_2022_capillary_fed_alkaline": -13.309,
+          "source::zuo_2023_ru_cu_ael": -7.51,
+          "source::wan_2022_oriented_intergrowth_awe": -13.95,
+          "source::you_2025_pmcm_industrial_awe": -11.014,
+          "source::mendeley_raney_ni_tthzg5wf2f": -12.918,
+          "source::xia_2023": -13.113
+        },
+        "comparator_arm": "free target-only Tafel-ohmic fit"
+      },
+      "fewshot_K4": {
+        "n_groups": 41,
+        "n_sources": 8,
+        "n_shared_provenance_blocks": 8,
+        "ridge_median_mV": 18.262,
+        "comp_median_mV": 6.845,
+        "diff_median_mV": -11.261,
+        "descriptive_group_resampling_interval_mV": [
+          -20.185,
+          -7.926
+        ],
+        "win_share_comp": 0.854,
+        "largest_group_error_comp_mV": 92.714,
+        "largest_group_error_comp_id": "commercial_AWE_48cell_80C",
+        "largest_group_error_ridge_mV": 152.298,
+        "wilcoxon_p_group_level": 1.532134774606675e-08,
+        "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+        "per_source": [
+          {
+            "source": "FZJ_wind",
+            "n_groups": 1,
+            "ridge_median": 69.564,
+            "comp_median": 84.152,
+            "diff_median": 14.588
+          },
+          {
+            "source": "hodges_2022_capillary_fed_alkaline",
+            "n_groups": 1,
+            "ridge_median": 12.851,
+            "comp_median": 1.994,
+            "diff_median": -10.857
+          },
+          {
+            "source": "mendeley_raney_ni_tthzg5wf2f",
+            "n_groups": 1,
+            "ridge_median": 14.023,
+            "comp_median": 4.474,
+            "diff_median": -9.549
+          },
+          {
+            "source": "ppuranen_electrolyzer_modelling_toolbox",
+            "n_groups": 1,
+            "ridge_median": 30.809,
+            "comp_median": 5.892,
+            "diff_median": -24.917
+          },
+          {
+            "source": "wan_2022_oriented_intergrowth_awe",
+            "n_groups": 18,
+            "ridge_median": 17.234,
+            "comp_median": 6.928,
+            "diff_median": -7.824
+          },
+          {
+            "source": "xia_2023",
+            "n_groups": 3,
+            "ridge_median": 136.455,
+            "comp_median": 69.35,
+            "diff_median": -59.584
+          },
+          {
+            "source": "you_2025_pmcm_industrial_awe",
+            "n_groups": 8,
+            "ridge_median": 21.409,
+            "comp_median": 6.872,
+            "diff_median": -14.929
+          },
+          {
+            "source": "zuo_2023_ru_cu_ael",
+            "n_groups": 8,
+            "ridge_median": 18.725,
+            "comp_median": 6.289,
+            "diff_median": -12.057
+          }
+        ],
+        "source_equal_diff_median_mV": -15.641,
+        "leave_one_source_out_diff_median": {
+          "FZJ_wind": -11.523,
+          "hodges_2022_capillary_fed_alkaline": -11.523,
+          "mendeley_raney_ni_tthzg5wf2f": -11.523,
+          "ppuranen_electrolyzer_modelling_toolbox": -11.059,
+          "wan_2022_oriented_intergrowth_awe": -12.328,
+          "xia_2023": -10.203,
+          "you_2025_pmcm_industrial_awe": -11.261,
+          "zuo_2023_ru_cu_ael": -9.549
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "FZ-Juelich-linked": -11.523,
+          "source::ppuranen_electrolyzer_modelling_toolbox": -11.059,
+          "source::hodges_2022_capillary_fed_alkaline": -11.523,
+          "source::zuo_2023_ru_cu_ael": -9.549,
+          "source::wan_2022_oriented_intergrowth_awe": -12.328,
+          "source::you_2025_pmcm_industrial_awe": -11.261,
+          "source::mendeley_raney_ni_tthzg5wf2f": -11.523,
+          "source::xia_2023": -10.203
+        },
+        "comparator_arm": "free target-only Tafel-ohmic fit"
+      },
+      "extrap_paper": {
+        "n_groups": 28,
+        "n_sources": 3,
+        "n_shared_provenance_blocks": 3,
+        "ridge_median_mV": 198.786,
+        "comp_median_mV": 211.296,
+        "diff_median_mV": 21.257,
+        "descriptive_group_resampling_interval_mV": [
+          -80.112,
+          118.353
+        ],
+        "win_share_comp": 0.464,
+        "largest_group_error_comp_mV": 529.949,
+        "largest_group_error_comp_id": "Fig. 4d::Pt-C-CPR||5-stacked SSMs",
+        "largest_group_error_ridge_mV": 636.913,
+        "wilcoxon_p_group_level": 0.479096382856369,
+        "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+        "per_source": [
+          {
+            "source": "wan_2022_oriented_intergrowth_awe",
+            "n_groups": 14,
+            "ridge_median": 268.542,
+            "comp_median": 204.021,
+            "diff_median": -73.693
+          },
+          {
+            "source": "you_2025_pmcm_industrial_awe",
+            "n_groups": 8,
+            "ridge_median": 205.462,
+            "comp_median": 218.03,
+            "diff_median": 51.105
+          },
+          {
+            "source": "zuo_2023_ru_cu_ael",
+            "n_groups": 6,
+            "ridge_median": 64.21,
+            "comp_median": 254.301,
+            "diff_median": 208.198
+          }
+        ],
+        "source_equal_diff_median_mV": 61.87,
+        "leave_one_source_out_diff_median": {
+          "wan_2022_oriented_intergrowth_awe": 89.276,
+          "you_2025_pmcm_industrial_awe": -32.756,
+          "zuo_2023_ru_cu_ael": -3.745
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "source::zuo_2023_ru_cu_ael": -3.745,
+          "source::wan_2022_oriented_intergrowth_awe": 89.276,
+          "source::you_2025_pmcm_industrial_awe": -32.756
+        },
+        "comparator_arm": "reduced fixed-slope two-point fit (constrained arm)"
+      },
+      "zeroshot": {
+        "n_groups": 41,
+        "n_sources": 8,
+        "n_shared_provenance_blocks": 8,
+        "ridge_median_mV": 251.792,
+        "comp_median_mV": 239.809,
+        "diff_median_mV": 8.078,
+        "descriptive_group_resampling_interval_mV": [
+          0.975,
+          19.704
+        ],
+        "win_share_comp": 0.317,
+        "largest_group_error_comp_mV": 773.478,
+        "largest_group_error_comp_id": "Figure 4b::20C",
+        "largest_group_error_ridge_mV": 704.569,
+        "wilcoxon_p_group_level": 0.00451224382595683,
+        "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+        "per_source": [
+          {
+            "source": "FZJ_wind",
+            "n_groups": 1,
+            "ridge_median": 293.987,
+            "comp_median": 302.812,
+            "diff_median": 8.825
+          },
+          {
+            "source": "hodges_2022_capillary_fed_alkaline",
+            "n_groups": 1,
+            "ridge_median": 225.408,
+            "comp_median": 220.598,
+            "diff_median": -4.81
+          },
+          {
+            "source": "mendeley_raney_ni_tthzg5wf2f",
+            "n_groups": 1,
+            "ridge_median": 251.792,
+            "comp_median": 253.283,
+            "diff_median": 1.49
+          },
+          {
+            "source": "ppuranen_electrolyzer_modelling_toolbox",
+            "n_groups": 1,
+            "ridge_median": 585.804,
+            "comp_median": 605.006,
+            "diff_median": 19.202
+          },
+          {
+            "source": "wan_2022_oriented_intergrowth_awe",
+            "n_groups": 18,
+            "ridge_median": 184.879,
+            "comp_median": 227.706,
+            "diff_median": 31.943
+          },
+          {
+            "source": "xia_2023",
+            "n_groups": 3,
+            "ridge_median": 334.92,
+            "comp_median": 342.998,
+            "diff_median": 8.078
+          },
+          {
+            "source": "you_2025_pmcm_industrial_awe",
+            "n_groups": 8,
+            "ridge_median": 540.09,
+            "comp_median": 571.653,
+            "diff_median": -0.255
+          },
+          {
+            "source": "zuo_2023_ru_cu_ael",
+            "n_groups": 8,
+            "ridge_median": 109.361,
+            "comp_median": 111.033,
+            "diff_median": 1.302
+          }
+        ],
+        "source_equal_diff_median_mV": 8.222,
+        "leave_one_source_out_diff_median": {
+          "FZJ_wind": 5.52,
+          "hodges_2022_capillary_fed_alkaline": 8.451,
+          "mendeley_raney_ni_tthzg5wf2f": 8.451,
+          "ppuranen_electrolyzer_modelling_toolbox": 5.52,
+          "wan_2022_oriented_intergrowth_awe": 1.49,
+          "xia_2023": 5.893,
+          "you_2025_pmcm_industrial_awe": 8.825,
+          "zuo_2023_ru_cu_ael": 19.125
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "FZ-Juelich-linked": 5.52,
+          "source::ppuranen_electrolyzer_modelling_toolbox": 5.52,
+          "source::hodges_2022_capillary_fed_alkaline": 8.451,
+          "source::zuo_2023_ru_cu_ael": 19.125,
+          "source::wan_2022_oriented_intergrowth_awe": 1.49,
+          "source::you_2025_pmcm_industrial_awe": 8.825,
+          "source::mendeley_raney_ni_tthzg5wf2f": 8.451,
+          "source::xia_2023": 5.893
+        },
+        "comparator_arm": "source-pooled Tafel line (source-model baseline)"
+      }
+    },
+    "T5_broad_mixed": {
+      "fewshot_K2": {
+        "n_groups": 76,
+        "n_sources": 15,
+        "n_shared_provenance_blocks": 14,
+        "ridge_median_mV": 26.411,
+        "comp_median_mV": 26.566,
+        "diff_median_mV": 1.97,
+        "descriptive_group_resampling_interval_mV": [
+          -12.3,
+          8.849
+        ],
+        "win_share_comp": 0.461,
+        "largest_group_error_comp_mV": 220.733,
+        "largest_group_error_comp_id": "commercial_AWE_48cell_80C",
+        "largest_group_error_ridge_mV": 212.015,
+        "wilcoxon_p_group_level": 0.4781399962907411,
+        "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 19.884,
+            "comp_median": 88.246,
+            "diff_median": 68.414
+          },
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 4,
+            "ridge_median": 20.561,
+            "comp_median": 53.827,
+            "diff_median": 29.876
+          },
+          {
+            "source": "FZJ_wind",
+            "n_groups": 5,
+            "ridge_median": 8.035,
+            "comp_median": 46.285,
+            "diff_median": 34.623
+          },
+          {
+            "source": "Krammer_AIT_2026",
+            "n_groups": 6,
+            "ridge_median": 42.648,
+            "comp_median": 42.68,
+            "diff_median": 2.535
+          },
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 4.721,
+            "comp_median": 18.252,
+            "diff_median": 13.531
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 6.497,
+            "comp_median": 37.844,
+            "diff_median": 32.27
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 11.083,
+            "comp_median": 35.592,
+            "diff_median": 24.508
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 7,
+            "ridge_median": 40.349,
+            "comp_median": 21.908,
+            "diff_median": -20.21
+          },
+          {
+            "source": "hodges_2022_capillary_fed_alkaline",
+            "n_groups": 1,
+            "ridge_median": 18.619,
+            "comp_median": 9.682,
+            "diff_median": -8.937
+          },
+          {
+            "source": "mendeley_raney_ni_tthzg5wf2f",
+            "n_groups": 1,
+            "ridge_median": 24.091,
+            "comp_median": 6.995,
+            "diff_median": -17.096
+          },
+          {
+            "source": "ppuranen_electrolyzer_modelling_toolbox",
+            "n_groups": 1,
+            "ridge_median": 36.818,
+            "comp_median": 6.439,
+            "diff_median": -30.38
+          },
+          {
+            "source": "wan_2022_oriented_intergrowth_awe",
+            "n_groups": 18,
+            "ridge_median": 23.62,
+            "comp_median": 19.38,
+            "diff_median": -11.44
+          },
+          {
+            "source": "xia_2023",
+            "n_groups": 3,
+            "ridge_median": 170.967,
+            "comp_median": 186.223,
+            "diff_median": 8.718
+          },
+          {
+            "source": "you_2025_pmcm_industrial_awe",
+            "n_groups": 8,
+            "ridge_median": 36.188,
+            "comp_median": 19.417,
+            "diff_median": -19.7
+          },
+          {
+            "source": "zuo_2023_ru_cu_ael",
+            "n_groups": 8,
+            "ridge_median": 27.498,
+            "comp_median": 8.931,
+            "diff_median": -20.129
+          }
+        ],
+        "source_equal_diff_median_mV": 5.772,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": 1.254,
+          "CharlesU_2024": 1.375,
+          "FZJ_wind": 1.31,
+          "Krammer_AIT_2026": 1.319,
+          "NREL_MC250": 1.44,
+          "OEDI_8567": -2.647,
+          "Tan_NatComm_2025": 1.375,
+          "UCT_Prague_2024": 3.725,
+          "hodges_2022_capillary_fed_alkaline": 2.499,
+          "mendeley_raney_ni_tthzg5wf2f": 2.499,
+          "ppuranen_electrolyzer_modelling_toolbox": 2.499,
+          "wan_2022_oriented_intergrowth_awe": 5.651,
+          "xia_2023": 1.31,
+          "you_2025_pmcm_industrial_awe": 2.535,
+          "zuo_2023_ru_cu_ael": 4.266
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "FZ-Juelich-linked": 1.31,
+          "source::ppuranen_electrolyzer_modelling_toolbox": 2.499,
+          "source::Brundiers_LUH_2025": 1.254,
+          "Prague-ECOStor-linked": 2.571,
+          "source::hodges_2022_capillary_fed_alkaline": 2.499,
+          "source::zuo_2023_ru_cu_ael": 4.266,
+          "source::wan_2022_oriented_intergrowth_awe": 5.651,
+          "source::you_2025_pmcm_industrial_awe": 2.535,
+          "US-DOE-OEDI": -2.647,
+          "source::Krammer_AIT_2026": 1.319,
+          "NREL-MC250": 1.44,
+          "source::mendeley_raney_ni_tthzg5wf2f": 2.499,
+          "source::Tan_NatComm_2025": 1.375,
+          "source::xia_2023": 1.31
+        },
+        "comparator_arm": "reduced fixed-slope two-point fit (constrained arm; free 3-coef not identifiable)"
+      },
+      "fewshot_K3": {
+        "n_groups": 75,
+        "n_sources": 15,
+        "n_shared_provenance_blocks": 14,
+        "ridge_median_mV": 22.821,
+        "comp_median_mV": 9.014,
+        "diff_median_mV": -7.377,
+        "descriptive_group_resampling_interval_mV": [
+          -14.512,
+          -4.117
+        ],
+        "win_share_comp": 0.773,
+        "largest_group_error_comp_mV": 1636.307,
+        "largest_group_error_comp_id": "AlkaliData.mat::AlkaliUI_first_column",
+        "largest_group_error_ridge_mV": 220.378,
+        "wilcoxon_p_group_level": 1.57479448707178e-07,
+        "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 18.948,
+            "comp_median": 14.364,
+            "diff_median": -5.038
+          },
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 4,
+            "ridge_median": 21.377,
+            "comp_median": 24.221,
+            "diff_median": 2.844
+          },
+          {
+            "source": "FZJ_wind",
+            "n_groups": 5,
+            "ridge_median": 5.236,
+            "comp_median": 5.595,
+            "diff_median": 0.01
+          },
+          {
+            "source": "Krammer_AIT_2026",
+            "n_groups": 6,
+            "ridge_median": 36.253,
+            "comp_median": 5.89,
+            "diff_median": -30.069
+          },
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 3.747,
+            "comp_median": 0.485,
+            "diff_median": -3.262
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 6.665,
+            "comp_median": 0.895,
+            "diff_median": -4.96
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 8.989,
+            "comp_median": 8.103,
+            "diff_median": -0.886
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 7,
+            "ridge_median": 34.484,
+            "comp_median": 2.567,
+            "diff_median": -30.883
+          },
+          {
+            "source": "hodges_2022_capillary_fed_alkaline",
+            "n_groups": 1,
+            "ridge_median": 20.075,
+            "comp_median": 12.432,
+            "diff_median": -7.644
+          },
+          {
+            "source": "mendeley_raney_ni_tthzg5wf2f",
+            "n_groups": 1,
+            "ridge_median": 20.351,
+            "comp_median": 4.297,
+            "diff_median": -16.055
+          },
+          {
+            "source": "ppuranen_electrolyzer_modelling_toolbox",
+            "n_groups": 1,
+            "ridge_median": 35.349,
+            "comp_median": 1636.307,
+            "diff_median": 1600.957
+          },
+          {
+            "source": "wan_2022_oriented_intergrowth_awe",
+            "n_groups": 18,
+            "ridge_median": 18.916,
+            "comp_median": 11.221,
+            "diff_median": -6.285
+          },
+          {
+            "source": "xia_2023",
+            "n_groups": 2,
+            "ridge_median": 206.8,
+            "comp_median": 717.654,
+            "diff_median": 510.855
+          },
+          {
+            "source": "you_2025_pmcm_industrial_awe",
+            "n_groups": 8,
+            "ridge_median": 26.389,
+            "comp_median": 10.79,
+            "diff_median": -17.78
+          },
+          {
+            "source": "zuo_2023_ru_cu_ael",
+            "n_groups": 8,
+            "ridge_median": 26.6,
+            "comp_median": 12.155,
+            "diff_median": -13.348
+          }
+        ],
+        "source_equal_diff_median_mV": 131.897,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": -7.643,
+          "CharlesU_2024": -7.644,
+          "FZJ_wind": -7.643,
+          "Krammer_AIT_2026": -6.373,
+          "NREL_MC250": -7.51,
+          "OEDI_8567": -9.395,
+          "Tan_NatComm_2025": -7.643,
+          "UCT_Prague_2024": -6.539,
+          "hodges_2022_capillary_fed_alkaline": -7.173,
+          "mendeley_raney_ni_tthzg5wf2f": -7.173,
+          "ppuranen_electrolyzer_modelling_toolbox": -7.51,
+          "wan_2022_oriented_intergrowth_awe": -7.644,
+          "xia_2023": -7.377,
+          "you_2025_pmcm_industrial_awe": -6.968,
+          "zuo_2023_ru_cu_ael": -6.373
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "FZ-Juelich-linked": -7.643,
+          "source::ppuranen_electrolyzer_modelling_toolbox": -7.51,
+          "source::Brundiers_LUH_2025": -7.643,
+          "Prague-ECOStor-linked": -7.173,
+          "source::hodges_2022_capillary_fed_alkaline": -7.173,
+          "source::zuo_2023_ru_cu_ael": -6.373,
+          "source::wan_2022_oriented_intergrowth_awe": -7.644,
+          "source::you_2025_pmcm_industrial_awe": -6.968,
+          "US-DOE-OEDI": -9.395,
+          "source::Krammer_AIT_2026": -6.373,
+          "NREL-MC250": -7.51,
+          "source::mendeley_raney_ni_tthzg5wf2f": -7.173,
+          "source::Tan_NatComm_2025": -7.643,
+          "source::xia_2023": -7.377
+        },
+        "comparator_arm": "free target-only Tafel-ohmic fit"
+      },
+      "fewshot_K4": {
+        "n_groups": 75,
+        "n_sources": 15,
+        "n_shared_provenance_blocks": 14,
+        "ridge_median_mV": 17.499,
+        "comp_median_mV": 6.005,
+        "diff_median_mV": -8.459,
+        "descriptive_group_resampling_interval_mV": [
+          -13.397,
+          -4.387
+        ],
+        "win_share_comp": 0.867,
+        "largest_group_error_comp_mV": 92.714,
+        "largest_group_error_comp_id": "commercial_AWE_48cell_80C",
+        "largest_group_error_ridge_mV": 152.298,
+        "wilcoxon_p_group_level": 5.961541621567938e-12,
+        "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 18.749,
+            "comp_median": 15.394,
+            "diff_median": -3.578
+          },
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 3,
+            "ridge_median": 8.351,
+            "comp_median": 10.112,
+            "diff_median": -0.602
+          },
+          {
+            "source": "FZJ_wind",
+            "n_groups": 5,
+            "ridge_median": 6.363,
+            "comp_median": 6.911,
+            "diff_median": 1.306
+          },
+          {
+            "source": "Krammer_AIT_2026",
+            "n_groups": 6,
+            "ridge_median": 23.983,
+            "comp_median": 2.478,
+            "diff_median": -21.894
+          },
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 2.778,
+            "comp_median": 0.368,
+            "diff_median": -2.41
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 5.246,
+            "comp_median": 0.684,
+            "diff_median": -4.387
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 6.025,
+            "comp_median": 4.649,
+            "diff_median": -1.377
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 7,
+            "ridge_median": 22.168,
+            "comp_median": 0.832,
+            "diff_median": -21.495
+          },
+          {
+            "source": "hodges_2022_capillary_fed_alkaline",
+            "n_groups": 1,
+            "ridge_median": 12.851,
+            "comp_median": 1.994,
+            "diff_median": -10.857
+          },
+          {
+            "source": "mendeley_raney_ni_tthzg5wf2f",
+            "n_groups": 1,
+            "ridge_median": 14.023,
+            "comp_median": 4.474,
+            "diff_median": -9.549
+          },
+          {
+            "source": "ppuranen_electrolyzer_modelling_toolbox",
+            "n_groups": 1,
+            "ridge_median": 30.809,
+            "comp_median": 5.892,
+            "diff_median": -24.917
+          },
+          {
+            "source": "wan_2022_oriented_intergrowth_awe",
+            "n_groups": 18,
+            "ridge_median": 17.234,
+            "comp_median": 6.928,
+            "diff_median": -7.824
+          },
+          {
+            "source": "xia_2023",
+            "n_groups": 3,
+            "ridge_median": 136.455,
+            "comp_median": 69.35,
+            "diff_median": -59.584
+          },
+          {
+            "source": "you_2025_pmcm_industrial_awe",
+            "n_groups": 8,
+            "ridge_median": 21.409,
+            "comp_median": 6.872,
+            "diff_median": -14.929
+          },
+          {
+            "source": "zuo_2023_ru_cu_ael",
+            "n_groups": 8,
+            "ridge_median": 18.725,
+            "comp_median": 6.289,
+            "diff_median": -12.057
+          }
+        ],
+        "source_equal_diff_median_mV": -12.944,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": -9.529,
+          "CharlesU_2024": -9.467,
+          "FZJ_wind": -9.539,
+          "Krammer_AIT_2026": -7.266,
+          "NREL_MC250": -8.932,
+          "OEDI_8567": -10.203,
+          "Tan_NatComm_2025": -9.405,
+          "UCT_Prague_2024": -7.494,
+          "hodges_2022_capillary_fed_alkaline": -8.193,
+          "mendeley_raney_ni_tthzg5wf2f": -8.193,
+          "ppuranen_electrolyzer_modelling_toolbox": -8.193,
+          "wan_2022_oriented_intergrowth_awe": -9.529,
+          "xia_2023": -7.824,
+          "you_2025_pmcm_industrial_awe": -7.926,
+          "zuo_2023_ru_cu_ael": -7.266
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "FZ-Juelich-linked": -9.539,
+          "source::ppuranen_electrolyzer_modelling_toolbox": -8.193,
+          "source::Brundiers_LUH_2025": -9.529,
+          "Prague-ECOStor-linked": -7.926,
+          "source::hodges_2022_capillary_fed_alkaline": -8.193,
+          "source::zuo_2023_ru_cu_ael": -7.266,
+          "source::wan_2022_oriented_intergrowth_awe": -9.529,
+          "source::you_2025_pmcm_industrial_awe": -7.926,
+          "US-DOE-OEDI": -10.203,
+          "source::Krammer_AIT_2026": -7.266,
+          "NREL-MC250": -8.932,
+          "source::mendeley_raney_ni_tthzg5wf2f": -8.193,
+          "source::Tan_NatComm_2025": -9.405,
+          "source::xia_2023": -7.824
+        },
+        "comparator_arm": "free target-only Tafel-ohmic fit"
+      },
+      "extrap_paper": {
+        "n_groups": 54,
+        "n_sources": 10,
+        "n_shared_provenance_blocks": 9,
+        "ridge_median_mV": 122.14,
+        "comp_median_mV": 327.669,
+        "diff_median_mV": 152.347,
+        "descriptive_group_resampling_interval_mV": [
+          99.097,
+          373.247
+        ],
+        "win_share_comp": 0.241,
+        "largest_group_error_comp_mV": 1550.52,
+        "largest_group_error_comp_id": "Brundiers_PtNano",
+        "largest_group_error_ridge_mV": 636.913,
+        "wilcoxon_p_group_level": 8.029417646240028e-06,
+        "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 75.195,
+            "comp_median": 1472.908,
+            "diff_median": 1397.714
+          },
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 2,
+            "ridge_median": 92.624,
+            "comp_median": 957.834,
+            "diff_median": 865.21
+          },
+          {
+            "source": "FZJ_wind",
+            "n_groups": 4,
+            "ridge_median": 47.961,
+            "comp_median": 886.491,
+            "diff_median": 838.53
+          },
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 72.125,
+            "comp_median": 132.558,
+            "diff_median": 60.433
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 21.045,
+            "comp_median": 601.587,
+            "diff_median": 580.609
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 122.993,
+            "comp_median": 904.452,
+            "diff_median": 781.46
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 6,
+            "ridge_median": 152.908,
+            "comp_median": 253.295,
+            "diff_median": 101.715
+          },
+          {
+            "source": "wan_2022_oriented_intergrowth_awe",
+            "n_groups": 14,
+            "ridge_median": 268.542,
+            "comp_median": 204.021,
+            "diff_median": -73.693
+          },
+          {
+            "source": "you_2025_pmcm_industrial_awe",
+            "n_groups": 8,
+            "ridge_median": 205.462,
+            "comp_median": 218.03,
+            "diff_median": 51.105
+          },
+          {
+            "source": "zuo_2023_ru_cu_ael",
+            "n_groups": 6,
+            "ridge_median": 64.21,
+            "comp_median": 254.301,
+            "diff_median": 208.198
+          }
+        ],
+        "source_equal_diff_median_mV": 481.128,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": 120.886,
+          "CharlesU_2024": 136.07,
+          "FZJ_wind": 120.886,
+          "NREL_MC250": 155.306,
+          "OEDI_8567": 117.685,
+          "Tan_NatComm_2025": 136.07,
+          "UCT_Prague_2024": 175.0,
+          "wan_2022_oriented_intergrowth_awe": 373.247,
+          "you_2025_pmcm_industrial_awe": 195.104,
+          "zuo_2023_ru_cu_ael": 136.07
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "source::Brundiers_LUH_2025": 120.886,
+          "Prague-ECOStor-linked": 152.347,
+          "source::zuo_2023_ru_cu_ael": 136.07,
+          "source::wan_2022_oriented_intergrowth_awe": 373.247,
+          "source::you_2025_pmcm_industrial_awe": 195.104,
+          "US-DOE-OEDI": 117.685,
+          "NREL-MC250": 155.306,
+          "FZ-Juelich-linked": 120.886,
+          "source::Tan_NatComm_2025": 136.07
+        },
+        "comparator_arm": "reduced fixed-slope two-point fit (constrained arm)"
+      },
+      "zeroshot": {
+        "n_groups": 76,
+        "n_sources": 15,
+        "n_shared_provenance_blocks": 14,
+        "ridge_median_mV": 137.564,
+        "comp_median_mV": 157.496,
+        "diff_median_mV": 2.093,
+        "descriptive_group_resampling_interval_mV": [
+          1.255,
+          13.975
+        ],
+        "win_share_comp": 0.289,
+        "largest_group_error_comp_mV": 773.478,
+        "largest_group_error_comp_id": "Figure 4b::20C",
+        "largest_group_error_ridge_mV": 704.569,
+        "wilcoxon_p_group_level": 3.331237491635499e-06,
+        "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+        "per_source": [
+          {
+            "source": "Brundiers_LUH_2025",
+            "n_groups": 4,
+            "ridge_median": 51.343,
+            "comp_median": 86.301,
+            "diff_median": 33.443
+          },
+          {
+            "source": "CharlesU_2024",
+            "n_groups": 4,
+            "ridge_median": 120.277,
+            "comp_median": 122.406,
+            "diff_median": 1.151
+          },
+          {
+            "source": "FZJ_wind",
+            "n_groups": 5,
+            "ridge_median": 45.068,
+            "comp_median": 46.167,
+            "diff_median": 1.1
+          },
+          {
+            "source": "Krammer_AIT_2026",
+            "n_groups": 6,
+            "ridge_median": 46.627,
+            "comp_median": 70.179,
+            "diff_median": 23.705
+          },
+          {
+            "source": "NREL_MC250",
+            "n_groups": 1,
+            "ridge_median": 75.909,
+            "comp_median": 182.862,
+            "diff_median": 106.952
+          },
+          {
+            "source": "OEDI_8567",
+            "n_groups": 7,
+            "ridge_median": 16.726,
+            "comp_median": 15.667,
+            "diff_median": -0.722
+          },
+          {
+            "source": "Tan_NatComm_2025",
+            "n_groups": 2,
+            "ridge_median": 108.376,
+            "comp_median": 109.204,
+            "diff_median": 0.828
+          },
+          {
+            "source": "UCT_Prague_2024",
+            "n_groups": 7,
+            "ridge_median": 327.325,
+            "comp_median": 329.494,
+            "diff_median": 2.078
+          },
+          {
+            "source": "hodges_2022_capillary_fed_alkaline",
+            "n_groups": 1,
+            "ridge_median": 225.408,
+            "comp_median": 220.598,
+            "diff_median": -4.81
+          },
+          {
+            "source": "mendeley_raney_ni_tthzg5wf2f",
+            "n_groups": 1,
+            "ridge_median": 251.792,
+            "comp_median": 253.283,
+            "diff_median": 1.49
+          },
+          {
+            "source": "ppuranen_electrolyzer_modelling_toolbox",
+            "n_groups": 1,
+            "ridge_median": 585.804,
+            "comp_median": 605.006,
+            "diff_median": 19.202
+          },
+          {
+            "source": "wan_2022_oriented_intergrowth_awe",
+            "n_groups": 18,
+            "ridge_median": 184.879,
+            "comp_median": 227.706,
+            "diff_median": 31.943
+          },
+          {
+            "source": "xia_2023",
+            "n_groups": 3,
+            "ridge_median": 334.92,
+            "comp_median": 342.998,
+            "diff_median": 8.078
+          },
+          {
+            "source": "you_2025_pmcm_industrial_awe",
+            "n_groups": 8,
+            "ridge_median": 540.09,
+            "comp_median": 571.653,
+            "diff_median": -0.255
+          },
+          {
+            "source": "zuo_2023_ru_cu_ael",
+            "n_groups": 8,
+            "ridge_median": 109.361,
+            "comp_median": 111.033,
+            "diff_median": 1.302
+          }
+        ],
+        "source_equal_diff_median_mV": 15.032,
+        "leave_one_source_out_diff_median": {
+          "Brundiers_LUH_2025": 1.982,
+          "CharlesU_2024": 2.128,
+          "FZJ_wind": 2.149,
+          "Krammer_AIT_2026": 1.818,
+          "NREL_MC250": 2.078,
+          "OEDI_8567": 2.425,
+          "Tan_NatComm_2025": 2.128,
+          "UCT_Prague_2024": 2.425,
+          "hodges_2022_capillary_fed_alkaline": 2.108,
+          "mendeley_raney_ni_tthzg5wf2f": 2.108,
+          "ppuranen_electrolyzer_modelling_toolbox": 2.078,
+          "wan_2022_oriented_intergrowth_awe": 1.631,
+          "xia_2023": 2.078,
+          "you_2025_pmcm_industrial_awe": 2.128,
+          "zuo_2023_ru_cu_ael": 2.159
+        },
+        "leave_one_shared_provenance_block_out_diff_median": {
+          "FZ-Juelich-linked": 2.149,
+          "source::ppuranen_electrolyzer_modelling_toolbox": 2.078,
+          "source::Brundiers_LUH_2025": 1.982,
+          "Prague-ECOStor-linked": 2.962,
+          "source::hodges_2022_capillary_fed_alkaline": 2.108,
+          "source::zuo_2023_ru_cu_ael": 2.159,
+          "source::wan_2022_oriented_intergrowth_awe": 1.631,
+          "source::you_2025_pmcm_industrial_awe": 2.128,
+          "US-DOE-OEDI": 2.425,
+          "source::Krammer_AIT_2026": 1.818,
+          "NREL-MC250": 2.078,
+          "source::mendeley_raney_ni_tthzg5wf2f": 2.108,
+          "source::Tan_NatComm_2025": 2.128,
+          "source::xia_2023": 2.078
+        },
+        "comparator_arm": "source-pooled Tafel line (source-model baseline)"
+      }
+    }
+  },
+  "reproduction_checks_vs_edtab_regime": {
+    "fewshot_K3_ridge_expect_22.82": 22.821,
+    "fewshot_K3_tofit_expect_9.01": 9.014,
+    "fewshot_K3_diff_expect_-7.38": -7.377,
+    "fewshot_K3_win_expect_0.80": 0.773,
+    "fewshot_K3_n_expect_75": 75,
+    "zeroshot_ridge_expect_137.56": 137.564
+  }
+}

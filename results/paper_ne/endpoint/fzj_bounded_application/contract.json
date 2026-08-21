@@ -1,0 +1,193 @@
+{
+  "schema_version": "fzj-bounded-application-v1",
+  "analysis_id": "FZJ_PEMWE_static_to_dynamic_K3",
+  "lock_status": "locked_before_metric_calculation",
+  "design_status": "post_hoc_outcome_inspected_predictor_only_rule",
+  "scientific_scope": "bounded forward calculation on laboratory dynamic operation under a semi-synthetic wind-derived profile",
+  "claim_ceiling": [
+    "not a field deployment",
+    "not a measured energy saving",
+    "not a hydrogen-production estimate",
+    "not a controller replay",
+    "not a plant intervention",
+    "not a prospective validation of a universal three-point protocol"
+  ],
+  "inputs": {
+    "static": {
+      "path": "data/external_realworld_wind/PEM_recorded_data.csv",
+      "sha256": "45643d274947331a8ff3e7ec61fdc468fdff44acbe34305de24866b266727621"
+    },
+    "dynamic": {
+      "path": "data/external_realworld_wind/PEM_dyn_wind_data.csv",
+      "sha256": "17e857a130c1674092e19966c81abafd6feea39deeff40d66a9da1cbf0ebd4bc"
+    },
+    "author_code_provenance_only": {
+      "path": "data/external_realworld_wind/DynEx.py",
+      "sha256": "d50aae5cd563ef756171c626d573ac710c84c6119386321a29331190b9af0364",
+      "global_edge_extraction_used": false
+    }
+  },
+  "channels": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "active_area_cm2": 17.64,
+  "timestamp_column": "Unix Timestamp / s",
+  "segmentation": {
+    "sort": "ascending timestamp, stable mergesort",
+    "nominal_sampling_interval_s": 5.0,
+    "gap_rule": "raw adjacent timestamp gap > 50 s",
+    "gap_threshold_s": 50.0,
+    "expected_static_sessions": 9,
+    "expected_static_rows_per_session": 1859,
+    "expected_dynamic_blocks": 10
+  },
+  "static_plateau_extraction": {
+    "command": "Target Voltage Cell c / V",
+    "target_current_constant_A": 74.088,
+    "branch": "first ascending 1.30-to-2.00 V branch only",
+    "expected_command_sequence_V": [
+      1.3,
+      1.35,
+      1.4,
+      1.45,
+      1.48,
+      1.5,
+      1.53,
+      1.55,
+      1.6,
+      1.65,
+      1.7,
+      1.75,
+      1.8,
+      1.85,
+      1.9,
+      1.95,
+      2.0
+    ],
+    "tail_rule": "arithmetic mean of the final 10 time-ordered raw rows, including the row immediately before the command transition",
+    "tail_rows": 10,
+    "candidate_qc_scope": "target-voltage plateaux from 1.45 to 2.00 V",
+    "candidate_qc": {
+      "minimum_raw_rows": 10,
+      "finite_timestamp_current_voltage_temperature": true,
+      "duplicate_tail_timestamps": 0,
+      "mean_voltage_V": [
+        0.5,
+        3.5
+      ],
+      "mean_current_A": ">0",
+      "mean_temperature_C": [
+        75.0,
+        85.0
+      ]
+    },
+    "model_eligibility": {
+      "target_voltage_V": [
+        1.45,
+        2.0
+      ],
+      "minimum_current_density_A_cm2": 0.1,
+      "minimum_plateaux": 4,
+      "strictly_increasing_distinct_actual_current_means": true,
+      "basis": [
+        "1",
+        "log10(I / 1 A)",
+        "I"
+      ],
+      "full_column_rank": true
+    }
+  },
+  "models": {
+    "dense": "unweighted OLS on every eligible plateau",
+    "sparse_K": 3,
+    "sparse_anchor_rule": "two lowest and highest ascending-branch actual-current plateau means; ties by command index then raw acquisition index",
+    "prediction_clipping": false,
+    "session_pooling": false,
+    "future_static_information": false,
+    "dynamic_response_used_for_selection": false
+  },
+  "static_to_dynamic_map": {
+    "D0": "S0",
+    "D1": "S1",
+    "D2": "S2",
+    "D3": "S3",
+    "D4": "S4",
+    "D5": "S5",
+    "D6": "S6",
+    "D7": "S7",
+    "D8": "S7",
+    "D9": "S8"
+  },
+  "handoff": {
+    "definition": "first timestamp(D) - last timestamp(mapped S)",
+    "primary_eligibility": "0 < gap <= 50 s",
+    "primary_blocks": [
+      "D0",
+      "D2",
+      "D4",
+      "D5",
+      "D6",
+      "D7"
+    ],
+    "mandatory_delayed_blocks": [
+      "D1",
+      "D3",
+      "D8",
+      "D9"
+    ],
+    "expected_gap_s": {
+      "D0": 25.0,
+      "D1": 103809.0,
+      "D2": 25.0,
+      "D3": 36452.0,
+      "D4": 25.0,
+      "D5": 25.0,
+      "D6": 25.0,
+      "D7": 25.0,
+      "D8": 69923.0,
+      "D9": 14754.0
+    }
+  },
+  "dynamic_interval_contract": {
+    "source": "raw actual current, voltage, temperature and timestamp",
+    "resampling": false,
+    "interpolation": false,
+    "bridging_rejected_rows": false,
+    "adjacency": "original adjacent rows within each pre-QC block",
+    "U_time": "0 < dt <= 50 s",
+    "U_QC": "U_time with finite endpoints, I>0 A, 0.5<=V<=3.5 V, 75<=T<=85 degC",
+    "U_support": "U_QC with both endpoint currents inside the mapped dense/K3 common eligible static-current hull",
+    "quadrature": "raw-adjacent trapezoidal"
+  },
+  "metrics": {
+    "e_V": "charge-weighted absolute measured-reference voltage error",
+    "delta_e_V": "e_V(K3)-e_V(dense), signed",
+    "d_V": "charge-weighted absolute K3-dense voltage displacement",
+    "b_E": "signed measured-energy-normalized voltage-model energy bias",
+    "delta_b_E": "signed measured-energy-normalized K3-dense difference",
+    "support_attrition_denominator": "U_QC",
+    "qc_valid_time_denominator": "U_time",
+    "qc_invalid_charge_energy": "undefined because required measurement is invalid"
+  },
+  "aggregation": {
+    "primary_blocks": [
+      "D0",
+      "D2",
+      "D4",
+      "D5",
+      "D6",
+      "D7"
+    ],
+    "per_cell_primary": "sum numerators and denominators across all six required blocks, then form ratios; abstain if any required block is undefined",
+    "cross_cell": "display Cell 2-5 separately; descriptive median and full range only when all four shared-rig channels are valid",
+    "duration_dominance_sensitivity": "within-cell equal-block median across the six direct blocks",
+    "gap_sensitivity": "all-ten, direct-six and delayed-four charge-pooled and equal-block summaries; no available-case pooling",
+    "population_inference": false,
+    "row_level_p_values": false,
+    "pass_threshold": null
+  },
+  "contract_payload_sha256": "e309c0ad7fac3beffba4ed755ce83903f767fcfd2c17f33eab6def7d88a084ae"
+}

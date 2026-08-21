@@ -1,0 +1,5 @@
+dimension,matched_OEDI_status,public_boundary
+anodic transfer coefficient,evaluated,forced-alpha local sensitivity only
+voltage scale,evaluated,"0.5-20 mV re-thresholding; the 5-mV scale is a literature-reported best-case intralaboratory reproducibility reference, not a noise estimate for these records"
+current window,not evaluated in the matched sensitivity analysis,rank claim is conditional on the observed window
+perturbation metric,not evaluated in the matched sensitivity analysis,same-metric coordinate check is not arbitrary-metric robustness

@@ -1,0 +1,18 @@
+{
+  "T23_scientific_evidence_complete": false,
+  "current_attempt_maximum": 1,
+  "current_attempts_used": 1,
+  "current_coordinate_count": 26,
+  "curve_id": "T23_PTC_NIWIROX",
+  "implementation_protocol_closed": true,
+  "response_access_authorized": false,
+  "response_value_decoded": false,
+  "response_value_exposed": false,
+  "response_value_retained": false,
+  "retry_authorized": false,
+  "schema": "t23-current-only-terminal-receipt-v1",
+  "source_id": "T23",
+  "status": "current-decode-completed",
+  "termination_phase": "current-stage",
+  "workbook_sha256": "4ce43430293d3d9bf93dc45195cf6c06f4cff34e80f16dab94a875e6162ce893"
+}

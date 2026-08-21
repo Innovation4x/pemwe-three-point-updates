@@ -1,0 +1,459 @@
+{
+  "per_config": [
+    {
+      "source": "CharlesU_2024",
+      "config": "CharlesU_2024_Ir_TiC",
+      "n": 15,
+      "rmse_mV": 25.068963,
+      "Jmin_2j0": 6224618.388987,
+      "smin": 0.0,
+      "smax": 0.715451,
+      "cond": 4133999078328.9404,
+      "eff_rank": 2,
+      "B_Tafel": 0.023506,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 1.294591,
+      "Rc": 0.2
+    },
+    {
+      "source": "CharlesU_2024",
+      "config": "CharlesU_2024_Ir_TiN",
+      "n": 5,
+      "rmse_mV": 111.066794,
+      "Jmin_2j0": 2999999153865.663,
+      "smin": 0.0,
+      "smax": 0.191152,
+      "cond": 2931756061821.1084,
+      "eff_rank": 1,
+      "B_Tafel": 0.011307,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 2.691208,
+      "Rc": 0.0
+    },
+    {
+      "source": "CharlesU_2024",
+      "config": "CharlesU_2024_Ir_TiO2",
+      "n": 15,
+      "rmse_mV": 4.98925,
+      "Jmin_2j0": 50031048137.669106,
+      "smin": 0.0,
+      "smax": 0.228141,
+      "cond": 1295276700947.2957,
+      "eff_rank": 2,
+      "B_Tafel": 0.006086,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 4.999998,
+      "Rc": 0.0
+    },
+    {
+      "source": "CharlesU_2024",
+      "config": "CharlesU_2024_Ir_black",
+      "n": 15,
+      "rmse_mV": 17.585198,
+      "Jmin_2j0": 262740130362.71918,
+      "smin": 0.0,
+      "smax": 0.229465,
+      "cond": 1657922103403.4988,
+      "eff_rank": 2,
+      "B_Tafel": 0.006086,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 5.0,
+      "Rc": 0.0
+    },
+    {
+      "source": "NREL_MC250",
+      "config": "NREL_ARIES_MC250_2025_wind_c",
+      "n": 10,
+      "rmse_mV": 2.288987,
+      "Jmin_2j0": 4991084243914.18,
+      "smin": 0.0,
+      "smax": 0.20413,
+      "cond": 1966202871628.0374,
+      "eff_rank": 2,
+      "B_Tafel": 0.005694,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 5.0,
+      "Rc": 0.07192
+    },
+    {
+      "source": "OEDI_8567",
+      "config": "Gravure, 20wt% IrO2, R120",
+      "n": 9,
+      "rmse_mV": 1.537246,
+      "Jmin_2j0": 7501220591959.407,
+      "smin": 0.0,
+      "smax": 0.185548,
+      "cond": 3695520840741.4707,
+      "eff_rank": 2,
+      "B_Tafel": 0.006646,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 4.57897,
+      "Rc": 0.016013
+    },
+    {
+      "source": "OEDI_8567",
+      "config": "Gravure, 20wt% IrO2, R80",
+      "n": 23,
+      "rmse_mV": 7.607615,
+      "Jmin_2j0": 2713260956101.9097,
+      "smin": 0.0,
+      "smax": 0.310909,
+      "cond": 4566159963233.341,
+      "eff_rank": 2,
+      "B_Tafel": 0.006086,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 5.0,
+      "Rc": 0.009105
+    },
+    {
+      "source": "OEDI_8567",
+      "config": "Gravure, 30wt% IrO2, R80",
+      "n": 20,
+      "rmse_mV": 9.651324,
+      "Jmin_2j0": 711404354398.5475,
+      "smin": 0.0,
+      "smax": 0.285149,
+      "cond": 1633075624738.3179,
+      "eff_rank": 2,
+      "B_Tafel": 0.006086,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 5.0,
+      "Rc": 0.003659
+    },
+    {
+      "source": "OEDI_8567",
+      "config": "Slot, 20wt% IrO2, 1.73 mL mi",
+      "n": 20,
+      "rmse_mV": 3.35611,
+      "Jmin_2j0": 1454482917894.8694,
+      "smin": 0.0,
+      "smax": 0.285664,
+      "cond": 1722919655287.9622,
+      "eff_rank": 2,
+      "B_Tafel": 0.006086,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 5.0,
+      "Rc": 0.008288
+    },
+    {
+      "source": "OEDI_8567",
+      "config": "Slot, 20wt% IrO2, 2.6 mL min",
+      "n": 14,
+      "rmse_mV": 3.868415,
+      "Jmin_2j0": 3959264393239.26,
+      "smin": 0.0,
+      "smax": 0.25581,
+      "cond": 2114062750986.4133,
+      "eff_rank": 2,
+      "B_Tafel": 0.006086,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 5.0,
+      "Rc": 0.013237
+    },
+    {
+      "source": "OEDI_8567",
+      "config": "Slot, 20wt% IrO2, 3.47 mL mi",
+      "n": 20,
+      "rmse_mV": 6.960257,
+      "Jmin_2j0": 1047894892170.0023,
+      "smin": 0.0,
+      "smax": 0.255164,
+      "cond": 2316262523086.234,
+      "eff_rank": 2,
+      "B_Tafel": 0.006086,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 5.0,
+      "Rc": 0.0
+    },
+    {
+      "source": "OEDI_8567",
+      "config": "Slot, 30wt% IrO2, 2.08 mL mi",
+      "n": 20,
+      "rmse_mV": 9.651324,
+      "Jmin_2j0": 711404354398.5475,
+      "smin": 0.0,
+      "smax": 0.285149,
+      "cond": 1633075624738.3179,
+      "eff_rank": 2,
+      "B_Tafel": 0.006086,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 5.0,
+      "Rc": 0.003659
+    },
+    {
+      "source": "OEDI_8567",
+      "config": "Spray",
+      "n": 19,
+      "rmse_mV": 13.562083,
+      "Jmin_2j0": 7392883300781.22,
+      "smin": 0.0,
+      "smax": 0.273164,
+      "cond": 1848402885375.6204,
+      "eff_rank": 2,
+      "B_Tafel": 0.006276,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 4.848962,
+      "Rc": 0.015485
+    },
+    {
+      "source": "UCT_Prague_2024",
+      "config": "UCT_Prague_2024_curve1",
+      "n": 11,
+      "rmse_mV": 17.291453,
+      "Jmin_2j0": 6874999999999.973,
+      "smin": 0.0,
+      "smax": 0.571957,
+      "cond": 3220157685536.7544,
+      "eff_rank": 2,
+      "B_Tafel": 0.017476,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 1.741261,
+      "Rc": 0.0
+    },
+    {
+      "source": "UCT_Prague_2024",
+      "config": "UCT_Prague_2024_curve2",
+      "n": 11,
+      "rmse_mV": 14.704823,
+      "Jmin_2j0": 18011545182.92299,
+      "smin": 0.0,
+      "smax": 1.036484,
+      "cond": 6600528166049.679,
+      "eff_rank": 2,
+      "B_Tafel": 0.026666,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 1.141155,
+      "Rc": 0.0
+    },
+    {
+      "source": "UCT_Prague_2024",
+      "config": "UCT_Prague_2024_curve3",
+      "n": 16,
+      "rmse_mV": 50.214151,
+      "Jmin_2j0": 55013867716.27483,
+      "smin": 0.0,
+      "smax": 0.234272,
+      "cond": 2789611490153.518,
+      "eff_rank": 2,
+      "B_Tafel": 0.006086,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 4.999994,
+      "Rc": 0.0
+    },
+    {
+      "source": "UCT_Prague_2024",
+      "config": "UCT_Prague_2024_curve4",
+      "n": 10,
+      "rmse_mV": 10.116255,
+      "Jmin_2j0": 86729690.325137,
+      "smin": 0.0,
+      "smax": 1.567555,
+      "cond": 12527418003353.91,
+      "eff_rank": 2,
+      "B_Tafel": 0.038038,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 0.8,
+      "Rc": 0.0
+    },
+    {
+      "source": "UCT_Prague_2024",
+      "config": "UCT_Prague_2024_curve5",
+      "n": 12,
+      "rmse_mV": 10.458278,
+      "Jmin_2j0": 23645607218.911594,
+      "smin": 0.0,
+      "smax": 0.877055,
+      "cond": 15526233080333.229,
+      "eff_rank": 2,
+      "B_Tafel": 0.023685,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 1.28482,
+      "Rc": 0.0
+    },
+    {
+      "source": "UCT_Prague_2024",
+      "config": "UCT_Prague_2024_curve6",
+      "n": 12,
+      "rmse_mV": 19.400149,
+      "Jmin_2j0": 6874999999999.973,
+      "smin": 0.0,
+      "smax": 0.54534,
+      "cond": 3192922012407.472,
+      "eff_rank": 2,
+      "B_Tafel": 0.016554,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 1.838275,
+      "Rc": 0.0
+    },
+    {
+      "source": "UCT_Prague_2024",
+      "config": "UCT_Prague_2024_curve7",
+      "n": 13,
+      "rmse_mV": 28.569778,
+      "Jmin_2j0": 6874999999999.973,
+      "smin": 0.0,
+      "smax": 0.560794,
+      "cond": 4.569698909861456e+16,
+      "eff_rank": 2,
+      "B_Tafel": 0.016405,
+      "dV_uV": 0.0,
+      "cos_null": 1.0,
+      "alpha_a": 1.854924,
+      "Rc": 0.0
+    }
+  ],
+  "robustness": {
+    "scale=ones,sigma=3mV": {
+      "median_effrank": 2,
+      "dist": {
+        "2": 13,
+        "3": 7
+      },
+      "max_smin": 2.546493602938759e-13,
+      "median_dV_uV": 1.1101140246242777e-07,
+      "min_cos": 0.9999999999999997,
+      "median_cos": 0.9999999999999999
+    },
+    "scale=ones,sigma=5mV": {
+      "median_effrank": 2,
+      "dist": {
+        "2": 13,
+        "3": 7
+      },
+      "max_smin": 2.546493602938759e-13,
+      "median_dV_uV": 1.1101140246242777e-07,
+      "min_cos": 0.9999999999999997,
+      "median_cos": 0.9999999999999999
+    },
+    "scale=ones,sigma=7mV": {
+      "median_effrank": 2,
+      "dist": {
+        "2": 13,
+        "3": 7
+      },
+      "max_smin": 2.546493602938759e-13,
+      "median_dV_uV": 1.1101140246242777e-07,
+      "min_cos": 0.9999999999999997,
+      "median_cos": 0.9999999999999999
+    },
+    "scale=default,sigma=3mV": {
+      "median_effrank": 2,
+      "dist": {
+        "2": 18,
+        "3": 2
+      },
+      "max_smin": 1.7761778157916723e-13,
+      "median_dV_uV": 1.0109809860385588e-07,
+      "min_cos": 0.9999999999999998,
+      "median_cos": 1.0
+    },
+    "scale=default,sigma=5mV": {
+      "median_effrank": 2,
+      "dist": {
+        "1": 1,
+        "2": 19
+      },
+      "max_smin": 1.7761778157916723e-13,
+      "median_dV_uV": 1.0109809860385588e-07,
+      "min_cos": 0.9999999999999998,
+      "median_cos": 1.0
+    },
+    "scale=default,sigma=7mV": {
+      "median_effrank": 2,
+      "dist": {
+        "1": 1,
+        "2": 19
+      },
+      "max_smin": 1.7761778157916723e-13,
+      "median_dV_uV": 1.0109809860385588e-07,
+      "min_cos": 0.9999999999999998,
+      "median_cos": 1.0
+    },
+    "scale=2x,sigma=3mV": {
+      "median_effrank": 2,
+      "dist": {
+        "2": 13,
+        "3": 7
+      },
+      "max_smin": 3.5523556315833446e-13,
+      "median_dV_uV": 2.0219619720771177e-07,
+      "min_cos": 0.9999999999999998,
+      "median_cos": 1.0
+    },
+    "scale=2x,sigma=5mV": {
+      "median_effrank": 2,
+      "dist": {
+        "2": 16,
+        "3": 4
+      },
+      "max_smin": 3.5523556315833446e-13,
+      "median_dV_uV": 2.0219619720771177e-07,
+      "min_cos": 0.9999999999999998,
+      "median_cos": 1.0
+    },
+    "scale=2x,sigma=7mV": {
+      "median_effrank": 2,
+      "dist": {
+        "2": 19,
+        "3": 1
+      },
+      "max_smin": 3.5523556315833446e-13,
+      "median_dV_uV": 2.0219619720771177e-07,
+      "min_cos": 0.9999999999999998,
+      "median_cos": 1.0
+    }
+  },
+  "by_source": {
+    "CharlesU_2024": {
+      "n_configs": 4,
+      "median_effrank": 2,
+      "max_smin": 1.7613265526658582e-13,
+      "median_dV_uV": 7.524887516819349e-08,
+      "min_cos": 1.0,
+      "median_cond": 2294839082612.3037
+    },
+    "NREL_MC250": {
+      "n_configs": 1,
+      "median_effrank": 2,
+      "max_smin": 1.0381949561830812e-13,
+      "median_dV_uV": 6.792080029040075e-08,
+      "min_cos": 1.0,
+      "median_cond": 1966202871628.0374
+    },
+    "OEDI_8567": {
+      "n_configs": 8,
+      "median_effrank": 2,
+      "max_smin": 1.7460849080275872e-13,
+      "median_dV_uV": 1.1059338397200133e-07,
+      "min_cos": 0.9999999999999998,
+      "median_cond": 1981232818181.0168
+    },
+    "UCT_Prague_2024": {
+      "n_configs": 7,
+      "median_effrank": 2,
+      "max_smin": 1.7761778157916723e-13,
+      "median_dV_uV": 6.125979883419382e-08,
+      "min_cos": 1.0,
+      "median_cond": 6600528166049.679
+    }
+  }
+}

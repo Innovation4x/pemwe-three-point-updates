@@ -1,0 +1,157 @@
+{
+  "assertions": {
+    "algebraically_inadmissible_rows_K2_K3_K4": [
+      472,
+      0,
+      0
+    ],
+    "candidate_subsets_K2_K3_K4": [
+      648,
+      648,
+      640
+    ],
+    "configuration_group_composition_source": "re-derived and asserted against the frozen summary and the released Extended Data Fig. 7b cohort audit",
+    "degenerate_zero_by_construction_rows_per_family": 3,
+    "display_grid_cells_per_family": 18,
+    "f4a_holm_family_size": 12,
+    "f4a_tested_contrasts": 12,
+    "f4b_tested_contrasts": 12,
+    "finite_pairs_K2_K3_K4": [
+      2360,
+      2962,
+      2990
+    ],
+    "k_block_separation": "one extra row unit plus a light hairline between anchor-count blocks; no fill is used, so the separation cannot be read as a value",
+    "minimum_font_pt_observed": 5.5,
+    "non_finite_pairs_K2_K3_K4": [
+      472,
+      602,
+      598
+    ],
+    "off_scale_display_limit_mV": 60.0,
+    "off_scale_rows_f4a": 1,
+    "pair_rows_written_K2_K3_K4": [
+      2832,
+      3564,
+      3588
+    ],
+    "panel_c_category_decode": "direct labels, no colour-only key",
+    "panel_c_outline_encoding": "neutral grey outlines denote counted exclusions or non-finite rows, never absent values",
+    "panel_index_left_offset_mm": {
+      "a": 4.3,
+      "b": 4.173,
+      "c": 4.303,
+      "d": 4.173
+    },
+    "panel_row_bottom_baseline_mm": {
+      "a": 81.5,
+      "b": 81.508,
+      "c": 11.0,
+      "d": 11.0
+    },
+    "panel_titles": "none",
+    "protocol_scope_na_encoding": "neutral solid-grey slot; no hatch, marker, interval or axis position",
+    "protocol_scope_na_rows_K2_K3_K4": [
+      0,
+      594,
+      598
+    ],
+    "protocol_scope_na_slots_per_family": 2,
+    "random_draws_per_curve": 8,
+    "rank_deficient_rows_K2_K3_K4": [
+      0,
+      8,
+      0
+    ],
+    "region_confounded_field_encoding": "hatched grey field; prediction region not supported by the anchors",
+    "row_label_display_case": "sentence case applied to the canonical arm label at draw time; the canonical labels are unchanged and are the ones written to Source Data",
+    "rows_connected_as_trajectory": false,
+    "shared_key_placement": "bottom centre of the figure; every entry decodes panel d as well as panels a and b",
+    "shared_provenance_blocks": 14,
+    "structurally_inadmissible_encoding": "pale warm slot with vermillion outline; no hatch, marker, interval or axis position",
+    "structurally_inadmissible_slots_per_family": 1,
+    "support_ineligible_subsets_K2_K3_K4": [
+      176,
+      54,
+      42
+    ],
+    "wilcoxon_sensitivity_contract": "two-sided signed-rank on configuration-group median paired differences; Holm within F4a and F4b separately; conditional sensitivity values, not independent physical replications"
+  },
+  "canvas_mm": {
+    "height": 150.0,
+    "width": 183.0
+  },
+  "figure": "Supplementary_Figure_S2",
+  "generator": "results/paper_ne/supplementary/scripts/make_si_figures.py",
+  "generator_sha256": "2573affd5c180bd8da6e4927e2ac8bc876c019321227cc4188cabab803e392fd",
+  "inputs": [
+    {
+      "bytes": 2976,
+      "path": "analysis/support_regime/admissibility_matrix.csv",
+      "sha256": "2cd5f1228e13f62856cd20ac239109dfee91308187395583ea03d36c80d7df71"
+    },
+    {
+      "bytes": 498,
+      "path": "analysis/support_regime/attrition_flow.csv",
+      "sha256": "1a422210d937231d701fb1fe24cf7a8a9caed782607c95895fe31d2ca2de521a"
+    },
+    {
+      "bytes": 2663451,
+      "path": "analysis/support_regime/matched_support_rows.csv",
+      "sha256": "14210ec381769a8f6a5db8aabbf6d93d0b42a8a406cd7b3672cc0b49fe4b7638"
+    },
+    {
+      "bytes": 19063,
+      "path": "analysis/support_regime/matched_support_summary.json",
+      "sha256": "54e9b1ba5b987db8299202e49868324b3172e545c7b7be6f1079e6613e3c3869"
+    },
+    {
+      "bytes": 415934,
+      "path": "analysis/support_regime/split_manifest.csv",
+      "sha256": "539b1d67c09e68d91a120683efa80eaaf84ffa48f6a50fc08a706f00761034a6"
+    },
+    {
+      "bytes": 101811,
+      "path": "analysis/cohort_registry/experimental_unit_registry.csv",
+      "sha256": "c1188a4c7762b3fc21288310d2297e92e13307cc355b41289683fc3a5b9fcbfb"
+    },
+    {
+      "bytes": 9418,
+      "path": "results/paper_ne/figures/source_data/ED_Figure8_regime_map_source_data.csv",
+      "sha256": "c885175098cfe4fd5769bcd2084056482508c44f4c164c4e72423fdb71db6a89"
+    }
+  ],
+  "minimum_font_pt": 5.5,
+  "outputs": [
+    {
+      "bytes": 66509,
+      "format": "pdf",
+      "path": "results/paper_ne/supplementary/figures/Supplementary_Figure_S2.pdf",
+      "sha256": "0a74942ea0173449a078b6305814f3d751c6f1c5ee016e42f790704cdb1f3299"
+    },
+    {
+      "bytes": 150265,
+      "format": "svg",
+      "path": "results/paper_ne/supplementary/figures/Supplementary_Figure_S2.svg",
+      "sha256": "3a784afbc17f4e4c9a8e28d83b100e2a06dab73a08213e6ce46f1e333b21eb4b"
+    },
+    {
+      "bytes": 1127498,
+      "format": "png",
+      "path": "results/paper_ne/supplementary/figures/Supplementary_Figure_S2.png",
+      "sha256": "4e8e160b1b2a707370c5eaa0ef1d7fac20236ed441b594f9b6f493d3e6f44f05"
+    }
+  ],
+  "provenance_helper": "results/paper_ne/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "634b75f6cee5655b5925347e5068528ca63a1d8b681b9c3e52c7114e0c0b442f",
+  "shared_helper": "results/paper_ne/figures/scripts/figure_common.py",
+  "shared_helper_sha256": "dd8448c6478309d122898034696c5c1143bdd3b1277f4f4528576f71a179e292",
+  "source_data": "results/paper_ne/supplementary/source_data/Supplementary_Figure_S2_source_data.csv",
+  "source_data_sha256": "dccf9d49422b8c2a7bc3c4ca8efdb29e5ca4ed310acea6423997dcc213c308eb",
+  "vector_contract": {
+    "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
+    "editable_svg_text": true,
+    "svg_raster_image_nodes": 0,
+    "svg_text_nodes": 163
+  }
+}

@@ -1,0 +1,17 @@
+\begin{table}[!p]
+\centering
+\fontsize{6.2}{7.4}\selectfont
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{p{30mm}p{52mm}p{12mm}p{24mm}p{52mm}}
+\toprule
+\textbf{Family} & \textbf{Manifest file} & \textbf{n} & \textbf{Seed rule} & \textbf{Content} \\
+\midrule
+primary benchmark & \texttt{primary\_\hspace{0pt}228\_\hspace{0pt}split\_\hspace{0pt}manifest.json} & 228 & per-split 'seed' field & training/\hspace{0pt}test indices by configuration group (spanning 23 /\hspace{0pt} random K=3 184 /\hspace{0pt} low-current K=2 21) \\ \addlinespace[2pt]
+regime comparison & \texttt{regime\_\hspace{0pt}split\_\hspace{0pt}definitions.py} & deterministic per curve & md5(curve\_\hspace{0pt}uid|tag) & few-shot, random, extrapolation and zero-shot definitions \\ \addlinespace[2pt]
+fixed-manifest nested K & \texttt{nested\_\hspace{0pt}K\_\hspace{0pt}64\_\hspace{0pt}group\_\hspace{0pt}manifest.csv} & 64 & deterministic (no RNG) & selected indices and nested sequences (K=4 full-pool median); point-level membership accompanies the manifest \\ \addlinespace[2pt]
+matched-support placement & \texttt{matched\_\hspace{0pt}support\_\hspace{0pt}1936\_\hspace{0pt}subset\_\hspace{0pt}manifest.csv} & 1936 & md5(curve\_\hspace{0pt}uid|random\_\hspace{0pt}K\{K\}) & candidate subsets including support-ineligible candidates; 11,430 pair rows with finite/\hspace{0pt}support status accompany the manifest \\ \addlinespace[2pt]\bottomrule
+\end{tabular}
+\caption[Split- and support-manifest index]{Split- and support-manifest index. This table indexes the four manifest families; it does not typeset the split rows themselves. The full manifests (228 primary splits; 1,936 matched-support candidate subsets with 11,430 pair rows; the 64-group nested-$K$ manifest with point-level records; and the deterministic regime split definitions) are provided as Supplementary Data 2--4. Anchor placements, seeds and support masks are fixed by these manifests before scoring; no split was re-drawn for this paper.}
+\label{tab:si-splits}
+\end{table}

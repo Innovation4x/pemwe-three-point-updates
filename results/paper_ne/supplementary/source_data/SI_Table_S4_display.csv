@@ -1,0 +1,8 @@
+stratum,regime,n_groups,n_sources,group_weighted_diff_median_mV,mean_of_source_medians_mV,median_of_source_medians_mV,family_id,label
+T1_primary_dev_PEM,fewshot_K3,18,3,-5.832,-11.0,-4.96,F0 focal contrast (see Main Table 2 focal block; NOT re-adjusted here),"group-level, conditional on the record set; DESCRIPTIVE (sources < 6)"
+T2_NREL_stack,fewshot_K3,1,1,-3.262,-3.262,-3.262,none (single source; not testable),"group-level, conditional on the record set; DESCRIPTIVE (sources < 6)"
+T3_external_PEM,fewshot_K3,12,3,-17.695,-11.998,-5.038,F2a_PEM,"group-level, conditional on the record set; DESCRIPTIVE (sources < 6)"
+T4_laboratory_profile_PEM,fewshot_K3,4,1,0.039,0.039,0.039,none (single source; not testable),"group-level, conditional on the record set; DESCRIPTIVE (sources < 6)"
+AllPEM_T1T2T3T4,fewshot_K3,35,8,-4.96,-9.027,-4.111,F2a_PEM,"group-level, conditional on the record set (not a source-population inference)"
+T5alk_alkaline,fewshot_K3,40,8,-13.113,254.337,-10.496,F2b_mixed,"group-level, conditional on the record set (not a source-population inference)"
+T5_broad_mixed,fewshot_K3,75,15,-7.377,131.897,-5.038,F2b_mixed,"group-level, conditional on the record set (not a source-population inference)"

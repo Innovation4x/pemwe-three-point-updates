@@ -1,0 +1,347 @@
+{
+  "purpose": "Prespecified full-curve evaluation of external measured target Tan_NatComm_2025 under the frozen-prior low2+high1 anchor Ridge protocol; the target is strictly held out of every prior fit.",
+  "target_source": {
+    "source": "Tan_NatComm_2025",
+    "cond": "80C/1.013bar",
+    "pressure_note": "source-documented nominal atmospheric pressure: Supplementary model-parameter Table 2 specifies Pa=Pc=1 atm and the apparatus diagram shows discharge to atmosphere; harmonized to 1.013 bar absolute",
+    "provenance": "https://doi.org/10.6084/m9.figshare.30006256.v1",
+    "license": "CC BY 4.0 (dataset)",
+    "provenance_type": "measured/source-data (publisher-deposited Source Data)",
+    "input_path": "data/external/tan_2025_deflagration_figshare_30006256/tan_sfig6a_polarization.json",
+    "n_curves": 2,
+    "n_pts": 70
+  },
+  "metric": "prespecified full-curve low2+high1 anchor Ridge-correction RMSE [mV], median over curves",
+  "prior_weighting": "equal total fit weight per (source, configuration group)",
+  "per_prior": {
+    "OEDI": {
+      "prior_sources": [
+        "OEDI_8567"
+      ],
+      "prior_params": {
+        "E_rev0_V": 1.3199999664550188,
+        "dEdT_VK": -0.00085,
+        "j0_a_Acm2": 2.0424140402584777e-14,
+        "alpha_a": 4.999999053316074,
+        "j0_c_Acm2": 0.1,
+        "alpha_c": 1.0,
+        "delta_mem_cm": 0.0178,
+        "sigma_ref_Scm": 0.1,
+        "E_a_K": 1268.0,
+        "E_a_K_Springer": 1268.0,
+        "R_contact_Ohmcm2": 0.015177227168897196,
+        "implied_HFR_at_80C_Ohmcm2": 0.11663698968181818,
+        "implied_Tafel_slope_mVdec_at_80C": 24.152331455302093
+      },
+      "uncorr_median_mV": 109.09,
+      "ridge_median_mV": 8.99,
+      "ridge_min_max_mV": [
+        7.8,
+        10.18
+      ],
+      "per_curve": [
+        {
+          "n_points": 35,
+          "n_train": 3,
+          "n_test": 32,
+          "uncorr_rmse_mV": 106.988,
+          "ridge_anchor_rmse_mV": 7.796,
+          "bayes_anchor_rmse_mV": 7.624,
+          "rgpr_anchor_rmse_mV": 44.887,
+          "pmgpr_anchor_rmse_mV": 7.402,
+          "linearJ_rmse_mV": 35.527,
+          "gpr_J_rmse_mV": 90.043,
+          "config": "Tan_fresh_mean"
+        },
+        {
+          "n_points": 35,
+          "n_train": 3,
+          "n_test": 32,
+          "uncorr_rmse_mV": 111.188,
+          "ridge_anchor_rmse_mV": 10.183,
+          "bayes_anchor_rmse_mV": 10.016,
+          "rgpr_anchor_rmse_mV": 45.415,
+          "pmgpr_anchor_rmse_mV": 9.792,
+          "linearJ_rmse_mV": 37.878,
+          "gpr_J_rmse_mV": 36.887,
+          "config": "Tan_oxidized_plates_mean"
+        }
+      ]
+    },
+    "UCT": {
+      "prior_sources": [
+        "UCT_Prague_2024"
+      ],
+      "prior_params": {
+        "E_rev0_V": 1.31999999999901,
+        "dEdT_VK": -0.00085,
+        "j0_a_Acm2": 1.0000000000061094e-14,
+        "alpha_a": 2.0583640297630628,
+        "j0_c_Acm2": 0.1,
+        "alpha_c": 1.0,
+        "delta_mem_cm": 0.0178,
+        "sigma_ref_Scm": 0.1,
+        "E_a_K": 1268.0,
+        "E_a_K_Springer": 1268.0,
+        "R_contact_Ohmcm2": 2.464063374153472e-11,
+        "implied_HFR_at_80C_Ohmcm2": 0.11663698968181818,
+        "implied_Tafel_slope_mVdec_at_80C": 24.152331455302093
+      },
+      "uncorr_median_mV": 167.88,
+      "ridge_median_mV": 2.41,
+      "ridge_min_max_mV": [
+        2.27,
+        2.55
+      ],
+      "per_curve": [
+        {
+          "n_points": 35,
+          "n_train": 3,
+          "n_test": 32,
+          "uncorr_rmse_mV": 170.233,
+          "ridge_anchor_rmse_mV": 2.266,
+          "bayes_anchor_rmse_mV": 2.264,
+          "rgpr_anchor_rmse_mV": 17.366,
+          "pmgpr_anchor_rmse_mV": 2.568,
+          "linearJ_rmse_mV": 35.527,
+          "gpr_J_rmse_mV": 90.043,
+          "config": "Tan_fresh_mean"
+        },
+        {
+          "n_points": 35,
+          "n_train": 3,
+          "n_test": 32,
+          "uncorr_rmse_mV": 165.528,
+          "ridge_anchor_rmse_mV": 2.549,
+          "bayes_anchor_rmse_mV": 2.651,
+          "rgpr_anchor_rmse_mV": 13.055,
+          "pmgpr_anchor_rmse_mV": 2.616,
+          "linearJ_rmse_mV": 37.878,
+          "gpr_J_rmse_mV": 36.887,
+          "config": "Tan_oxidized_plates_mean"
+        }
+      ]
+    },
+    "Charles": {
+      "prior_sources": [
+        "CharlesU_2024"
+      ],
+      "prior_params": {
+        "E_rev0_V": 1.3199999999999998,
+        "dEdT_VK": -0.00085,
+        "j0_a_Acm2": 1.0000000000000058e-14,
+        "alpha_a": 3.8918931515091457,
+        "j0_c_Acm2": 0.1,
+        "alpha_c": 1.0,
+        "delta_mem_cm": 0.0178,
+        "sigma_ref_Scm": 0.1,
+        "E_a_K": 1268.0,
+        "E_a_K_Springer": 1268.0,
+        "R_contact_Ohmcm2": 2.4035205795337254e-14,
+        "implied_HFR_at_80C_Ohmcm2": 0.11663698968181818,
+        "implied_Tafel_slope_mVdec_at_80C": 24.152331455302093
+      },
+      "uncorr_median_mV": 80.43,
+      "ridge_median_mV": 7.07,
+      "ridge_min_max_mV": [
+        5.87,
+        8.26
+      ],
+      "per_curve": [
+        {
+          "n_points": 35,
+          "n_train": 3,
+          "n_test": 32,
+          "uncorr_rmse_mV": 78.778,
+          "ridge_anchor_rmse_mV": 5.87,
+          "bayes_anchor_rmse_mV": 5.776,
+          "rgpr_anchor_rmse_mV": 33.027,
+          "pmgpr_anchor_rmse_mV": 5.439,
+          "linearJ_rmse_mV": 35.527,
+          "gpr_J_rmse_mV": 90.043,
+          "config": "Tan_fresh_mean"
+        },
+        {
+          "n_points": 35,
+          "n_train": 3,
+          "n_test": 32,
+          "uncorr_rmse_mV": 82.087,
+          "ridge_anchor_rmse_mV": 8.261,
+          "bayes_anchor_rmse_mV": 8.174,
+          "rgpr_anchor_rmse_mV": 35.106,
+          "pmgpr_anchor_rmse_mV": 7.841,
+          "linearJ_rmse_mV": 37.878,
+          "gpr_J_rmse_mV": 36.887,
+          "config": "Tan_oxidized_plates_mean"
+        }
+      ]
+    },
+    "NREL30bar": {
+      "prior_sources": [
+        "NREL_MC250"
+      ],
+      "prior_params": {
+        "E_rev0_V": 1.3199999999999565,
+        "dEdT_VK": -0.00085,
+        "j0_a_Acm2": 2.0053364915770318e-14,
+        "alpha_a": 4.999999999999986,
+        "j0_c_Acm2": 0.1,
+        "alpha_c": 1.0,
+        "delta_mem_cm": 0.0178,
+        "sigma_ref_Scm": 0.1,
+        "E_a_K": 1268.0,
+        "E_a_K_Springer": 1268.0,
+        "R_contact_Ohmcm2": 0.07624418686743674,
+        "implied_HFR_at_80C_Ohmcm2": 0.11663698968181818,
+        "implied_Tafel_slope_mVdec_at_80C": 24.152331455302093
+      },
+      "uncorr_median_mV": 22.4,
+      "ridge_median_mV": 8.78,
+      "ridge_min_max_mV": [
+        7.59,
+        9.97
+      ],
+      "per_curve": [
+        {
+          "n_points": 35,
+          "n_train": 3,
+          "n_test": 32,
+          "uncorr_rmse_mV": 20.366,
+          "ridge_anchor_rmse_mV": 7.591,
+          "bayes_anchor_rmse_mV": 7.869,
+          "rgpr_anchor_rmse_mV": 14.427,
+          "pmgpr_anchor_rmse_mV": 7.537,
+          "linearJ_rmse_mV": 35.527,
+          "gpr_J_rmse_mV": 90.043,
+          "config": "Tan_fresh_mean"
+        },
+        {
+          "n_points": 35,
+          "n_train": 3,
+          "n_test": 32,
+          "uncorr_rmse_mV": 24.437,
+          "ridge_anchor_rmse_mV": 9.971,
+          "bayes_anchor_rmse_mV": 10.324,
+          "rgpr_anchor_rmse_mV": 15.597,
+          "pmgpr_anchor_rmse_mV": 9.896,
+          "linearJ_rmse_mV": 37.878,
+          "gpr_J_rmse_mV": 36.887,
+          "config": "Tan_oxidized_plates_mean"
+        }
+      ]
+    },
+    "dev3_80C1bar_leaveNRELout": {
+      "prior_sources": [
+        "OEDI_8567",
+        "UCT_Prague_2024",
+        "CharlesU_2024"
+      ],
+      "prior_params": {
+        "E_rev0_V": 1.3199999999999998,
+        "dEdT_VK": -0.00085,
+        "j0_a_Acm2": 1.0000000019477883e-14,
+        "alpha_a": 3.0403339510183125,
+        "j0_c_Acm2": 0.1,
+        "alpha_c": 1.0,
+        "delta_mem_cm": 0.0178,
+        "sigma_ref_Scm": 0.1,
+        "E_a_K": 1268.0,
+        "E_a_K_Springer": 1268.0,
+        "R_contact_Ohmcm2": 8.598136208499163e-32,
+        "implied_HFR_at_80C_Ohmcm2": 0.11663698968181818,
+        "implied_Tafel_slope_mVdec_at_80C": 24.152331455302093
+      },
+      "uncorr_median_mV": 48.89,
+      "ridge_median_mV": 4.79,
+      "ridge_min_max_mV": [
+        3.61,
+        5.97
+      ],
+      "per_curve": [
+        {
+          "n_points": 35,
+          "n_train": 3,
+          "n_test": 32,
+          "uncorr_rmse_mV": 49.565,
+          "ridge_anchor_rmse_mV": 3.612,
+          "bayes_anchor_rmse_mV": 3.609,
+          "rgpr_anchor_rmse_mV": 27.41,
+          "pmgpr_anchor_rmse_mV": 3.411,
+          "linearJ_rmse_mV": 35.527,
+          "gpr_J_rmse_mV": 90.043,
+          "config": "Tan_fresh_mean"
+        },
+        {
+          "n_points": 35,
+          "n_train": 3,
+          "n_test": 32,
+          "uncorr_rmse_mV": 48.218,
+          "ridge_anchor_rmse_mV": 5.967,
+          "bayes_anchor_rmse_mV": 5.968,
+          "rgpr_anchor_rmse_mV": 29.684,
+          "pmgpr_anchor_rmse_mV": 5.787,
+          "linearJ_rmse_mV": 37.878,
+          "gpr_J_rmse_mV": 36.887,
+          "config": "Tan_oxidized_plates_mean"
+        }
+      ]
+    },
+    "all4": {
+      "prior_sources": [
+        "OEDI_8567",
+        "UCT_Prague_2024",
+        "CharlesU_2024",
+        "NREL_MC250"
+      ],
+      "prior_params": {
+        "E_rev0_V": 1.2849484263223665,
+        "dEdT_VK": -0.00085,
+        "j0_a_Acm2": 1.0000000315149996e-14,
+        "alpha_a": 2.752492114175022,
+        "j0_c_Acm2": 0.1,
+        "alpha_c": 1.0,
+        "delta_mem_cm": 0.0178,
+        "sigma_ref_Scm": 0.1,
+        "E_a_K": 1268.0,
+        "E_a_K_Springer": 1268.0,
+        "R_contact_Ohmcm2": 1.049843289500707e-17,
+        "implied_HFR_at_80C_Ohmcm2": 0.11663698968181818,
+        "implied_Tafel_slope_mVdec_at_80C": 24.152331455302093
+      },
+      "uncorr_median_mV": 47.88,
+      "ridge_median_mV": 3.83,
+      "ridge_min_max_mV": [
+        2.69,
+        4.97
+      ],
+      "per_curve": [
+        {
+          "n_points": 35,
+          "n_train": 3,
+          "n_test": 32,
+          "uncorr_rmse_mV": 48.507,
+          "ridge_anchor_rmse_mV": 2.695,
+          "bayes_anchor_rmse_mV": 2.684,
+          "rgpr_anchor_rmse_mV": 24.375,
+          "pmgpr_anchor_rmse_mV": 2.49,
+          "linearJ_rmse_mV": 35.527,
+          "gpr_J_rmse_mV": 90.043,
+          "config": "Tan_fresh_mean"
+        },
+        {
+          "n_points": 35,
+          "n_train": 3,
+          "n_test": 32,
+          "uncorr_rmse_mV": 47.26,
+          "ridge_anchor_rmse_mV": 4.969,
+          "bayes_anchor_rmse_mV": 4.963,
+          "rgpr_anchor_rmse_mV": 26.745,
+          "pmgpr_anchor_rmse_mV": 4.767,
+          "linearJ_rmse_mV": 37.878,
+          "gpr_J_rmse_mV": 36.887,
+          "config": "Tan_oxidized_plates_mean"
+        }
+      ]
+    }
+  }
+}

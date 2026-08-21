@@ -1,0 +1,5 @@
+family,file,n,seeds,content
+primary benchmark,primary_228_split_manifest.json,228,per-split 'seed' field,training/test indices by configuration group (spanning 23 / random K=3 184 / low-current K=2 21)
+regime comparison,regime_split_definitions.py,deterministic per curve,md5(curve_uid|tag),"few-shot, random, extrapolation and zero-shot definitions"
+fixed-manifest nested K,nested_K_64_group_manifest.csv,64,deterministic (no RNG),selected indices and nested sequences (K=4 full-pool median); point-level membership accompanies the manifest
+matched-support placement,matched_support_1936_subset_manifest.csv,1936,md5(curve_uid|random_K{K}),"candidate subsets including support-ineligible candidates; 11,430 pair rows with finite/support status accompany the manifest"

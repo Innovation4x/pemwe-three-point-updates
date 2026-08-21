@@ -1,0 +1,115 @@
+\begin{table}[!p]
+\centering
+\fontsize{6.4}{7.7}\selectfont
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{p{16mm}p{34mm}p{40mm}p{34mm}p{44mm}}
+\toprule
+\textbf{Strand} & \textbf{Representative works} & \textbf{Data regime and task} & \textbf{Identifiability treatment} & \textbf{Boundary for fixed-$K$ same-curve PEMWE reconstruction} \\
+\midrule
+PEMWE modelling &
+Mechanistic and semi-empirical cell/stack models
+\cite{si:abdin2015,si:han2015,si:garcia2012,si:espinosa2018,si:millet2010};
+reviews \cite{si:falcao2020,si:olivier2017} &
+Dense measured or literature polarization sweeps; forward voltage
+prediction and loss decomposition &
+Parameters fitted to dense curves or adopted from literature;
+identifiability implicit &
+Modelling lineage for physical backbones and direct reduced-response fits;
+not sparse source-to-target transfer, and no fixed-$K$ admissibility law \\ \addlinespace[2pt]
+PEMWE loss analysis &
+HFR-supported Tafel analyses \cite{si:suermann2016,si:bernt2016} &
+Galvanostatic curves with high-frequency resistance; kinetic/ohmic/
+transport separation &
+Decomposition enabled by auxiliary channels beyond voltage &
+Voltage-only sparse anchors outside scope \\ \addlinespace[2pt]
+Protocols and reproducibility &
+Round-robin and harmonized protocols
+\cite{si:parimuha,si:lickert,si:bender,si:jrc} &
+Interlaboratory and station-variation campaigns on dense protocols &
+Not applicable (measurement quality) &
+Supplies reproducibility scales (5-mV best-case intralaboratory
+reference \cite{si:lickert}) used here as an external reference scale \\ \addlinespace[2pt]
+Classical optimal design &
+Exact and approximate optimal-design theory
+\cite{si:fedorov1972,si:atkinson1992} &
+Parameter- and prediction-oriented design over declared design and
+prediction spaces &
+D-optimal and I-/V-optimal criteria, including exact-design formulations &
+Criterion class is established; the fixed-$K$ same-curve PEMWE
+instantiation and measured support-matched test are not supplied \\ \addlinespace[2pt]
+Optimal design, PEMFC &
+D-optimal DoE \cite{si:meiler2009}; sensitivity/identifiability and
+robust OED \cite{si:goshtasbi2020a,si:goshtasbi2020b}; D-optimal plans for
+virtual observers \cite{si:kravos2021} &
+Physical or semi-empirical PEMFC models; test-programme planning;
+synthetic-data identification &
+Local sensitivity, collinearity and sloppy spectra; D-optimality on the
+Fisher information; parameter subset selection &
+Parameter-precision objective over a broader experiment space; not a
+fixed-$K$ same-curve prediction-support benchmark \\ \addlinespace[2pt]
+Optimal design, batteries &
+Fisher analysis of DFN \cite{si:forman2012}; input design
+\cite{si:park2018}; SPM structural identifiability \cite{si:bizeray2019} &
+Cycling and EIS records; model parameterization &
+Fisher information; nondimensionalization; orthogonalized sensitivities &
+Rich excitation freedom assumed; static $K$-point anchor selection not
+the design variable \\ \addlinespace[2pt]
+Electrolyser parameterization &
+Automated curve parameterization \cite{si:jarvinen}; dynamic
+characterization \cite{si:puranen2024}; degradation/RUL model
+\cite{si:dittmar2026} &
+Measured PEM/AWE curves including few-point cases and ranges missing low or
+high current; dynamic waveforms; operational quasi-steady curves &
+Fit-robustness trials; dynamic model structure; physically motivated fixed
+Tafel slope to avoid collinearity &
+Sparse acquisition and principled constraint are demonstrated; no
+fixed-$K$ anchor-rank derivation or response-blind geometry criterion \\ \addlinespace[2pt]
+Transfer and cross-configuration prediction &
+Transfer linear regression \cite{si:yan2024}; Bayesian fleet quantification
+\cite{si:yan2025}; ML curve forecasting \cite{si:woelke2025};
+physics-embedded residual networks \cite{si:woelke2026}; cross-configuration
+AI \cite{si:waite2025} &
+Industrial histories, AST campaigns, fleets and 39-experiment steady/dynamic
+data; temporal or cross-unit state estimation and forecasting &
+Direct transfer-versus-plain-regression comparison in \cite{si:yan2024};
+latent-parameter inference in \cite{si:woelke2026} &
+Substantive comparisons address temporal or cross-unit estimands; no
+fixed-$K$ admissibility law or source-informed versus free target-only
+comparison on identical static anchors and support \\ \addlinespace[2pt]
+Fleet-scale battery ML &
+Early-cycle lifetime benchmark \cite{si:severson2019}; field-data
+end-of-life prediction \cite{si:aitio2021} &
+124-cell benchmark; 1,027 field units; lifetime estimands &
+Data-driven feature and Gaussian-process models &
+Long-record fleets; estimand and data regime differ from $K\leq4$
+same-curve anchors \\ \addlinespace[2pt]
+Physics-informed and residual surrogates &
+PINN framework \cite{si:raissi2019,si:karniadakis2021}; taxonomy
+\cite{si:willard2022}; discrepancy calibration \cite{si:kennedy2001};
+battery PINN prognosis \cite{si:wang2024} &
+PDE-constrained learning; hybrid physics--ML; degradation prognosis
+(387 cells \cite{si:wang2024}) &
+Physics as loss/architecture constraint; learned residual or
+discrepancy on a mechanistic mean &
+Training-scale data appetite; loss-level physics differs from a fixed
+backbone with an algebraically bounded update \\ \addlinespace[2pt]
+Evaluation methodology &
+Leakage taxonomy \cite{si:kapoor2023}; blocked CV \cite{si:roberts2017};
+CV theory \cite{si:arlot2010,si:bates2024} &
+Cross-field surveys, simulations and theory &
+Not applicable (evaluation design) &
+General structure-aware principles; not an implementation for a multi-source
+measured polarization benchmark \\ \addlinespace[2pt]\bottomrule
+\end{tabular}
+\caption[Prior-work landscape by strand]{Prior-work landscape by strand.
+Each row states the demonstrated data regime, identifiability treatment and
+boundary relative to fixed-$K$ same-curve PEMWE reconstruction at fixed
+$(T,P)$. Full characterizations and sources are given in Supplementary
+Note~\ref{snote:litreview}. DoE, design of experiments; OED, optimal
+experimental design; DFN, Doyle--Fuller--Newman model; SPM, single-particle
+model; EIS, electrochemical impedance spectroscopy; AST, accelerated stress
+test; RUL, remaining useful life; CV, cross-validation; HFR, high-frequency
+resistance; PINN, physics-informed neural network.}
+\label{tab:si-litreview-landscape}
+\end{table}

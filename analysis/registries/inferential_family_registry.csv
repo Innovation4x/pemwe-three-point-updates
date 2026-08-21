@@ -1,0 +1,8 @@
+family_id,definition,multiplicity_rule,evidential_status,member_ids,notes
+F0,primary benchmark's 23 focal spanning-anchor splits within the 228-split manifest (complete-enumeration sign-flip/Holm sensitivity under hypothetical group-level sign invariance; not exact inference; 24 models); OWNS the T1 K=3 ridge-vs-TO focal contrast,canonical,frozen canonical primary benchmark; A3 assumption-sensitivity augmentation; retrospective; no confirmatory status,[],P_Holm conditional on the 18-configuration-group representation and its dependence structure; single-group influence disclosed in gate11 influence_diagnostic_F0_focal
+F1,not used in the active tables (no table reports a P under F1),n/a,reserved,[],kept for traceability of the earlier plan only
+F2a_PEM,"PEM strata K3 tests {T3, AllPEM} (T1 excluded: it is the F0 focal contrast and is adjusted once, in F0)",Holm m=2,retrospective descriptive/supporting,"[""T3_external_PEM"",""AllPEM_T1T2T3T4""]",T2/T4 single-source: not testable; AllPEM overlaps the T1 groups (disclosed)
+F2b_mixed,"mixed strata K3 tests {alkaline, broad}",Holm m=2,retrospective supporting only,"[""T5alk_alkaline"",""T5_broad_mixed""]",source-weighting-sensitive
+F3,nested-K per-step paired tests (gate14_step_stats),Holm within family,retrospective descriptive,[],post-hoc
+F4a_contract,matched-support span-vs-random (gate13b),Holm within family,retrospective supporting,[],post-hoc; supporting-only ceiling
+F4b_confounded,low-vs-span region-confounded diagnostic (gate13b),Holm within family,diagnostic only,[],never a pure placement effect

@@ -1,0 +1,4 @@
+layer,quantity,value,assumptions
+calculated from recorded samples,sample-count-equivalent full-record dwell,5.0 h,"N/fs from 18,000 samples at 1 Hz; first-to-last timestamp span 17,999 s; boundary-response telemetry retained"
+calculated dwell arithmetic,three-anchor dwell,1.5 h,"5,400 retained samples assigned to the same three holds; no separate transition/stabilization overhead identified or quantified; no extra duration added; never multiplied across cells or fleets"
+modelled sensitivity,deployment-cost ROI,results/roi_l2.json (Extended Data only),"assumption-dependent, single-plant modelled sensitivity"

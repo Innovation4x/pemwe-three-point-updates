@@ -1,0 +1,3 @@
+quantity,value,class
+measured_total_h,5.0,observed (timestamped)
+calculated_3step_h,1.5,counterfactual (dwell-only)

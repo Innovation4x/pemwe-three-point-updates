@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code or derived-data package, please cite the accompanying
+  manuscript, currently under peer review at Scientific Reports.
+title: >-
+  Code and derived data for Designing identifiable three-point updates for
+  PEM water-electrolyser polarization models
+type: software
+version: 1.0.0
+date-released: 2026-08-03
+authors:
+  - family-names: Kim
+    given-names: Yong-Woon
+    email: ywkim@jejunu.ac.kr
+  - family-names: Park
+    given-names: Sungtae
+  - family-names: Byun
+    given-names: Yung-Cheol
+    email: ycb@jejunu.ac.kr
+preferred-citation:
+  type: article
+  title: Designing identifiable three-point updates for PEM water-electrolyser polarization models
+  authors:
+    - family-names: Kim
+      given-names: Yong-Woon
+    - family-names: Park
+      given-names: Sungtae
+    - family-names: Byun
+      given-names: Yung-Cheol
+  journal: Scientific Reports
+  status: submitted
+  notes: Manuscript under peer review at Scientific Reports.

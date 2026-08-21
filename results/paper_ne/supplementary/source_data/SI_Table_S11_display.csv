@@ -1,0 +1,7 @@
+family_id,estimand,multiplicity_rule,evidential_status,interpretation_boundary
+F0,primary benchmark's 23 focal spanning-anchor splits within the 228-split manifest; mean of paired configuration-group median differences,Holm m=24 (sensitivity calculation),complete-enumeration sign-flip sensitivity under hypothetical group-level sign invariance,"not exact inference, equivalence or a population ranking"
+F2a_PEM,"PEM strata K3 tests {T3, AllPEM} (T1 excluded: it is the F0 focal contrast and is adjusted once, in F0)",Holm m=2,retrospective descriptive/supporting,T2/T4 single-source: not testable; AllPEM overlaps the T1 groups (disclosed)
+F2b_mixed,"mixed strata K3 tests {alkaline, broad}",Holm m=2,retrospective supporting only,source-weighting-sensitive
+F3,nested-$K$ per-step paired contrasts,Holm within family,retrospective descriptive,post-hoc descriptive analysis
+F4a_contract,matched-support spanning-versus-random contrasts,Holm within family,retrospective supporting,supporting fixed-support comparison
+F4b_confounded,low-current-versus-spanning region-confounded diagnostic,Holm within family,diagnostic; not a pure placement effect,current-region and placement effects are not separable

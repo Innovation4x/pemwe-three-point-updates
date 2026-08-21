@@ -1,0 +1,37 @@
+\begin{table}[!p]
+\centering
+\fontsize{6.2}{7.4}\selectfont
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{p{52mm}p{28mm}p{34mm}p{34mm}}
+\toprule
+\textbf{Arm} & \textbf{Pooled 18 (mV)} & \textbf{Source-exposed 7 (mV)} & \textbf{Source-disjoint 11 (mV)} \\
+\midrule
+CubicSpline & 31.188 & 33.637 & 19.003 \\
+EPB & 106.683 & 16.843 & 310.494 \\
+EPB-recal & 48.344 & 7.175 & 164.598 \\
+ExtraTrees & 22.980 & 18.562 & 37.762 \\
+GPR(J) & 38.521 & 27.452 & 47.991 \\
+GPR+Vbase & 38.188 & 27.750 & 47.139 \\
+KRR+Vbase & 109.105 & 108.518 & 133.801 \\
+Linear(J) & 26.945 & 18.838 & 44.489 \\
+NN(J) & 20.851 & 14.905 & 27.396 \\
+NN+Vbase & 42.300 & 49.284 & 25.729 \\
+PCHIP & 31.188 & 33.637 & 19.003 \\
+PIML-L(EPB-consistency) & 99.093 & 19.965 & 298.236 \\
+PIML-L(PDE-residual) & 102.442 & 14.977 & 298.174 \\
+PIML-R(Bayes) & 7.978 & 6.625 & 33.959 \\
+PIML-R(NN) & 7.259 & 6.249 & 16.149 \\
+PIML-R(PhysGPR) & 7.946 & 6.597 & 33.861 \\
+PIML-R(RGPR) & 12.864 & 6.074 & 34.051 \\
+PIML-R(Ridge) & 8.006 & 6.673 & 34.484 \\
+PiecewiseLinear & 23.247 & 16.553 & 36.404 \\
+RF+Vbase & 76.278 & 71.592 & 83.825 \\
+Ridge(linear) & 31.467 & 20.841 & 56.591 \\
+TO-Fit & 2.233 & 0.895 & 3.601 \\
+Transformer-nopt & 41.411 & 45.051 & 33.215 \\
+XGB+Vbase & 162.096 & 152.339 & 175.513 \\\bottomrule
+\end{tabular}
+\caption[Source-exposure stratified reaggregation of the spanning-anchor ($K{=}3$) rows]{Source-exposure stratified reaggregation of the spanning-anchor ($K{=}3$) rows. Median configuration-group RMSE per arm over the pooled 18 groups, the 7 source-exposed groups (the backbone's calibration source, OEDI) and the 11 source-disjoint groups (UCT/Charles). All values are descriptive; no new $P$ value is computed, and the F0 estimand (pooled 18-group representation) is unchanged. The free-fit-versus-ridge group-level preference is 14/18 pooled and 7/11 on the source-disjoint stratum, consistent with the source-conditional reading of Main Fig.~4c.}
+\label{tab:si-exposure}
+\end{table}

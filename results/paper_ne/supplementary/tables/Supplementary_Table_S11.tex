@@ -1,0 +1,19 @@
+\begin{table}[!p]
+\centering
+\fontsize{5.8}{7.0}\selectfont
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{p{13mm}p{46mm}p{27mm}p{38mm}p{34mm}}
+\toprule
+\textbf{Family} & \textbf{Estimand / analysis} & \textbf{Multiplicity rule} & \textbf{Evidence status} & \textbf{Interpretation boundary} \\
+\midrule
+\texttt{F0} & primary benchmark's 23 focal spanning-anchor splits within the 228-split manifest; mean of paired configuration-group median differences & Holm m=24 (sensitivity calculation) & complete-enumeration sign-flip sensitivity under hypothetical group-level sign invariance & not exact inference, equivalence or a population ranking \\ \addlinespace[2pt]
+\texttt{F2a\_\hspace{0pt}PEM} & PEM strata K3 tests \{T3, AllPEM\} (T1 excluded: it is the F0 focal contrast and is adjusted once, in F0) & Holm m=2 & retrospective descriptive/\hspace{0pt}supporting & T2/\hspace{0pt}T4 single-source: not testable; AllPEM overlaps the T1 groups (disclosed) \\ \addlinespace[2pt]
+\texttt{F2b\_\hspace{0pt}mixed} & mixed strata K3 tests \{alkaline, broad\} & Holm m=2 & retrospective supporting only & source-weighting-sensitive \\ \addlinespace[2pt]
+\texttt{F3} & nested-\$K\$ per-step paired contrasts & Holm within family & retrospective descriptive & post-hoc descriptive analysis \\ \addlinespace[2pt]
+\texttt{F4a\_\hspace{0pt}contract} & matched-support spanning-versus-random contrasts & Holm within family & retrospective supporting & supporting fixed-support comparison \\ \addlinespace[2pt]
+\texttt{F4b\_\hspace{0pt}confounded} & low-current-versus-spanning region-confounded diagnostic & Holm within family & diagnostic; not a pure placement effect & current-region and placement effects are not separable \\ \addlinespace[2pt]\bottomrule
+\end{tabular}
+\caption[Multiplicity families and inferential boundaries]{Multiplicity families and inferential boundaries. F0 (Holm $m{=}24$), F4a ($m{=}12$) and F3 ($m{=}92$) are disjoint and no contrast is adjusted in more than one family. \texttt{F0\_statistical\_status.csv} records that every F0 sign-flip $P$ value is a complete-enumeration sensitivity calculation under hypothetical group-level sign invariance, not exact inference.}
+\label{tab:si-claims}
+\end{table}

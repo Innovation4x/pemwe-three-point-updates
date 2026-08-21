@@ -1,0 +1,4 @@
+# This release binds SHA-256 values to the exact bytes distributed here.
+# Disable Git end-of-line conversion so mixed historical line endings remain
+# byte-identical across platforms and fresh clones.
+* -text

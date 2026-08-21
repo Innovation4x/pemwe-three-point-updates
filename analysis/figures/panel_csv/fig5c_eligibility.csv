@@ -1,0 +1,6 @@
+regime,eligible_groups
+fewshot_K2,76
+fewshot_K3,75
+fewshot_K4,75
+extrap_paper,54
+zeroshot,76

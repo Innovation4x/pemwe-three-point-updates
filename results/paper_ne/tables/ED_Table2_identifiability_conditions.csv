@@ -1,0 +1,9 @@
+sigma_mV,n_rank2_of_7,n_rank3_of_7,scope,exact_null_check_mV
+0.5,0,7,OEDI 12 curves / 7 configuration groups only,anodic Tafel-reduced physical null 2.22e-13; full-asinh(fitted-state-specific near-null) 4.44e-13
+1.0,7,0,OEDI 12 curves / 7 configuration groups only,
+2.0,7,0,OEDI 12 curves / 7 configuration groups only,
+2.5,7,0,OEDI 12 curves / 7 configuration groups only,
+5.0,7,0,OEDI 12 curves / 7 configuration groups only,
+7.5,7,0,OEDI 12 curves / 7 configuration groups only,
+10.0,7,0,OEDI 12 curves / 7 configuration groups only,
+20.0,7,0,OEDI 12 curves / 7 configuration groups only,

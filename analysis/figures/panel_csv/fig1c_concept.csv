@@ -1,0 +1,16 @@
+information_state,admissible_update,color
+"K=0
+(none)",no target update possible,#595959
+"K=2
+low-current","offset-like corrections only;
+free slope needs a constraint",#E69F00
+"K=3
+spanning","IF rank([1, log10(J/J_ref), J])=3
+(J_ref=1 A cm^-2;
+3 distinct informative levels):
+A, B_eff, R_eff reduced coefficients
+(NOT their physical decomposition);
+otherwise constrained/residual only",#0072B2
+"beyond
+anchor span","update direction not supported
+by the data (any K)",#D55E00

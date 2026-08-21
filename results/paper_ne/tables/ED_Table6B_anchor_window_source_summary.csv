@@ -1,0 +1,4 @@
+source,n_curves,window_threshold_A_cm2,ridge_median_full_curve_mV,ridge_median_window_restricted_mV,ridge_median_full_anchors_scored_in_window_mV,curves_with_low_anchor_below_window,status
+Brundiers_LUH_2025,4,0.1,20.52,34.82,32.67,4,"post-hoc, uniformly applied anchor-eligibility sensitivity; exploratory"
+Krammer_AIT_2026,6,0.1,30.15,3.04,27.6,6,"post-hoc, uniformly applied anchor-eligibility sensitivity; exploratory"
+Tan_NatComm_2025,2,0.1,4.79,3.56,4.82,2,"post-hoc, uniformly applied anchor-eligibility sensitivity; exploratory"

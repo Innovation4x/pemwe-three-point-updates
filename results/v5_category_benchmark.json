@@ -1,0 +1,1967 @@
+{
+  "dev": [
+    "OEDI_8567",
+    "UCT_Prague_2024",
+    "CharlesU_2024"
+  ],
+  "lockbox": "NREL_MC250",
+  "lockbox_provenance_note": "NREL_MC250 is the primary 10-point NLR 305 / DOI 10.7799/3007835 Simulated Wind MC250 characterization profile. The NLR 306 / DOI 10.7799/3007836 Simulated Wave sidecar duplicates the J/V curve and is SI/ED corroboration only, nominal n=2 but effectively n=1.",
+  "canonical": "PIML-R(Ridge)",
+  "run_fingerprint": "4053888bf093c2e7e61b7abc442ce0316508e7d2d9cb59c2e53dc93d1cd2043f",
+  "fingerprint_inputs": {
+    "sha256": "4053888bf093c2e7e61b7abc442ce0316508e7d2d9cb59c2e53dc93d1cd2043f",
+    "n_canonical_rows": 277,
+    "base_parameters": {
+      "E_a_K": 1268.0,
+      "E_a_K_Springer": 1268.0,
+      "E_rev0_V": 1.229,
+      "R_contact_Ohmcm2": 0.01818411558031216,
+      "alpha_a": 2.9011224390412584,
+      "alpha_c": 1.0,
+      "dEdT_VK": -0.00085,
+      "delta_mem_cm": 0.0178,
+      "implied_HFR_at_80C_Ohmcm2": 0.11663698968181818,
+      "implied_Tafel_slope_mVdec_at_80C": 24.152331455302093,
+      "j0_a_Acm2": 3.1622776601683794e-12,
+      "j0_c_Acm2": 0.1,
+      "sigma_ref_Scm": 0.1
+    },
+    "models": [
+      "EPB",
+      "EPB-recal",
+      "PIML-R(Ridge)",
+      "PIML-R(NN)",
+      "PIML-R(Bayes)",
+      "PIML-R(RGPR)",
+      "PIML-R(PhysGPR)",
+      "PIML-L(EPB-consistency)",
+      "PIML-L(PDE-residual)",
+      "GPR+Vbase",
+      "NN+Vbase",
+      "KRR+Vbase",
+      "RF+Vbase",
+      "XGB+Vbase",
+      "GPR(J)",
+      "ExtraTrees",
+      "Linear(J)",
+      "NN(J)",
+      "TO-Fit",
+      "PiecewiseLinear",
+      "PCHIP",
+      "CubicSpline",
+      "Ridge(linear)",
+      "Transformer-nopt",
+      "Transformer-pre"
+    ],
+    "reps": 8,
+    "code_sha256": {
+      "src/calibration/run_v5_category_benchmark.py": "314de8b2b3e1312067842849a0bc3b5d1a2e71a572c9d39dba4e32adf501508c",
+      "src/calibration/loso_test.py": "16c3a1df647c8dc5cd0e26e534f47be0bf75a3149ad2c00ae3e7d39e8ea943ce",
+      "src/calibration/oedi_preprocessing.py": "addbbdeb579bd042e1898057c78ccf7c116e70838243405b020a2167379524ac",
+      "src/calibration/prior_utils.py": "e768fd5103d6a9926219b4de3113d5274b27803fe849c8e327cdb6885d673e18",
+      "src/calibration/step3_multi_lit_external.py": "8b80d3438c014c473c8015230d1a541e900bdf18f582ac24b5eeaac77d4d40c0",
+      "src/calibration/v5_comparison_models.py": "846c87443acab89fc5ef695ea034f820ebd6724985080500eb452d5f057e68b3",
+      "src/calibration/pem_model.py": "7a2530f7ed2564a45df94e8c13cf14123dc86796d1ff2a3f63cfb177ff83ff33",
+      "src/extra_exp/models.py": "480b2853cc7ee98e63cbb8117176acf8fef35c3091ea314433238385c59f85d2",
+      "src/calibration/soft_pinn_fewshot.py": "a123812631fce4c3c4591d793f21099b0ca9a49804eb7310152b3ff5e4bad57d",
+      "src/calibration/transformer_fewshot.py": "b8f08b0384624568ab2718ca8648c1bde23d3ffc82b365e1f229d7526b11f13c",
+      "src/extra_exp/data_loader.py": "7fa9c1cf2fdb5c0e126df87e98b46e5b37bf6b4c8467033b530fea5cc6a3999f"
+    },
+    "transformer_input_sha256": {
+      "data/matlab_hifi/matlab_calibrated_20260527_001139.csv": "94e5bdbd7b7453bbb1f0188e32a375a0c9a8b061ecb1cff04721d2f1428cc7d4",
+      "data/nrel_bulk/nrel_calibrated_20260527_001437.csv": "717efd6ef721c4c20ed25662aab434aff8f111a983f014336ab1cc35a7d490b7",
+      "data/python_bv/bv_calibrated_20260527_001636.csv": "5130d67919ae7f32b7d120cf41f9384585b1d9717ccc554292f6383218ba2fd2"
+    },
+    "runtime": {
+      "python": "3.13.5",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "packages": {
+        "numpy": "2.3.3",
+        "scipy": "1.16.2",
+        "scikit-learn": "1.7.2",
+        "torch": "2.12.0+cu126",
+        "xgboost": "3.2.0"
+      },
+      "torch_cuda_version": "12.6",
+      "device": "NVIDIA GeForce RTX 4080 SUPER"
+    }
+  },
+  "n_splits": 228,
+  "n_models": 25,
+  "prior": {
+    "E_rev0_V": 1.3199999664550188,
+    "dEdT_VK": -0.00085,
+    "j0_a_Acm2": 2.0424140402584777e-14,
+    "alpha_a": 4.999999053316074,
+    "j0_c_Acm2": 0.1,
+    "alpha_c": 1.0,
+    "delta_mem_cm": 0.0178,
+    "sigma_ref_Scm": 0.1,
+    "E_a_K": 1268.0,
+    "E_a_K_Springer": 1268.0,
+    "R_contact_Ohmcm2": 0.015177227168897196,
+    "implied_HFR_at_80C_Ohmcm2": 0.11663698968181818,
+    "implied_Tafel_slope_mVdec_at_80C": 24.152331455302093
+  },
+  "prior_scheme": "OEDI replicate-aware frozen prior (+ in-home group-LOCO; equal total weight per configuration group)",
+  "oedi_preprocessing": {
+    "n_unique_curves": 12,
+    "n_configuration_groups": 7,
+    "n_nominal_points": 142,
+    "order": "identify A/B replicate -> round J to nominal 0.01 A cm-2 -> aggregate within replicate -> retain nominal 0.10-3.00 A cm-2",
+    "replicates": "real A/B polarization curves retained separately and nested in configuration groups",
+    "bit_identical_twin": "Slot 30wt% 2.08 mL min-1 duplicate worksheet removed; canonical Gravure 30wt% A and B retained",
+    "in_home_exclusion": "entire canonical configuration group, including every A/B sibling",
+    "inference_unit": "configuration group; replicate-curve outcomes median-collapsed within group"
+  },
+  "provenance": {
+    "source_systems": {
+      "OEDI_8567": {
+        "n_points": 142,
+        "n_curves": 12,
+        "n_configs": 7,
+        "n_configuration_groups": 7,
+        "input_path": "data/experimental/oedi_8567/BOT_Data.xlsx",
+        "raw_source_path": "data/experimental/oedi_8567/BOT_Data.xlsx",
+        "legacy_derivative_path": "gpt-test/oedi_operational_config_labeled.csv",
+        "source_provenance_type": "measured/source-data raw workbook; nominal-current canonicalization",
+        "role": "B1 DEV/home prior; 12 real A/B curves nested in 7 group-LOCO clusters",
+        "input_sha256": "b1c7fcb2eb1925265863e2e83556855ee6ac26cdcb874e9af4cbe7835f2f9eb6"
+      },
+      "UCT_Prague_2024": {
+        "n_points": 85,
+        "n_curves": 7,
+        "n_configs": 7,
+        "n_configuration_groups": 7,
+        "input_path": "data/external/uct_prague_wse2_polarization.json",
+        "raw_source_path": "data/external/uct_prague_wse2/",
+        "source_provenance_type": "measured/source-data curated JSON",
+        "role": "B2 DEV cross-vendor target",
+        "input_sha256": "1049e9c3cfc1d96028e8c5c91c06bb87dcf8ee11a6b2267fb6f2e677bfba6382"
+      },
+      "CharlesU_2024": {
+        "n_points": 50,
+        "n_curves": 4,
+        "n_configs": 4,
+        "n_configuration_groups": 4,
+        "input_path": "data/external/charlesu_ti_iro2_polarization.json",
+        "raw_source_path": "data/external/zenodo_14545131_ti_iro2/",
+        "source_provenance_type": "measured/source-data curated JSON",
+        "role": "B3 DEV cross-vendor target and TiN OOD example",
+        "input_sha256": "45083b3b0f3dc84fd18f2dfb786ae0be278961822b671575fe4bc7057351ada6"
+      }
+    },
+    "lockbox_metadata": {
+      "input_path": "data/external/nrel_aries_mc250_polarization.json",
+      "raw_source_path": "data/external/aries_nrel_mc250/characterization_200.csv",
+      "source_provenance_type": "measured/source-data field target",
+      "role": "B4 lockbox/cross-condition target; excluded from DEV splits",
+      "input_sha256": "75c60486ee2ce2292fa26919099a849bca9ea0b838d7e5e2c1bfdc0214ed261e",
+      "dev_split_role": "excluded from v5_category_benchmark_rows and splits_manifest"
+    },
+    "split_manifest_path": "results/splits_manifest.json",
+    "split_manifest_sha256": "873d9cfd2ef066c25c062e4b25423b672609b859a8cd103d23e815942db7565c",
+    "rows_path": "results/v5_category_benchmark_rows.json",
+    "rows_sha256": "63345ce3b1caa1b686c561c1888cef62dd21679a6ccc648bee6c682be6de988c",
+    "split_protocol": "per config sorted by J; anchor=two lowest-J + highest measured J (train_idx n-1 after sorting; not fixed closest-to-3.0 A/cm2), low2_only=two lowest-J with J>=1.5 held out, random_K3 deterministic md5 seeds",
+    "schema_note": "rows and splits_manifest are list-shaped and carry both real curve config and independent curve_group; hashes are stored here."
+  },
+  "aggregate": {
+    "anchor": {
+      "EPB": {
+        "strategy": "S0",
+        "overall_median_mV": 106.68,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 130.6,
+          "ci": [
+            74.18,
+            190.6
+          ],
+          "p": 0.0,
+          "cohen_d": 0.997,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "EPB-recal": {
+        "strategy": "S1",
+        "overall_median_mV": 48.34,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 58.8,
+          "ci": [
+            28.85,
+            90.58
+          ],
+          "p": 0.0,
+          "cohen_d": 0.848,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "PIML-R(Ridge)": {
+        "strategy": "S2",
+        "overall_median_mV": 8.01,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0,
+          "cohen_d": null,
+          "n": 18
+        }
+      },
+      "PIML-R(NN)": {
+        "strategy": "S2",
+        "overall_median_mV": 7.26,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 1.54,
+          "ci": [
+            -8.33,
+            15.68
+          ],
+          "p": 0.884,
+          "cohen_d": 0.056,
+          "n": 18,
+          "p_holm": 0.884
+        }
+      },
+      "PIML-R(Bayes)": {
+        "strategy": "S2",
+        "overall_median_mV": 7.98,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": -0.41,
+          "ci": [
+            -1.45,
+            0.3
+          ],
+          "p": 0.4328,
+          "cohen_d": -0.201,
+          "n": 18,
+          "p_holm": 0.8656
+        }
+      },
+      "PIML-R(RGPR)": {
+        "strategy": "S2",
+        "overall_median_mV": 12.86,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 4.22,
+          "ci": [
+            0.28,
+            10.26
+          ],
+          "p": 0.0252,
+          "cohen_d": 0.367,
+          "n": 18,
+          "p_holm": 0.1764
+        }
+      },
+      "PIML-R(PhysGPR)": {
+        "strategy": "S2",
+        "overall_median_mV": 7.95,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 1.24,
+          "ci": [
+            -0.31,
+            3.46
+          ],
+          "p": 0.23,
+          "cohen_d": 0.289,
+          "n": 18,
+          "p_holm": 0.69
+        }
+      },
+      "PIML-L(EPB-consistency)": {
+        "strategy": "S3",
+        "overall_median_mV": 99.09,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 124.29,
+          "ci": [
+            70.77,
+            181.93
+          ],
+          "p": 0.0,
+          "cohen_d": 0.998,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "PIML-L(PDE-residual)": {
+        "strategy": "S3",
+        "overall_median_mV": 102.44,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 127.25,
+          "ci": [
+            71.39,
+            186.74
+          ],
+          "p": 0.0,
+          "cohen_d": 0.984,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "GPR+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 38.19,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 30.72,
+          "ci": [
+            21.13,
+            40.76
+          ],
+          "p": 0.0,
+          "cohen_d": 1.384,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "NN+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 42.3,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 22.07,
+          "ci": [
+            8.51,
+            34.77
+          ],
+          "p": 0.0012,
+          "cohen_d": 0.747,
+          "n": 18,
+          "p_holm": 0.0108
+        }
+      },
+      "KRR+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 109.1,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 95.75,
+          "ci": [
+            84.99,
+            103.17
+          ],
+          "p": 0.0,
+          "cohen_d": 4.621,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "RF+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 76.28,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 56.52,
+          "ci": [
+            50.27,
+            62.86
+          ],
+          "p": 0.0,
+          "cohen_d": 3.956,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "XGB+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 162.1,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 156.91,
+          "ci": [
+            140.26,
+            175.09
+          ],
+          "p": 0.0,
+          "cohen_d": 3.962,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "GPR(J)": {
+        "strategy": "S5",
+        "overall_median_mV": 38.52,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 30.77,
+          "ci": [
+            21.16,
+            40.76
+          ],
+          "p": 0.0,
+          "cohen_d": 1.388,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "ExtraTrees": {
+        "strategy": "S5",
+        "overall_median_mV": 22.98,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 8.36,
+          "ci": [
+            5.18,
+            11.3
+          ],
+          "p": 0.0,
+          "cohen_d": 1.233,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "Linear(J)": {
+        "strategy": "S5",
+        "overall_median_mV": 26.95,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 11.93,
+          "ci": [
+            8.29,
+            14.98
+          ],
+          "p": 0.0,
+          "cohen_d": 1.567,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "NN(J)": {
+        "strategy": "S5",
+        "overall_median_mV": 20.85,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 9.8,
+          "ci": [
+            2.11,
+            21.07
+          ],
+          "p": 0.0018,
+          "cohen_d": 0.448,
+          "n": 18,
+          "p_holm": 0.0144
+        }
+      },
+      "TO-Fit": {
+        "strategy": "S6",
+        "overall_median_mV": 2.23,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": -9.13,
+          "ci": [
+            -19.22,
+            3.18
+          ],
+          "p": 0.1374,
+          "cohen_d": -0.367,
+          "n": 18,
+          "p_holm": 0.5496
+        }
+      },
+      "PiecewiseLinear": {
+        "strategy": "S6",
+        "overall_median_mV": 23.25,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 7.82,
+          "ci": [
+            5.15,
+            10.4
+          ],
+          "p": 0.0,
+          "cohen_d": 1.347,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "PCHIP": {
+        "strategy": "S6",
+        "overall_median_mV": 31.19,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 14.19,
+          "ci": [
+            0.94,
+            27.68
+          ],
+          "p": 0.0372,
+          "cohen_d": 0.475,
+          "n": 18,
+          "p_holm": 0.2232
+        }
+      },
+      "CubicSpline": {
+        "strategy": "S6",
+        "overall_median_mV": 31.19,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 14.19,
+          "ci": [
+            0.94,
+            27.68
+          ],
+          "p": 0.0372,
+          "cohen_d": 0.475,
+          "n": 18,
+          "p_holm": 0.2232
+        }
+      },
+      "Ridge(linear)": {
+        "strategy": "S6",
+        "overall_median_mV": 31.47,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 19.15,
+          "ci": [
+            14.7,
+            22.8
+          ],
+          "p": 0.0,
+          "cohen_d": 2.133,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "Transformer-nopt": {
+        "strategy": "S7",
+        "overall_median_mV": 41.41,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 26.78,
+          "ci": [
+            9.78,
+            46.34
+          ],
+          "p": 0.001,
+          "cohen_d": 0.646,
+          "n": 18,
+          "p_holm": 0.01
+        }
+      },
+      "Transformer-pre": {
+        "strategy": "S7",
+        "overall_median_mV": 53.4,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 41.75,
+          "ci": [
+            26.31,
+            61.08
+          ],
+          "p": 0.0,
+          "cohen_d": 1.06,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      }
+    },
+    "low2_only": {
+      "EPB": {
+        "strategy": "S0",
+        "overall_median_mV": 84.63,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 61.57,
+          "ci": [
+            22.29,
+            102.28
+          ],
+          "p": 0.0008,
+          "cohen_d": 0.754,
+          "n": 16,
+          "p_holm": 0.0024
+        }
+      },
+      "EPB-recal": {
+        "strategy": "S1",
+        "overall_median_mV": 117.66,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 168.41,
+          "ci": [
+            69.66,
+            274.95
+          ],
+          "p": 0.0004,
+          "cohen_d": 0.774,
+          "n": 16,
+          "p_holm": 0.002
+        }
+      },
+      "PIML-R(Ridge)": {
+        "strategy": "S2",
+        "overall_median_mV": 92.62,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0,
+          "cohen_d": null,
+          "n": 16
+        }
+      },
+      "PIML-R(NN)": {
+        "strategy": "S2",
+        "overall_median_mV": 22.72,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": -59.46,
+          "ci": [
+            -88.63,
+            -32.33
+          ],
+          "p": 0.0,
+          "cohen_d": -1.001,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "PIML-R(Bayes)": {
+        "strategy": "S2",
+        "overall_median_mV": 82.96,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 18.76,
+          "ci": [
+            6.93,
+            31.4
+          ],
+          "p": 0.0008,
+          "cohen_d": 0.731,
+          "n": 16,
+          "p_holm": 0.0024
+        }
+      },
+      "PIML-R(RGPR)": {
+        "strategy": "S2",
+        "overall_median_mV": 23.59,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": -58.86,
+          "ci": [
+            -87.06,
+            -32.22
+          ],
+          "p": 0.0,
+          "cohen_d": -1.016,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "PIML-R(PhysGPR)": {
+        "strategy": "S2",
+        "overall_median_mV": 44.57,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 76.29,
+          "ci": [
+            16.75,
+            139.45
+          ],
+          "p": 0.009,
+          "cohen_d": 0.588,
+          "n": 16,
+          "p_holm": 0.009
+        }
+      },
+      "PIML-L(EPB-consistency)": {
+        "strategy": "S3",
+        "overall_median_mV": 84.8,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 64.79,
+          "ci": [
+            25.07,
+            106.33
+          ],
+          "p": 0.0002,
+          "cohen_d": 0.777,
+          "n": 16,
+          "p_holm": 0.0012
+        }
+      },
+      "PIML-L(PDE-residual)": {
+        "strategy": "S3",
+        "overall_median_mV": 84.89,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 62.33,
+          "ci": [
+            22.97,
+            103.23
+          ],
+          "p": 0.0004,
+          "cohen_d": 0.762,
+          "n": 16,
+          "p_holm": 0.002
+        }
+      },
+      "GPR+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 311.54,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 215.22,
+          "ci": [
+            167.83,
+            260.93
+          ],
+          "p": 0.0,
+          "cohen_d": 2.15,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "NN+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 302.14,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 193.48,
+          "ci": [
+            141.41,
+            244.02
+          ],
+          "p": 0.0,
+          "cohen_d": 1.746,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "KRR+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 1331.43,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 1310.04,
+          "ci": [
+            1252.11,
+            1362.14
+          ],
+          "p": 0.0,
+          "cohen_d": 11.167,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "RF+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 308.0,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 207.92,
+          "ci": [
+            159.5,
+            255.05
+          ],
+          "p": 0.0,
+          "cohen_d": 2.012,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "XGB+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 305.86,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 201.41,
+          "ci": [
+            151.27,
+            250.03
+          ],
+          "p": 0.0,
+          "cohen_d": 1.886,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "GPR(J)": {
+        "strategy": "S5",
+        "overall_median_mV": 311.54,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 215.22,
+          "ci": [
+            167.83,
+            260.93
+          ],
+          "p": 0.0,
+          "cohen_d": 2.15,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "ExtraTrees": {
+        "strategy": "S5",
+        "overall_median_mV": 304.9,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 200.43,
+          "ci": [
+            150.29,
+            249.06
+          ],
+          "p": 0.0,
+          "cohen_d": 1.876,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "Linear(J)": {
+        "strategy": "S5",
+        "overall_median_mV": 371.76,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 366.38,
+          "ci": [
+            299.51,
+            436.1
+          ],
+          "p": 0.0,
+          "cohen_d": 2.496,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "NN(J)": {
+        "strategy": "S5",
+        "overall_median_mV": 298.13,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 185.67,
+          "ci": [
+            132.19,
+            237.7
+          ],
+          "p": 0.0,
+          "cohen_d": 1.634,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "TO-Fit": {
+        "strategy": "S6",
+        "overall_median_mV": null,
+        "n_configs": 0,
+        "n_configuration_groups": 0,
+        "n_curves": 0,
+        "gap_vs_ridge": {
+          "mean_mV": null,
+          "ci": null,
+          "p": null,
+          "cohen_d": null,
+          "n": 0
+        }
+      },
+      "PiecewiseLinear": {
+        "strategy": "S6",
+        "overall_median_mV": 304.9,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 200.43,
+          "ci": [
+            150.29,
+            249.06
+          ],
+          "p": 0.0,
+          "cohen_d": 1.876,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "PCHIP": {
+        "strategy": "S6",
+        "overall_median_mV": 371.76,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 366.38,
+          "ci": [
+            299.51,
+            436.1
+          ],
+          "p": 0.0,
+          "cohen_d": 2.496,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "CubicSpline": {
+        "strategy": "S6",
+        "overall_median_mV": 371.76,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 366.38,
+          "ci": [
+            299.51,
+            436.1
+          ],
+          "p": 0.0,
+          "cohen_d": 2.496,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "Ridge(linear)": {
+        "strategy": "S6",
+        "overall_median_mV": 310.81,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 213.04,
+          "ci": [
+            165.21,
+            259.25
+          ],
+          "p": 0.0,
+          "cohen_d": 2.107,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "Transformer-nopt": {
+        "strategy": "S7",
+        "overall_median_mV": 302.18,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 195.16,
+          "ci": [
+            143.8,
+            245.13
+          ],
+          "p": 0.0,
+          "cohen_d": 1.784,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "Transformer-pre": {
+        "strategy": "S7",
+        "overall_median_mV": 147.23,
+        "n_configs": 16,
+        "n_configuration_groups": 16,
+        "n_curves": 21,
+        "gap_vs_ridge": {
+          "mean_mV": 45.88,
+          "ci": [
+            36.68,
+            53.35
+          ],
+          "p": 0.0,
+          "cohen_d": 2.583,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      }
+    },
+    "random_K3": {
+      "EPB": {
+        "strategy": "S0",
+        "overall_median_mV": 104.4,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 124.15,
+          "ci": [
+            64.14,
+            186.93
+          ],
+          "p": 0.0,
+          "cohen_d": 0.907,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "EPB-recal": {
+        "strategy": "S1",
+        "overall_median_mV": 41.29,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 58.99,
+          "ci": [
+            19.8,
+            99.45
+          ],
+          "p": 0.004,
+          "cohen_d": 0.657,
+          "n": 18,
+          "p_holm": 0.024
+        }
+      },
+      "PIML-R(Ridge)": {
+        "strategy": "S2",
+        "overall_median_mV": 8.38,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0,
+          "cohen_d": null,
+          "n": 18
+        }
+      },
+      "PIML-R(NN)": {
+        "strategy": "S2",
+        "overall_median_mV": 13.45,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": -2.3,
+          "ci": [
+            -6.42,
+            2.1
+          ],
+          "p": 0.2876,
+          "cohen_d": -0.241,
+          "n": 18,
+          "p_holm": 1.0
+        }
+      },
+      "PIML-R(Bayes)": {
+        "strategy": "S2",
+        "overall_median_mV": 8.9,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": -3.71,
+          "ci": [
+            -15.23,
+            3.75
+          ],
+          "p": 0.6554,
+          "cohen_d": -0.164,
+          "n": 18,
+          "p_holm": 1.0
+        }
+      },
+      "PIML-R(RGPR)": {
+        "strategy": "S2",
+        "overall_median_mV": 14.76,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 2.84,
+          "ci": [
+            -7.88,
+            14.13
+          ],
+          "p": 0.612,
+          "cohen_d": 0.117,
+          "n": 18,
+          "p_holm": 1.0
+        }
+      },
+      "PIML-R(PhysGPR)": {
+        "strategy": "S2",
+        "overall_median_mV": 8.3,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": -1.74,
+          "ci": [
+            -7.27,
+            2.15
+          ],
+          "p": 0.5368,
+          "cohen_d": -0.161,
+          "n": 18,
+          "p_holm": 1.0
+        }
+      },
+      "PIML-L(EPB-consistency)": {
+        "strategy": "S3",
+        "overall_median_mV": 87.67,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 109.45,
+          "ci": [
+            56.82,
+            164.9
+          ],
+          "p": 0.0,
+          "cohen_d": 0.904,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "PIML-L(PDE-residual)": {
+        "strategy": "S3",
+        "overall_median_mV": 92.6,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 122.38,
+          "ci": [
+            65.26,
+            183.41
+          ],
+          "p": 0.0,
+          "cohen_d": 0.922,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "GPR+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 89.93,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 67.88,
+          "ci": [
+            47.46,
+            87.84
+          ],
+          "p": 0.0,
+          "cohen_d": 1.517,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "NN+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 36.64,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 27.49,
+          "ci": [
+            14.0,
+            41.36
+          ],
+          "p": 0.0,
+          "cohen_d": 0.892,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "KRR+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 455.52,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 465.49,
+          "ci": [
+            375.89,
+            558.37
+          ],
+          "p": 0.0,
+          "cohen_d": 2.28,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "RF+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 80.55,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 65.53,
+          "ci": [
+            50.01,
+            81.03
+          ],
+          "p": 0.0,
+          "cohen_d": 1.862,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "XGB+Vbase": {
+        "strategy": "S4",
+        "overall_median_mV": 94.59,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 75.32,
+          "ci": [
+            64.96,
+            85.66
+          ],
+          "p": 0.0,
+          "cohen_d": 3.172,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "GPR(J)": {
+        "strategy": "S5",
+        "overall_median_mV": 91.53,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 68.35,
+          "ci": [
+            47.87,
+            88.21
+          ],
+          "p": 0.0,
+          "cohen_d": 1.531,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "ExtraTrees": {
+        "strategy": "S5",
+        "overall_median_mV": 49.88,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 42.02,
+          "ci": [
+            29.41,
+            55.91
+          ],
+          "p": 0.0,
+          "cohen_d": 1.399,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "Linear(J)": {
+        "strategy": "S5",
+        "overall_median_mV": 22.91,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 11.54,
+          "ci": [
+            9.45,
+            13.51
+          ],
+          "p": 0.0,
+          "cohen_d": 2.581,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "NN(J)": {
+        "strategy": "S5",
+        "overall_median_mV": 33.17,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 25.0,
+          "ci": [
+            14.53,
+            36.4
+          ],
+          "p": 0.0,
+          "cohen_d": 1.01,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "TO-Fit": {
+        "strategy": "S6",
+        "overall_median_mV": 1.54,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 0.82,
+          "ci": [
+            -13.11,
+            19.42
+          ],
+          "p": 0.9902,
+          "cohen_d": 0.022,
+          "n": 18,
+          "p_holm": 1.0
+        }
+      },
+      "PiecewiseLinear": {
+        "strategy": "S6",
+        "overall_median_mV": 49.77,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 41.73,
+          "ci": [
+            29.01,
+            55.76
+          ],
+          "p": 0.0,
+          "cohen_d": 1.378,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "PCHIP": {
+        "strategy": "S6",
+        "overall_median_mV": 31.05,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 33.5,
+          "ci": [
+            16.82,
+            52.63
+          ],
+          "p": 0.0,
+          "cohen_d": 0.841,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "CubicSpline": {
+        "strategy": "S6",
+        "overall_median_mV": 31.05,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 33.5,
+          "ci": [
+            16.82,
+            52.63
+          ],
+          "p": 0.0,
+          "cohen_d": 0.841,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "Ridge(linear)": {
+        "strategy": "S6",
+        "overall_median_mV": 67.03,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 50.4,
+          "ci": [
+            34.12,
+            66.76
+          ],
+          "p": 0.0,
+          "cohen_d": 1.412,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "Transformer-nopt": {
+        "strategy": "S7",
+        "overall_median_mV": 55.93,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 44.3,
+          "ci": [
+            33.73,
+            55.37
+          ],
+          "p": 0.0,
+          "cohen_d": 1.793,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "Transformer-pre": {
+        "strategy": "S7",
+        "overall_median_mV": 32.15,
+        "n_configs": 18,
+        "n_configuration_groups": 18,
+        "n_curves": 23,
+        "gap_vs_ridge": {
+          "mean_mV": 13.44,
+          "ci": [
+            9.88,
+            17.09
+          ],
+          "p": 0.0,
+          "cohen_d": 1.657,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      }
+    }
+  },
+  "aggregate_category": {
+    "anchor": {
+      "C1": {
+        "label": "Physics-based model",
+        "strategies": [
+          "S0",
+          "S1"
+        ],
+        "members": [
+          "EPB",
+          "EPB-recal"
+        ],
+        "n_members": 2,
+        "gap_vs_ridge": {
+          "mean_mV": 94.7,
+          "ci": [
+            51.94,
+            140.33
+          ],
+          "p": 0.0,
+          "cohen_d": 0.951,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "C2": {
+        "label": "Physics-residual",
+        "strategies": [
+          "S2"
+        ],
+        "members": [
+          "PIML-R(NN)",
+          "PIML-R(Bayes)",
+          "PIML-R(RGPR)",
+          "PIML-R(PhysGPR)"
+        ],
+        "n_members": 4,
+        "gap_vs_ridge": {
+          "mean_mV": 1.55,
+          "ci": [
+            -0.27,
+            4.16
+          ],
+          "p": 0.2182,
+          "cohen_d": 0.308,
+          "n": 18,
+          "p_holm": 0.3644
+        }
+      },
+      "C3": {
+        "label": "Physics-loss",
+        "strategies": [
+          "S3"
+        ],
+        "members": [
+          "PIML-L(EPB-consistency)",
+          "PIML-L(PDE-residual)"
+        ],
+        "n_members": 2,
+        "gap_vs_ridge": {
+          "mean_mV": 125.77,
+          "ci": [
+            71.09,
+            184.29
+          ],
+          "p": 0.0,
+          "cohen_d": 0.991,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "C4": {
+        "label": "Feature reuse",
+        "strategies": [
+          "S4"
+        ],
+        "members": [
+          "GPR+Vbase",
+          "NN+Vbase",
+          "KRR+Vbase",
+          "RF+Vbase",
+          "XGB+Vbase"
+        ],
+        "n_members": 5,
+        "gap_vs_ridge": {
+          "mean_mV": 60.55,
+          "ci": [
+            54.92,
+            65.97
+          ],
+          "p": 0.0,
+          "cohen_d": 4.883,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "C5": {
+        "label": "Data-only",
+        "strategies": [
+          "S5",
+          "S7"
+        ],
+        "members": [
+          "GPR(J)",
+          "ExtraTrees",
+          "Linear(J)",
+          "NN(J)",
+          "Transformer-nopt",
+          "Transformer-pre"
+        ],
+        "n_members": 6,
+        "gap_vs_ridge": {
+          "mean_mV": 15.34,
+          "ci": [
+            10.74,
+            20.04
+          ],
+          "p": 0.0,
+          "cohen_d": 1.442,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "C6": {
+        "label": "Classical empirical",
+        "strategies": [
+          "S6"
+        ],
+        "members": [
+          "TO-Fit",
+          "PiecewiseLinear",
+          "PCHIP",
+          "CubicSpline",
+          "Ridge(linear)"
+        ],
+        "n_members": 5,
+        "gap_vs_ridge": {
+          "mean_mV": 7.72,
+          "ci": [
+            -3.48,
+            19.44
+          ],
+          "p": 0.1822,
+          "cohen_d": 0.303,
+          "n": 18,
+          "p_holm": 0.3644
+        }
+      }
+    },
+    "low2_only": {
+      "C1": {
+        "label": "Physics-based model",
+        "strategies": [
+          "S0",
+          "S1"
+        ],
+        "members": [
+          "EPB",
+          "EPB-recal"
+        ],
+        "n_members": 2,
+        "gap_vs_ridge": {
+          "mean_mV": 114.99,
+          "ci": [
+            47.42,
+            187.11
+          ],
+          "p": 0.0004,
+          "cohen_d": 0.782,
+          "n": 16,
+          "p_holm": 0.0008
+        }
+      },
+      "C2": {
+        "label": "Physics-residual",
+        "strategies": [
+          "S2"
+        ],
+        "members": [
+          "PIML-R(NN)",
+          "PIML-R(Bayes)",
+          "PIML-R(RGPR)",
+          "PIML-R(PhysGPR)"
+        ],
+        "n_members": 4,
+        "gap_vs_ridge": {
+          "mean_mV": -23.26,
+          "ci": [
+            -33.21,
+            -14.73
+          ],
+          "p": 0.0,
+          "cohen_d": -1.201,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "C3": {
+        "label": "Physics-loss",
+        "strategies": [
+          "S3"
+        ],
+        "members": [
+          "PIML-L(EPB-consistency)",
+          "PIML-L(PDE-residual)"
+        ],
+        "n_members": 2,
+        "gap_vs_ridge": {
+          "mean_mV": 63.56,
+          "ci": [
+            24.09,
+            104.83
+          ],
+          "p": 0.0004,
+          "cohen_d": 0.77,
+          "n": 16,
+          "p_holm": 0.0008
+        }
+      },
+      "C4": {
+        "label": "Feature reuse",
+        "strategies": [
+          "S4"
+        ],
+        "members": [
+          "GPR+Vbase",
+          "NN+Vbase",
+          "KRR+Vbase",
+          "RF+Vbase",
+          "XGB+Vbase"
+        ],
+        "n_members": 5,
+        "gap_vs_ridge": {
+          "mean_mV": 207.92,
+          "ci": [
+            159.5,
+            255.05
+          ],
+          "p": 0.0,
+          "cohen_d": 2.012,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "C5": {
+        "label": "Data-only",
+        "strategies": [
+          "S5",
+          "S7"
+        ],
+        "members": [
+          "GPR(J)",
+          "ExtraTrees",
+          "Linear(J)",
+          "NN(J)",
+          "Transformer-nopt",
+          "Transformer-pre"
+        ],
+        "n_members": 6,
+        "gap_vs_ridge": {
+          "mean_mV": 196.9,
+          "ci": [
+            147.07,
+            245.25
+          ],
+          "p": 0.0,
+          "cohen_d": 1.856,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      },
+      "C6": {
+        "label": "Classical empirical",
+        "strategies": [
+          "S6"
+        ],
+        "members": [
+          "TO-Fit",
+          "PiecewiseLinear",
+          "PCHIP",
+          "CubicSpline",
+          "Ridge(linear)"
+        ],
+        "n_members": 5,
+        "gap_vs_ridge": {
+          "mean_mV": 288.55,
+          "ci": [
+            252.99,
+            317.83
+          ],
+          "p": 0.0,
+          "cohen_d": 4.156,
+          "n": 16,
+          "p_holm": 0.0
+        }
+      }
+    },
+    "random_K3": {
+      "C1": {
+        "label": "Physics-based model",
+        "strategies": [
+          "S0",
+          "S1"
+        ],
+        "members": [
+          "EPB",
+          "EPB-recal"
+        ],
+        "n_members": 2,
+        "gap_vs_ridge": {
+          "mean_mV": 91.57,
+          "ci": [
+            42.48,
+            142.53
+          ],
+          "p": 0.0002,
+          "cohen_d": 0.816,
+          "n": 18,
+          "p_holm": 0.0004
+        }
+      },
+      "C2": {
+        "label": "Physics-residual",
+        "strategies": [
+          "S2"
+        ],
+        "members": [
+          "PIML-R(NN)",
+          "PIML-R(Bayes)",
+          "PIML-R(RGPR)",
+          "PIML-R(PhysGPR)"
+        ],
+        "n_members": 4,
+        "gap_vs_ridge": {
+          "mean_mV": -1.69,
+          "ci": [
+            -8.59,
+            3.35
+          ],
+          "p": 0.6392,
+          "cohen_d": -0.126,
+          "n": 18,
+          "p_holm": 0.6392
+        }
+      },
+      "C3": {
+        "label": "Physics-loss",
+        "strategies": [
+          "S3"
+        ],
+        "members": [
+          "PIML-L(EPB-consistency)",
+          "PIML-L(PDE-residual)"
+        ],
+        "n_members": 2,
+        "gap_vs_ridge": {
+          "mean_mV": 115.91,
+          "ci": [
+            61.5,
+            173.97
+          ],
+          "p": 0.0,
+          "cohen_d": 0.915,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "C4": {
+        "label": "Feature reuse",
+        "strategies": [
+          "S4"
+        ],
+        "members": [
+          "GPR+Vbase",
+          "NN+Vbase",
+          "KRR+Vbase",
+          "RF+Vbase",
+          "XGB+Vbase"
+        ],
+        "n_members": 5,
+        "gap_vs_ridge": {
+          "mean_mV": 69.15,
+          "ci": [
+            54.71,
+            83.25
+          ],
+          "p": 0.0,
+          "cohen_d": 2.147,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "C5": {
+        "label": "Data-only",
+        "strategies": [
+          "S5",
+          "S7"
+        ],
+        "members": [
+          "GPR(J)",
+          "ExtraTrees",
+          "Linear(J)",
+          "NN(J)",
+          "Transformer-nopt",
+          "Transformer-pre"
+        ],
+        "n_members": 6,
+        "gap_vs_ridge": {
+          "mean_mV": 34.23,
+          "ci": [
+            24.63,
+            44.92
+          ],
+          "p": 0.0,
+          "cohen_d": 1.493,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      },
+      "C6": {
+        "label": "Classical empirical",
+        "strategies": [
+          "S6"
+        ],
+        "members": [
+          "TO-Fit",
+          "PiecewiseLinear",
+          "PCHIP",
+          "CubicSpline",
+          "Ridge(linear)"
+        ],
+        "n_members": 5,
+        "gap_vs_ridge": {
+          "mean_mV": 31.78,
+          "ci": [
+            16.43,
+            49.32
+          ],
+          "p": 0.0,
+          "cohen_d": 0.871,
+          "n": 18,
+          "p_holm": 0.0
+        }
+      }
+    }
+  },
+  "aggregate_category_note": "Secondary summary of the model-level contract: per independent configuration group each physics-placement category is represented by the median of its member models' group-level median RMSE after within-group replicate collapse, compared with the ridge-residual reference on the same group, then group-cluster bootstrapped. The reference is excluded from its own category. Holm correction is applied within the six categories, a separate family from the model-level Holm correction. Category membership is a design choice, not a sample."
+}

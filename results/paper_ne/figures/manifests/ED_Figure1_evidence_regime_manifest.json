@@ -1,0 +1,89 @@
+{
+  "assertions": {
+    "K2_finite_fraction_after_structural_exclusion": 1.0,
+    "K2_free_fit_structural_pair_rows_excluded_from_attrition": 472,
+    "K2_pair_rows_evaluable_after_structural_exclusion": 2360,
+    "K2_pair_rows_finite": 2360,
+    "cross_estimator_or_region_pooling": false,
+    "descriptive_interval_cells": 30,
+    "effect_definition": "median paired group difference, comparator minus registered reference",
+    "focal_T1_cells": 5,
+    "free_fit_K2_numeric_effect_drawn": false,
+    "inferential_CI_or_P_values_drawn": false,
+    "interval_interpretation": "2.5--97.5 percentile group-resampling interval; descriptive, conditional on recorded groups, not multiplicity-adjusted",
+    "minimum_font_pt_observed": 5.0,
+    "negative_difference_favours_comparator": true,
+    "physical_measurement_laboratory_count_or_loo_reported": false,
+    "point_only_cells_fewer_than_3_groups": 5,
+    "regime_resolved_effect_cells": 35,
+    "regimes": 5,
+    "registered_broad_mixed_chemistry_exception": true,
+    "registry_scope_bound_to_all_effect_cells": true,
+    "retrospective_or_supporting_cells": 30,
+    "shared_provenance_blocks_are_descriptive_sensitivity_partitions": true,
+    "strata": 7,
+    "subset_and_pair_row_units_kept_separate": true
+  },
+  "canvas_mm": {
+    "height": 168.0,
+    "width": 183.0
+  },
+  "figure": "ED_Figure1_evidence_regime",
+  "generator": "results/paper_ne/figures/scripts/make_ed_figure1_evidence_regime.py",
+  "generator_sha256": "19b4c0b3984f49323b4871d0e14676755e0b4009bd7fec00ce632abad694beb8",
+  "inputs": [
+    {
+      "bytes": 2976,
+      "path": "analysis/support_regime/admissibility_matrix.csv",
+      "sha256": "2cd5f1228e13f62856cd20ac239109dfee91308187395583ea03d36c80d7df71"
+    },
+    {
+      "bytes": 498,
+      "path": "analysis/support_regime/attrition_flow.csv",
+      "sha256": "1a422210d937231d701fb1fe24cf7a8a9caed782607c95895fe31d2ca2de521a"
+    },
+    {
+      "bytes": 101811,
+      "path": "analysis/cohort_registry/experimental_unit_registry.csv",
+      "sha256": "c1188a4c7762b3fc21288310d2297e92e13307cc355b41289683fc3a5b9fcbfb"
+    },
+    {
+      "bytes": 27547,
+      "path": "analysis/summary_tables/ED_table1_regime_resolved.csv",
+      "sha256": "fcd3823420e3a1e8ba25127bcf1fee883ff88a7884796eab3345727111abe11f"
+    }
+  ],
+  "minimum_font_pt": 5.0,
+  "outputs": [
+    {
+      "bytes": 72361,
+      "format": "pdf",
+      "path": "results/paper_ne/figures/ED_Figure1_evidence_regime.pdf",
+      "sha256": "7f951c2bf580bc2c4ef6199d9151c4bcc5c9347d177a3c2fe0b25c150614bc6e"
+    },
+    {
+      "bytes": 108807,
+      "format": "svg",
+      "path": "results/paper_ne/figures/ED_Figure1_evidence_regime.svg",
+      "sha256": "ed7dc38b365cb923c039da9648256d200341923043248621deba4c439c238d67"
+    },
+    {
+      "bytes": 541028,
+      "format": "png",
+      "path": "results/paper_ne/figures/ED_Figure1_evidence_regime.png",
+      "sha256": "d67696557e2863058cabac77952c5af308f948271f7d095440549b783bab44cc"
+    }
+  ],
+  "provenance_helper": "results/paper_ne/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "634b75f6cee5655b5925347e5068528ca63a1d8b681b9c3e52c7114e0c0b442f",
+  "shared_helper": "results/paper_ne/figures/scripts/figure_common.py",
+  "shared_helper_sha256": "dd8448c6478309d122898034696c5c1143bdd3b1277f4f4528576f71a179e292",
+  "source_data": "results/paper_ne/figures/source_data/ED_Figure1_evidence_regime_source_data.csv",
+  "source_data_sha256": "78903583f5a85df838ee92e06c9791ca7ecafaee260fe982aee7cfb8ecac7adc",
+  "vector_contract": {
+    "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
+    "editable_svg_text": true,
+    "svg_raster_image_nodes": 0,
+    "svg_text_nodes": 127
+  }
+}

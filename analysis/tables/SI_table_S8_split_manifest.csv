@@ -1,0 +1,5 @@
+family,file,n,seeds,content
+primary_228,results/splits_manifest.json,228,per-split 'seed' field,train/test idx per config (anchor 23 / random_K3 184 / low2 21)
+regime_experiment,experiments/tafel_ohmic_vs_ridge/code/splits.py,deterministic per curve,md5(curve_uid|tag),fewshot/random/extrap/zeroshot definitions
+nested_K_gate14c,prewrite_gate/gate1/gate14_nested_k_manifest.csv,64,deterministic (no RNG),audit idx + nested sequences (K4=full-pool median); point-level in gate14_nested_k_pointlevel.csv
+matched_support_gate13b,prewrite_gate/gate1/gate13b_split_manifest.csv,1936,md5(curve_uid|random_K{K}),"candidate subsets incl. support-ineligible; pair rows (11,430) in gate13b_matched_support_rows.csv"

@@ -1,0 +1,17 @@
+\begin{table}[!p]
+\centering
+\fontsize{6.8}{8.2}\selectfont
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{rrrrrrrr}
+\toprule
+\textbf{Cell} & \textbf{Dense $e_V$ (mV)} & \textbf{$K=3$ $e_V$ (mV)} & \textbf{$\Delta e_V$ (mV)} & \textbf{$d_V$ (mV)} & \textbf{$\Delta b_E$ (\% point)} & \textbf{QC time (\%)} & \textbf{Support charge (\%)} \\
+\midrule
+2 & 7.654 & 12.152 & +4.499 & 4.518 & -0.255 & 100.000 & 99.966 \\
+3 & 6.047 & 9.203 & +3.156 & 4.095 & -0.231 & 95.365 & 99.820 \\
+4 & 6.840 & 11.200 & +4.359 & 4.372 & -0.247 & 100.000 & 99.971 \\
+5 & 15.069 & 30.468 & +15.399 & 21.891 & +1.244 & 99.997 & 95.880 \\\bottomrule
+\end{tabular}
+\caption[Bounded static-to-dynamic calculation for four PEMWE measurement channels on one shared laboratory rig and semi-synthetic wind-derived profile]{Bounded static-to-dynamic calculation for four PEMWE measurement channels on one shared laboratory rig and semi-synthetic wind-derived profile. Dense and three-anchor ($K=3$) session-specific static models are evaluated on identical raw-adjacent intervals within their common static-current hull over the six direct-handoff blocks. $\Delta e_V=e_V(K3)-e_V(\mathrm{dense})$ is signed, whereas $d_V$ is the non-negative model-to-model displacement. $\Delta b_E$ is a signed calculated DC-energy-bias difference in percentage points. QC-valid time uses the raw time-support denominator; support charge uses QC-valid charge as its denominator. The four channels share a rig, profile and session sequence, so medians and ranges are descriptive and timestamp rows or blocks are not population replicates. No acceptance or operational-benefit threshold is used.}
+\label{tab:si-fz-bounded}
+\end{table}

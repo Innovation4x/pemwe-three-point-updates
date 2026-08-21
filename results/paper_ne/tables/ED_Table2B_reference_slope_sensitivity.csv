@@ -1,0 +1,6 @@
+forced_alpha_a,rank3_groups_of_7,rank2_groups_of_7,group_median_third_singular_value_mV,sigma_V_mV,scope,status
+0.3,7,0,11.26,5.0,OEDI 12 curves nested in 7 configuration groups,evaluated local sensitivity; other fitted coordinates fixed; not a constrained refit
+0.5,7,0,7.26,5.0,OEDI 12 curves nested in 7 configuration groups,evaluated local sensitivity; other fitted coordinates fixed; not a constrained refit
+0.8,3,4,5.0,5.0,OEDI 12 curves nested in 7 configuration groups,evaluated local sensitivity; other fitted coordinates fixed; not a constrained refit
+1.0,0,7,4.25,5.0,OEDI 12 curves nested in 7 configuration groups,evaluated local sensitivity; other fitted coordinates fixed; not a constrained refit
+1.5,0,7,3.27,5.0,OEDI 12 curves nested in 7 configuration groups,evaluated local sensitivity; other fitted coordinates fixed; not a constrained refit

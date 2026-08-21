@@ -1,0 +1,109 @@
+{
+  "script": "results\\paper_ne\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate_codex6_fixes.py",
+  "generated": "2026-07-29 19:10:22",
+  "amends": "gate12_pem_robustness.json (weighting + families)",
+  "family_note": "7 planned strata; 5 testable (T2/T4 single-source not tested). F2a_PEM={AllPEM_T1T2T3T4, T3_external_PEM} m=2; F2b_mixed={T5_broad_mixed, T5alk_alkaline} m=2; Holm within family. T1_primary_dev_PEM is the F0 focal contrast and is adjusted ONCE, in F0 (no second adjustment here).",
+  "strata": {
+    "T1_primary_dev_PEM": {
+      "n_groups": 18,
+      "n_sources": 3,
+      "group_weighted_diff_median_mV": -5.832,
+      "mean_of_source_medians_mV": -11.0,
+      "median_of_source_medians_mV": -4.96,
+      "extreme_sources": [],
+      "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+      "family_id": "F0 focal contrast (see Main Table 2 focal block; NOT re-adjusted here)"
+    },
+    "T2_NREL_stack": {
+      "n_groups": 1,
+      "n_sources": 1,
+      "group_weighted_diff_median_mV": -3.262,
+      "mean_of_source_medians_mV": -3.262,
+      "median_of_source_medians_mV": -3.262,
+      "extreme_sources": [],
+      "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+      "family_id": "none (single source; not testable)"
+    },
+    "T3_external_PEM": {
+      "n_groups": 12,
+      "n_sources": 3,
+      "group_weighted_diff_median_mV": -17.695,
+      "mean_of_source_medians_mV": -11.998,
+      "median_of_source_medians_mV": -5.038,
+      "extreme_sources": [],
+      "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+      "family_id": "F2a_PEM",
+      "wilcoxon_p_raw": 0.00048828125,
+      "wilcoxon_p_holm_in_family": 0.00048828125
+    },
+    "T4_field_PEM": {
+      "n_groups": 4,
+      "n_sources": 1,
+      "group_weighted_diff_median_mV": 0.039,
+      "mean_of_source_medians_mV": 0.039,
+      "median_of_source_medians_mV": 0.039,
+      "extreme_sources": [],
+      "inference_label": "group-level, conditional on the record set; DESCRIPTIVE (sources < 6)",
+      "family_id": "none (single source; not testable)"
+    },
+    "AllPEM_T1T2T3T4": {
+      "n_groups": 35,
+      "n_sources": 8,
+      "group_weighted_diff_median_mV": -4.96,
+      "mean_of_source_medians_mV": -9.027,
+      "median_of_source_medians_mV": -4.111,
+      "extreme_sources": [],
+      "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+      "family_id": "F2a_PEM",
+      "wilcoxon_p_raw": 1.188291935250163e-05,
+      "wilcoxon_p_holm_in_family": 2.376583870500326e-05
+    },
+    "T5alk_alkaline": {
+      "n_groups": 40,
+      "n_sources": 8,
+      "group_weighted_diff_median_mV": -13.113,
+      "mean_of_source_medians_mV": 254.337,
+      "median_of_source_medians_mV": -10.496,
+      "extreme_sources": [
+        {
+          "source": "ppuranen_electrolyzer_modelling_toolbox",
+          "n_groups": 1,
+          "diff_median": 1600.957
+        },
+        {
+          "source": "xia_2023",
+          "n_groups": 2,
+          "diff_median": 510.855
+        }
+      ],
+      "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+      "family_id": "F2b_mixed",
+      "wilcoxon_p_raw": 0.00024816789118631277,
+      "wilcoxon_p_holm_in_family": 0.00024816789118631277
+    },
+    "T5_broad_mixed": {
+      "n_groups": 75,
+      "n_sources": 15,
+      "group_weighted_diff_median_mV": -7.377,
+      "mean_of_source_medians_mV": 131.897,
+      "median_of_source_medians_mV": -5.038,
+      "extreme_sources": [
+        {
+          "source": "ppuranen_electrolyzer_modelling_toolbox",
+          "n_groups": 1,
+          "diff_median": 1600.957
+        },
+        {
+          "source": "xia_2023",
+          "n_groups": 2,
+          "diff_median": 510.855
+        }
+      ],
+      "inference_label": "group-level, conditional on the record set (not a source-population inference)",
+      "family_id": "F2b_mixed",
+      "wilcoxon_p_raw": 1.57479448707178e-07,
+      "wilcoxon_p_holm_in_family": 3.14958897414356e-07
+    }
+  },
+  "reversal_disclosure": "MEAN of source medians reverses sign in the alkaline (+254.3 mV) and broad (+131.9 mV) pools (ppuranen n=1 +1601; xia n=2 +511); MEDIAN of source medians does not reverse (broad -5.04; alkaline -10.50); PEM strata negative under both weightings except T4_field_PEM (+0.04 mV, n=1 source) -> broad/alkaline 9-vs-23 is source-weighting-sensitive: supporting sensitivity only, never a headline; primary P_Holm=0.514 remains the inferential authority (conditional on the 18-configuration-group representation and its dependence structure)"
+}

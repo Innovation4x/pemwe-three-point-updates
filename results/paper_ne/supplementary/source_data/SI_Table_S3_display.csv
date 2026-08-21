@@ -1,0 +1,6 @@
+analysis,unit,rule,candidate,excluded,included,notes,affected_cells,unique_groups_excluded,excluded_group_ids
+broad regime pool,configuration group,measured/laboratory-profile electrolyzer groups,76,0,76,"At K=3, 75 groups support the free fit; the commercial 48-cell group lacks distinct anchors.",,,
+fixed-manifest nested-K cohort,curve,n_pts >= 12,81,17,64,"Among 81 eligible-length electrolyser curves, 17 fail cohort eligibility and 64 are included (25 PEM and 39 alkaline configuration groups).",,,
+nested-K finite-status accounting,aggregate cell,design-rank / estimator status per cell,140,0,140,"All 140 aggregate cells are retained. In 16 cells, one duplicate-current group is non-finite, yielding n_groups_finite=63; point-level finite status accompanies the nested-K manifest.",16.0,1.0,AEL_AWE|xia_2023|commercial_AWE_48cell_40C
+own-support n-sweep cohort,curve,eligible at every K<=12 under the own-support contract,,,47,Distinct own-support estimand with 47 curves; it is not pooled with the fixed-manifest nested-K cohort.,,,
+matched-support candidate cohort,candidate subset,candidate subset -> support eligible in both arms (>=2 in-span points) -> finite pair,648/648/640 (K2/K3/K4),176/54/42,472/594/598,"Finite pair rows after both-arm support eligibility: 2,360/2,962/2,990 for K=2/3/4.",,,

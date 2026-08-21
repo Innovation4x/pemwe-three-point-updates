@@ -1,0 +1,25 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.venv/
+venv/
+env/
+
+# Notebook, IDE and operating-system metadata
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.hg/
+.svn/
+.DS_Store
+Thumbs.db
+
+# Locally downloaded third-party raw inputs are referenced by provenance only
+data/experimental/
+data/external/
+data/external_*/

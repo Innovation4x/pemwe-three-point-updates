@@ -1,0 +1,42 @@
+reader_facing_item,internal_asset,note
+Main Fig. 1,figures/Figure1_transfer_span.pdf,reader number = internal number
+Main Fig. 2,figures/Figure2_observability.pdf,reader number = internal number
+Main Fig. 3,figures/Figure3_fixed_support.pdf,reader number = internal number
+Main Fig. 4,figures/Figure4_typical_influence.pdf,reader number = internal number
+Main Fig. 5,figures/Figure5_external_scope.pdf,reader number = internal number
+Main Table 1,tables/Main_Table1A_display.tex,reader number = internal asset name
+Main Table 2,tables/Main_Table1B_display.tex,reader number = internal asset name
+Extended Data Fig. 1,figures/ED_Figure1_evidence_regime.pdf,reader number = internal number
+Extended Data Fig. 2,figures/ED_Figure2_practical_rank_sensitivity.pdf,reader number = internal number
+Extended Data Fig. 3,figures/ED_Figure3_nestedK_audit.pdf,reader number = internal number
+Extended Data Fig. 4,figures/ED_Figure4_robustness.pdf,reader number = internal number
+Extended Data Fig. 5,figures/ED_Figure5_external_audit.pdf,reader number = internal number
+Extended Data Fig. 6,figures/ED_Figure7_conditioning_error.pdf,reader number 6; changing-complement sensitivity asset
+Extended Data Fig. 7,figures/ED_Figure8_regime_map.pdf,reader number 7; mixed-regime placement asset
+Extended Data Table 1,tables/ED_Table2B_reference_slope_sensitivity.tex,source asset ED_Table2B; reader-facing number 1
+Extended Data Table 2,tables/ED_Table6A_external_estimand_crosswalk.tex,source asset ED_Table6A; reader-facing number 2
+Extended Data Table 3,tables/ED_Table6B_anchor_window_source_summary.tex,source asset ED_Table6B; reader-facing number 3
+Supplementary Fig. S1,supplementary/figures/Supplementary_Figure_S1.pdf,reader number = internal number
+Supplementary Fig. S2,supplementary/figures/Supplementary_Figure_S2.pdf,reader number = internal number
+Supplementary Fig. S3,supplementary/figures/Supplementary_Figure_S3.pdf,reader number = internal number
+Supplementary Fig. S4,supplementary/figures/Supplementary_Figure_S4.pdf,reader number = internal number
+Supplementary Fig. S5,supplementary/figures/Supplementary_Figure_S5.pdf,reader number = internal number
+Supplementary Fig. S6,supplementary/figures/Supplementary_Figure_S6.pdf,reader number = internal number
+Supplementary Table S1A,supplementary/tables/Supplementary_Table_S1A.tex,reader number = internal number
+Supplementary Table S1B,supplementary/tables/Supplementary_Table_S1B.tex,reader number = internal number
+Supplementary Table S2,supplementary/tables/Supplementary_Table_S2.tex,reader number = internal number
+Supplementary Table S3,supplementary/tables/Supplementary_Table_S3.tex,reader number = internal number
+Supplementary Table S4,supplementary/tables/Supplementary_Table_S4.tex,reader number = internal number
+Supplementary Table S5,supplementary/tables/Supplementary_Table_S5.tex,reader number = internal number
+Supplementary Table S6,supplementary/tables/Supplementary_Table_S6.tex,reader number = internal number
+Supplementary Table S7,supplementary/tables/Supplementary_Table_S7.tex,reader number = internal number
+Supplementary Table S8,supplementary/tables/Supplementary_Table_S8.tex,reader number = internal number
+Supplementary Table S9,supplementary/tables/Supplementary_Table_S9.tex,reader number = internal number
+Supplementary Table S10,supplementary/tables/Supplementary_Table_S10.tex,reader number = internal number
+Supplementary Table S11,supplementary/tables/Supplementary_Table_S11.tex,reader number = internal number
+Supplementary Table S12,supplementary/tables/Supplementary_Table_S12.tex,reader number = internal number
+Supplementary Table S13,supplementary/tables/Supplementary_Table_S13.tex,reader number = internal number
+Supplementary Table S14,supplementary/tables/Supplementary_Table_S14.tex,reader number = internal number
+Supplementary Table S15,supplementary/tables/Supplementary_Table_S15.tex,reader number = internal number
+Supplementary Table S16,supplementary/tables/Supplementary_Table_S16.tex,reader number = internal number
+Supplementary Table S17,supplementary/tables/Supplementary_Table_S17.tex,reader number = internal number

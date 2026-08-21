@@ -1,0 +1,595 @@
+{
+  "script": "results\\paper_ne\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate13b_matched_support_v2.py",
+  "generated": "2026-07-29 19:09:51",
+  "contract": "frozen contract sec.3: spanning-vs-random K=2/3/4 interpolation-only, common held-out points in-span for BOTH arms; low-vs-span kept only as REGION-CONFOUNDED diagnostic; finite-pair dropna before all counts; retrospective robustness",
+  "families": {
+    "K2_low_vs_span_CONFOUNDED::frozen_epb": {
+      "n_pair_rows": 81,
+      "n_paired_finite": 81,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 76,
+      "n_sources": 15,
+      "alt_median_mV": 136.179,
+      "span_median_mV": 136.179,
+      "diff_median_mV": 0.0,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        0.0,
+        0.0
+      ],
+      "win_share_span": 0.0,
+      "wilcoxon_p_raw": null,
+      "wilcoxon_note": "non-finite p (degenerate diffs); excluded from Holm",
+      "family_id": "F4b_confounded"
+    },
+    "K2_low_vs_span_CONFOUNDED::intercept_only_residual": {
+      "n_pair_rows": 81,
+      "n_paired_finite": 81,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 76,
+      "n_sources": 15,
+      "alt_median_mV": 98.163,
+      "span_median_mV": 54.435,
+      "diff_median_mV": 39.772,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        24.936,
+        67.721
+      ],
+      "win_share_span": 0.829,
+      "wilcoxon_p_raw": 1.6713445390539992e-10,
+      "wilcoxon_p_holm_region_confounded": 3.3426890781079985e-10,
+      "family_id": "F4b_confounded"
+    },
+    "K2_low_vs_span_CONFOUNDED::ridge_residual": {
+      "n_pair_rows": 81,
+      "n_paired_finite": 81,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 76,
+      "n_sources": 15,
+      "alt_median_mV": 105.009,
+      "span_median_mV": 26.809,
+      "diff_median_mV": 70.993,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        54.527,
+        98.004
+      ],
+      "win_share_span": 0.934,
+      "wilcoxon_p_raw": 1.880638545501871e-13,
+      "wilcoxon_p_holm_region_confounded": 1.3164469818513096e-12,
+      "family_id": "F4b_confounded"
+    },
+    "K2_low_vs_span_CONFOUNDED::tafel_fixedb_alpha05": {
+      "n_pair_rows": 81,
+      "n_paired_finite": 80,
+      "n_missing": 1,
+      "missing_reasons": [
+        "non-finite RMSE (rank-deficient/duplicate-J design)"
+      ],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 215.311,
+      "span_median_mV": 27.349,
+      "diff_median_mV": 191.281,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        116.91,
+        248.848
+      ],
+      "win_share_span": 0.987,
+      "wilcoxon_p_raw": 5.4980694109671574e-14,
+      "wilcoxon_p_holm_region_confounded": 6.33644750078419e-13,
+      "family_id": "F4b_confounded"
+    },
+    "K2_low_vs_span_CONFOUNDED::tafel_minnorm": {
+      "n_pair_rows": 81,
+      "n_paired_finite": 80,
+      "n_missing": 1,
+      "missing_reasons": [
+        "non-finite RMSE (rank-deficient/duplicate-J design)"
+      ],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 315.789,
+      "span_median_mV": 280.959,
+      "diff_median_mV": 72.023,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        -6.422,
+        138.97
+      ],
+      "win_share_span": 0.587,
+      "wilcoxon_p_raw": 0.004726617276480275,
+      "wilcoxon_p_holm_region_confounded": 0.004726617276480275,
+      "family_id": "F4b_confounded"
+    },
+    "K2_span_vs_random::frozen_epb": {
+      "n_pair_rows": 472,
+      "n_paired_finite": 472,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 76,
+      "n_sources": 15,
+      "alt_median_mV": 117.248,
+      "span_median_mV": 117.248,
+      "diff_median_mV": 0.0,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        0.0,
+        0.0
+      ],
+      "win_share_span": 0.0,
+      "wilcoxon_p_raw": null,
+      "wilcoxon_note": "non-finite p (degenerate diffs); excluded from Holm",
+      "family_id": "F4a_contract"
+    },
+    "K2_span_vs_random::intercept_only_residual": {
+      "n_pair_rows": 472,
+      "n_paired_finite": 472,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 76,
+      "n_sources": 15,
+      "alt_median_mV": 18.865,
+      "span_median_mV": 44.569,
+      "diff_median_mV": -21.572,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        -25.698,
+        -16.595
+      ],
+      "win_share_span": 0.026,
+      "wilcoxon_p_raw": 8.222637227841011e-14,
+      "wilcoxon_p_holm_contract": 9.044900950625112e-13,
+      "family_id": "F4a_contract"
+    },
+    "K2_span_vs_random::ridge_residual": {
+      "n_pair_rows": 472,
+      "n_paired_finite": 472,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 76,
+      "n_sources": 15,
+      "alt_median_mV": 7.895,
+      "span_median_mV": 27.023,
+      "diff_median_mV": -13.869,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        -20.877,
+        -8.866
+      ],
+      "win_share_span": 0.079,
+      "wilcoxon_p_raw": 4.326819354613404e-13,
+      "wilcoxon_p_holm_contract": 3.2017996580952327e-12,
+      "family_id": "F4a_contract"
+    },
+    "K2_span_vs_random::tafel_fixedb_alpha05": {
+      "n_pair_rows": 472,
+      "n_paired_finite": 472,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 76,
+      "n_sources": 15,
+      "alt_median_mV": 7.18,
+      "span_median_mV": 29.187,
+      "diff_median_mV": -19.82,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        -28.63,
+        -14.528
+      ],
+      "win_share_span": 0.053,
+      "wilcoxon_p_raw": 1.2761924459375718e-13,
+      "wilcoxon_p_holm_contract": 1.1485732013438145e-12,
+      "family_id": "F4a_contract"
+    },
+    "K2_span_vs_random::tafel_minnorm": {
+      "n_pair_rows": 472,
+      "n_paired_finite": 472,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 76,
+      "n_sources": 15,
+      "alt_median_mV": 30.579,
+      "span_median_mV": 280.76,
+      "diff_median_mV": -232.328,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        -262.389,
+        -203.334
+      ],
+      "win_share_span": 0.013,
+      "wilcoxon_p_raw": 5.4980694109671574e-14,
+      "wilcoxon_p_holm_contract": 6.597683293160589e-13,
+      "family_id": "F4a_contract"
+    },
+    "K3_low_vs_span_CONFOUNDED::frozen_epb": {
+      "n_pair_rows": 80,
+      "n_paired_finite": 80,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 140.098,
+      "span_median_mV": 140.098,
+      "diff_median_mV": 0.0,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        0.0,
+        0.0
+      ],
+      "win_share_span": 0.0,
+      "wilcoxon_p_raw": null,
+      "wilcoxon_note": "non-finite p (degenerate diffs); excluded from Holm",
+      "family_id": "F4b_confounded"
+    },
+    "K3_low_vs_span_CONFOUNDED::intercept_only_residual": {
+      "n_pair_rows": 80,
+      "n_paired_finite": 80,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 97.081,
+      "span_median_mV": 57.853,
+      "diff_median_mV": 31.23,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        20.662,
+        51.878
+      ],
+      "win_share_span": 0.88,
+      "wilcoxon_p_raw": 4.427715252747081e-12,
+      "wilcoxon_p_holm_region_confounded": 1.7710861010988324e-11,
+      "family_id": "F4b_confounded"
+    },
+    "K3_low_vs_span_CONFOUNDED::ridge_residual": {
+      "n_pair_rows": 80,
+      "n_paired_finite": 80,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 60.893,
+      "span_median_mV": 23.151,
+      "diff_median_mV": 44.949,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        17.886,
+        57.247
+      ],
+      "win_share_span": 0.907,
+      "wilcoxon_p_raw": 3.538314035990047e-12,
+      "wilcoxon_p_holm_region_confounded": 1.7691570179950235e-11,
+      "family_id": "F4b_confounded"
+    },
+    "K3_low_vs_span_CONFOUNDED::tafel_fixedb_alpha05": {
+      "n_pair_rows": 80,
+      "n_paired_finite": 79,
+      "n_missing": 1,
+      "missing_reasons": [
+        "non-finite RMSE (rank-deficient/duplicate-J design)"
+      ],
+      "n_groups": 74,
+      "n_sources": 15,
+      "alt_median_mV": 175.099,
+      "span_median_mV": 23.852,
+      "diff_median_mV": 151.343,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        101.309,
+        174.712
+      ],
+      "win_share_span": 0.973,
+      "wilcoxon_p_raw": 8.742796982059338e-14,
+      "wilcoxon_p_holm_region_confounded": 8.742796982059337e-13,
+      "family_id": "F4b_confounded"
+    },
+    "K3_low_vs_span_CONFOUNDED::tofit_free": {
+      "n_pair_rows": 80,
+      "n_paired_finite": 79,
+      "n_missing": 1,
+      "missing_reasons": [
+        "non-finite RMSE (rank-deficient/duplicate-J design)"
+      ],
+      "n_groups": 74,
+      "n_sources": 15,
+      "alt_median_mV": 71.098,
+      "span_median_mV": 8.778,
+      "diff_median_mV": 50.828,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        28.968,
+        74.518
+      ],
+      "win_share_span": 0.959,
+      "wilcoxon_p_raw": 9.981251625936419e-12,
+      "wilcoxon_p_holm_region_confounded": 2.994375487780926e-11,
+      "family_id": "F4b_confounded"
+    },
+    "K3_span_vs_random::frozen_epb": {
+      "n_pair_rows": 594,
+      "n_paired_finite": 594,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 123.987,
+      "span_median_mV": 123.987,
+      "diff_median_mV": 0.0,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        0.0,
+        0.0
+      ],
+      "win_share_span": 0.0,
+      "wilcoxon_p_raw": null,
+      "wilcoxon_note": "non-finite p (degenerate diffs); excluded from Holm",
+      "family_id": "F4a_contract"
+    },
+    "K3_span_vs_random::intercept_only_residual": {
+      "n_pair_rows": 594,
+      "n_paired_finite": 594,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 31.475,
+      "span_median_mV": 50.458,
+      "diff_median_mV": -21.507,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        -24.962,
+        -12.159
+      ],
+      "win_share_span": 0.093,
+      "wilcoxon_p_raw": 5.255595997115897e-13,
+      "wilcoxon_p_holm_contract": 3.2017996580952327e-12,
+      "family_id": "F4a_contract"
+    },
+    "K3_span_vs_random::ridge_residual": {
+      "n_pair_rows": 594,
+      "n_paired_finite": 594,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 8.106,
+      "span_median_mV": 24.709,
+      "diff_median_mV": -13.953,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        -17.702,
+        -9.318
+      ],
+      "win_share_span": 0.08,
+      "wilcoxon_p_raw": 4.002249572619041e-13,
+      "wilcoxon_p_holm_contract": 3.2017996580952327e-12,
+      "family_id": "F4a_contract"
+    },
+    "K3_span_vs_random::tafel_fixedb_alpha05": {
+      "n_pair_rows": 594,
+      "n_paired_finite": 594,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 8.407,
+      "span_median_mV": 25.1,
+      "diff_median_mV": -17.451,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        -21.651,
+        -11.703
+      ],
+      "win_share_span": 0.053,
+      "wilcoxon_p_raw": 4.677197964218333e-13,
+      "wilcoxon_p_holm_contract": 3.2017996580952327e-12,
+      "family_id": "F4a_contract"
+    },
+    "K3_span_vs_random::tofit_free": {
+      "n_pair_rows": 594,
+      "n_paired_finite": 586,
+      "n_missing": 8,
+      "missing_reasons": [
+        "non-finite RMSE (rank-deficient/duplicate-J design)"
+      ],
+      "n_groups": 74,
+      "n_sources": 15,
+      "alt_median_mV": 3.656,
+      "span_median_mV": 8.855,
+      "diff_median_mV": -4.071,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        -5.737,
+        -2.248
+      ],
+      "win_share_span": 0.095,
+      "wilcoxon_p_raw": 1.3249613787269356e-10,
+      "wilcoxon_p_holm_contract": 3.9748841361808065e-10,
+      "family_id": "F4a_contract"
+    },
+    "K4_low_vs_span_CONFOUNDED::frozen_epb": {
+      "n_pair_rows": 80,
+      "n_paired_finite": 80,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 144.5,
+      "span_median_mV": 144.5,
+      "diff_median_mV": 0.0,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        0.0,
+        0.0
+      ],
+      "win_share_span": 0.0,
+      "wilcoxon_p_raw": null,
+      "wilcoxon_note": "non-finite p (degenerate diffs); excluded from Holm",
+      "family_id": "F4b_confounded"
+    },
+    "K4_low_vs_span_CONFOUNDED::intercept_only_residual": {
+      "n_pair_rows": 80,
+      "n_paired_finite": 80,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 95.839,
+      "span_median_mV": 56.445,
+      "diff_median_mV": 43.721,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        23.325,
+        53.73
+      ],
+      "win_share_span": 0.933,
+      "wilcoxon_p_raw": 2.22229622999368e-13,
+      "wilcoxon_p_holm_region_confounded": 1.333377737996208e-12,
+      "family_id": "F4b_confounded"
+    },
+    "K4_low_vs_span_CONFOUNDED::ridge_residual": {
+      "n_pair_rows": 80,
+      "n_paired_finite": 80,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 48.852,
+      "span_median_mV": 18.592,
+      "diff_median_mV": 27.155,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        17.017,
+        48.813
+      ],
+      "win_share_span": 0.933,
+      "wilcoxon_p_raw": 1.2761924459375718e-13,
+      "wilcoxon_p_holm_region_confounded": 1.1485732013438145e-12,
+      "family_id": "F4b_confounded"
+    },
+    "K4_low_vs_span_CONFOUNDED::tafel_fixedb_alpha05": {
+      "n_pair_rows": 80,
+      "n_paired_finite": 80,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 150.017,
+      "span_median_mV": 16.906,
+      "diff_median_mV": 124.543,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        82.157,
+        142.907
+      ],
+      "win_share_span": 1.0,
+      "wilcoxon_p_raw": 5.2803729173201584e-14,
+      "wilcoxon_p_holm_region_confounded": 6.33644750078419e-13,
+      "family_id": "F4b_confounded"
+    },
+    "K4_low_vs_span_CONFOUNDED::tofit_free": {
+      "n_pair_rows": 80,
+      "n_paired_finite": 79,
+      "n_missing": 1,
+      "missing_reasons": [
+        "non-finite RMSE (rank-deficient/duplicate-J design)"
+      ],
+      "n_groups": 74,
+      "n_sources": 15,
+      "alt_median_mV": 31.782,
+      "span_median_mV": 4.947,
+      "diff_median_mV": 27.637,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        18.999,
+        59.183
+      ],
+      "win_share_span": 0.973,
+      "wilcoxon_p_raw": 1.4838942561859585e-13,
+      "wilcoxon_p_holm_region_confounded": 1.1871154049487668e-12,
+      "family_id": "F4b_confounded"
+    },
+    "K4_span_vs_random::frozen_epb": {
+      "n_pair_rows": 598,
+      "n_paired_finite": 598,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 115.765,
+      "span_median_mV": 115.765,
+      "diff_median_mV": 0.0,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        0.0,
+        0.0
+      ],
+      "win_share_span": 0.0,
+      "wilcoxon_p_raw": null,
+      "wilcoxon_note": "non-finite p (degenerate diffs); excluded from Holm",
+      "family_id": "F4a_contract"
+    },
+    "K4_span_vs_random::intercept_only_residual": {
+      "n_pair_rows": 598,
+      "n_paired_finite": 598,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 30.844,
+      "span_median_mV": 43.245,
+      "diff_median_mV": -4.931,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        -9.431,
+        -2.055
+      ],
+      "win_share_span": 0.173,
+      "wilcoxon_p_raw": 2.610918157078691e-08,
+      "wilcoxon_p_holm_contract": 5.221836314157382e-08,
+      "family_id": "F4a_contract"
+    },
+    "K4_span_vs_random::ridge_residual": {
+      "n_pair_rows": 598,
+      "n_paired_finite": 598,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 8.883,
+      "span_median_mV": 18.894,
+      "diff_median_mV": -6.44,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        -9.891,
+        -4.563
+      ],
+      "win_share_span": 0.08,
+      "wilcoxon_p_raw": 4.1614283022278067e-13,
+      "wilcoxon_p_holm_contract": 3.2017996580952327e-12,
+      "family_id": "F4a_contract"
+    },
+    "K4_span_vs_random::tafel_fixedb_alpha05": {
+      "n_pair_rows": 598,
+      "n_paired_finite": 598,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 8.306,
+      "span_median_mV": 17.33,
+      "diff_median_mV": -8.693,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        -12.482,
+        -6.525
+      ],
+      "win_share_span": 0.027,
+      "wilcoxon_p_raw": 1.0454898669872193e-13,
+      "wilcoxon_p_holm_contract": 1.0454898669872193e-12,
+      "family_id": "F4a_contract"
+    },
+    "K4_span_vs_random::tofit_free": {
+      "n_pair_rows": 598,
+      "n_paired_finite": 598,
+      "n_missing": 0,
+      "missing_reasons": [],
+      "n_groups": 75,
+      "n_sources": 15,
+      "alt_median_mV": 3.285,
+      "span_median_mV": 5.161,
+      "diff_median_mV": -0.802,
+      "descriptive_paired_diff_resampling_interval_mV": [
+        -1.293,
+        -0.415
+      ],
+      "win_share_span": 0.24,
+      "wilcoxon_p_raw": 7.920320091868659e-07,
+      "wilcoxon_p_holm_contract": 7.920320091868659e-07,
+      "family_id": "F4a_contract"
+    }
+  },
+  "multiplicity_note": "Holm applied separately to the contract family (F4a) and the region-confounded diagnostic family (F4b); full-precision floats",
+  "family_ids": {
+    "F4a_contract": "span-vs-random in-span-both (post-hoc)",
+    "F4b_confounded": "low-vs-span region-confounded diagnostic (post-hoc)"
+  },
+  "pool_composition_note": "broad electrolyzer pool; e.g. K3 contract ridge family: 34 PEM + 41 alkaline configuration groups"
+}

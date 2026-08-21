@@ -1,0 +1,176 @@
+{
+  "script": "results\\paper_ne\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate11_primary_reproduction.py",
+  "generated": "2026-07-29 19:09:35",
+  "partA_reaggregation": {
+    "frozen_EPB_anchor": {
+      "median_over_23_splits": 34.213,
+      "median_over_18_group_medians": 106.68350000000001,
+      "estimand_matching_106.68": [
+        "median_over_18_group_medians"
+      ]
+    },
+    "residual_family_anchor_group_medians": {
+      "PIML-R(Ridge)": 8.00575,
+      "PIML-R(NN)": 7.2585,
+      "PIML-R(Bayes)": 7.97775,
+      "PIML-R(RGPR)": 12.8635,
+      "PIML-R(PhysGPR)": 7.94625
+    },
+    "residual_range": [
+      7.2585,
+      12.8635
+    ],
+    "TOFit_anchor": {
+      "group_median": 2.2327500000000002,
+      "largest_observed_group_error": 114.534,
+      "largest_group": "CharlesU_2024_Ir_TiN"
+    },
+    "exact_inference": {
+      "canonical_spec_verbatim": {
+        "estimand": "mean across equally weighted independent configuration groups of the paired difference in group-median curve RMSE; split repeats are first median-collapsed within real curves and A/B siblings within configuration group",
+        "test": "complete 2^G paired sign-flip enumeration; computationally exact, with level-exact interpretation conditional on joint sign exchangeability/symmetry; not a treatment-randomization test"
+      },
+      "estimand_as_used_here": "mean across the 18 configuration groups (equally weighted) of the paired difference in group-median curve RMSE; split repeats median-collapsed within real curves and A/B siblings within configuration group",
+      "independence_caveat": "the canonical spec text calls the groups 'independent'; THIS GATE MAKES NO SUCH CLAIM. The 18 configuration groups are the sign-flip unit, and the result is conditional on that representation, its dependence structure and joint sign exchangeability/symmetry. Physical-cell independence is unresolved (registry: physical_unit_status = unresolved).",
+      "TOFit_vs_ridge": {
+        "mean_gap_mV": -9.1317,
+        "p_raw": 0.12853241,
+        "p_holm_repro": 0.51412964,
+        "p_holm_canonical": 0.51412964,
+        "reproduced_within_1e-6": true
+      },
+      "max_holm_abs_diff_across_models": 4.765625000093671e-09
+    },
+    "influence_diagnostic_F0_focal": {
+      "purpose": "the tested non-separation is a MEAN paired effect; this leave-one-configuration-group-out diagnostic shows how much it depends on any single group",
+      "full_p_holm": 0.51412964,
+      "n_groups_favouring_TOFit": 14,
+      "largest_positive_group_contribution_mV": 70.114,
+      "largest_positive_group": "CharlesU_2024_Ir_TiN",
+      "loo_p_holm_min_all18": 0.00442505,
+      "loo_p_holm_max_all18": 0.90979004,
+      "most_influential_group": "CharlesU_2024_Ir_TiN",
+      "p_holm_without_most_influential_group": 0.00442505,
+      "loo_p_holm_min_excluding_influential": 0.5322876,
+      "loo_p_holm_max_excluding_influential": 0.90979004,
+      "per_dropped_group": {
+        "CharlesU_2024_Ir_TiC": {
+          "TOFit_mean_gap_mV": -9.8564,
+          "TOFit_p_holm": 0.5322876
+        },
+        "CharlesU_2024_Ir_TiN": {
+          "TOFit_mean_gap_mV": -13.7932,
+          "TOFit_p_holm": 0.00442505
+        },
+        "CharlesU_2024_Ir_TiO2": {
+          "TOFit_mean_gap_mV": -9.8158,
+          "TOFit_p_holm": 0.60220337
+        },
+        "CharlesU_2024_Ir_black": {
+          "TOFit_mean_gap_mV": -9.6932,
+          "TOFit_p_holm": 0.66351318
+        },
+        "Gravure, 20wt% IrO2, R120": {
+          "TOFit_mean_gap_mV": -9.5869,
+          "TOFit_p_holm": 0.65551758
+        },
+        "Gravure, 20wt% IrO2, R80": {
+          "TOFit_mean_gap_mV": -9.2589,
+          "TOFit_p_holm": 0.60978699
+        },
+        "Gravure, 30wt% IrO2, R80": {
+          "TOFit_mean_gap_mV": -9.2741,
+          "TOFit_p_holm": 0.57098389
+        },
+        "Slot, 20wt% IrO2, 1.73 mL min-1": {
+          "TOFit_mean_gap_mV": -9.4265,
+          "TOFit_p_holm": 0.55029297
+        },
+        "Slot, 20wt% IrO2, 2.6 mL min-1": {
+          "TOFit_mean_gap_mV": -9.2195,
+          "TOFit_p_holm": 0.57806396
+        },
+        "Slot, 20wt% IrO2, 3.47 mL min-": {
+          "TOFit_mean_gap_mV": -9.4168,
+          "TOFit_p_holm": 0.55194092
+        },
+        "Spray": {
+          "TOFit_mean_gap_mV": -9.3773,
+          "TOFit_p_holm": 0.61769104
+        },
+        "UCT_Prague_2024_curve1": {
+          "TOFit_mean_gap_mV": -7.6244,
+          "TOFit_p_holm": 0.86755371
+        },
+        "UCT_Prague_2024_curve2": {
+          "TOFit_mean_gap_mV": -7.5559,
+          "TOFit_p_holm": 0.87634277
+        },
+        "UCT_Prague_2024_curve3": {
+          "TOFit_mean_gap_mV": -9.4719,
+          "TOFit_p_holm": 0.54333496
+        },
+        "UCT_Prague_2024_curve4": {
+          "TOFit_mean_gap_mV": -7.8522,
+          "TOFit_p_holm": 0.83282471
+        },
+        "UCT_Prague_2024_curve5": {
+          "TOFit_mean_gap_mV": -8.0976,
+          "TOFit_p_holm": 0.78826904
+        },
+        "UCT_Prague_2024_curve6": {
+          "TOFit_mean_gap_mV": -7.8684,
+          "TOFit_p_holm": 0.82989502
+        },
+        "UCT_Prague_2024_curve7": {
+          "TOFit_mean_gap_mV": -7.1809,
+          "TOFit_p_holm": 0.90979004
+        }
+      },
+      "evidential_status": "POST-HOC EXPLORATORY influence/sensitivity diagnostic. The 18-deletion scan is NOT multiplicity-corrected (only the 24-model F0 family is corrected within each deletion), and the reported 0.0044 is the post-hoc-selected minimum of that scan. It must NOT be used as new new evidence of separation; the reported verdict remains the all-18-group result, and this diagnostic only LOWERS the robustness ceiling.",
+      "interpretation": "non-separation is CONTINGENT on one influential group: dropping it moves the adjusted P below 0.05, while each of the other 17 single-group drops leaves it far above. Report the verdict as 'non-separation contingent on one influential configuration group', never as robust equivalence and never as demonstrated separation."
+    }
+  },
+  "partB_rescoring": {
+    "epb_prior": {
+      "E_rev0_V": 1.3199999664550188,
+      "dEdT_VK": -0.00085,
+      "j0_a_Acm2": 2.0424140402584777e-14,
+      "alpha_a": 4.999999053316074,
+      "j0_c_Acm2": 0.1,
+      "alpha_c": 1.0,
+      "delta_mem_cm": 0.0178,
+      "sigma_ref_Scm": 0.1,
+      "E_a_K": 1268.0,
+      "E_a_K_Springer": 1268.0,
+      "R_contact_Ohmcm2": 0.015177227168897196,
+      "implied_HFR_at_80C_Ohmcm2": 0.11663698968181818,
+      "implied_Tafel_slope_mVdec_at_80C": 24.152331455302093
+    },
+    "per_split_comparison": {
+      "EPB": {
+        "n_splits": 228,
+        "max_abs_diff_mV": 5.7641,
+        "mean_abs_diff_mV": 1.202313
+      },
+      "PIML-R(Ridge)": {
+        "n_splits": 228,
+        "max_abs_diff_mV": 5.616,
+        "mean_abs_diff_mV": 0.183564
+      },
+      "TO-Fit": {
+        "n_splits": 207,
+        "max_abs_diff_mV": 0.0005,
+        "mean_abs_diff_mV": 0.000256
+      }
+    },
+    "note": "Estimator implementations are the canonical repo functions (v_base, piml_r_ridge_paper, to_fit); independence lies in the driver, split handling and aggregation. NN/GP/tree arms are verified at the stored-row level only (Part A); retraining them is out of scope for this gate and flagged as such.",
+    "anchor_group_median_rescored::EPB": 106.68335,
+    "anchor_group_median_rescored::PIML-R(Ridge)": 8.007650000000002,
+    "anchor_group_median_rescored::TO-Fit": 2.2325749999999998
+  },
+  "discrepancies": [
+    "runner docstring says '152 curves / 8 cohorts' but current harvest yields 147 curves: consistent with the 2026-07-13 Schneider SHA256 dedup (42->37, -5); docstring is stale, data is canonical.",
+    "broad electrolyzer pool chemistry count: 41 alkaline groups when the FZJ laboratory-profile AWE record is classed by chemistry; ledger convention counts 40 alkaline cohort groups + 5 laboratory-profile records (4 PEM + 1 AWE). Both are consistent; labels differ."
+  ]
+}

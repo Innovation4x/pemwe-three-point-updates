@@ -1,0 +1,6 @@
+asset,role,evidence_ceiling,public_statistical_status
+Main Table 1,algebraic admissibility,mathematical/structural,none
+Main Table 2,canonical three-anchor contrast,retrospective sensitivity; no confirmatory status,complete-enumeration sign-flip sensitivity under hypothetical group sign invariance; no exact inference or ranking
+"ED Tables 1, 3, 4",regime and robustness analyses,retrospective/descriptive where labelled,descriptive or sensitivity evidence only
+ED Table 2,practical-rank conditions,matched OEDI slope/scale sensitivity only,window and perturbation metric remain fixed
+"ED Tables 5, 6",external ledger and sensitivity,source-disjoint but outcome-inspected,descriptive only

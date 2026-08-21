@@ -1,0 +1,12 @@
+record_type,extraction_id,command_A,observed_voltage_Vdc,predicted_voltage_Vdc,residual_predicted_minus_observed_Vdc,absolute_residual_Vdc,held_out_rmse_Vdc,held_out_max_absolute_error_Vdc
+canonical_held_out_step,central_trim60_mean,900.0,342.7030208333333,342.64791206714926,-0.0551087661840483,0.0551087661840483,,
+canonical_held_out_step,central_trim60_mean,1200.0,352.6032928571428,352.4486220450943,-0.1546708120484936,0.1546708120484936,,
+canonical_held_out_step,central_trim60_mean,1500.0,362.15898333333337,362.0195707357401,-0.1394125975933207,0.1394125975933207,,
+canonical_held_out_step,central_trim60_mean,1800.0,371.5506666666666,371.4451904996336,-0.1054761670330322,0.1054761670330322,,
+canonical_held_out_step,central_trim60_mean,2100.0,380.7027886904762,380.77052012916806,0.067731438691851,0.067731438691851,,
+canonical_held_out_step,central_trim60_mean,2400.0,389.9987547619048,390.0224437697306,0.0236890078257943,0.0236890078257943,,
+canonical_held_out_step,central_trim60_mean,2700.0,399.27332500000006,399.2183022463248,-0.0550227536752458,0.0550227536752458,,
+fully_enumerated_post_hoc_sensitivity_summary,central_trim60_mean,,,,,,0.0968779428609682,0.1546708120484936
+fully_enumerated_post_hoc_sensitivity_summary,central_trim60_median,,,,,,0.1169173407253735,0.2290356770229777
+fully_enumerated_post_hoc_sensitivity_summary,terminal_last300_mean,,,,,,0.1997659706263996,0.3119595931936487
+fully_enumerated_post_hoc_sensitivity_summary,terminal_last300_median,,,,,,0.28583410217625,0.4460753700009832

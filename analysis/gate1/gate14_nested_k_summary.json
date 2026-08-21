@@ -1,0 +1,48 @@
+{
+  "script": "results\\paper_ne\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate14c_nested_k_rerun.py",
+  "generated": "2026-07-29 19:10:10",
+  "design": "contract sec.4 EXACT: K4 spanning anchor = median of the FULL non-audit pool; nested; fixed audit; design-rank checks stored",
+  "cohort": {
+    "n_curves": 64,
+    "n_groups": 64,
+    "n_sources": 13,
+    "K_max": 8,
+    "n_pts_min": 12,
+    "attrition": {
+      "electrolyzer_total": 81,
+      "eligible": 64,
+      "excluded_ids": [
+        "AEL_AWE|ppuranen_electrolyzer_modelling_toolbox|AlkaliData.mat::AlkaliUI_first_column",
+        "AEL_AWE|wan_2022_oriented_intergrowth_awe|Figure 5::C-MEA-CCM after 5wt KOH",
+        "PEMWE_measured|CharlesU_2024|CharlesU_2024_Ir_TiN",
+        "PEMWE_measured|NREL_MC250|NREL_ARIES_MC250_2025_wind_characterization",
+        "PEMWE_measured|OEDI_8567|Gravure, 20wt% IrO2, R120 :: replicate A",
+        "PEMWE_measured|OEDI_8567|Gravure, 20wt% IrO2, R80 :: replicate B",
+        "PEMWE_measured|OEDI_8567|Gravure, 30wt% IrO2, R80 :: replicate A",
+        "PEMWE_measured|OEDI_8567|Gravure, 30wt% IrO2, R80 :: replicate B",
+        "PEMWE_measured|OEDI_8567|Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate A",
+        "PEMWE_measured|OEDI_8567|Slot, 20wt% IrO2, 1.73 mL min-1 :: replicate B",
+        "PEMWE_measured|OEDI_8567|Slot, 20wt% IrO2, 3.47 mL min- :: replicate A",
+        "PEMWE_measured|OEDI_8567|Slot, 20wt% IrO2, 3.47 mL min- :: replicate B",
+        "PEMWE_measured|OEDI_8567|Spray :: replicate A",
+        "PEMWE_measured|OEDI_8567|Spray :: replicate B",
+        "PEMWE_measured|UCT_Prague_2024|UCT_Prague_2024_curve1",
+        "PEMWE_measured|UCT_Prague_2024|UCT_Prague_2024_curve2",
+        "PEMWE_measured|UCT_Prague_2024|UCT_Prague_2024_curve4"
+      ]
+    },
+    "chemistry_composition_groups": {
+      "PEM": 25,
+      "alkaline": 39
+    }
+  },
+  "analysis_unit": "configuration group (contract); curve level only as input",
+  "stability_scale_note": "5.0 mV = literature-anchored stability/repeatability scale; within-scale change is NOT statistical plateau proof; all readings descriptive per sequence x region x arm",
+  "files": {
+    "cells": "gate14_cell_summaries.csv",
+    "steps_F3": "gate14_step_stats.csv",
+    "pointlevel": "gate14_nested_k_pointlevel.csv"
+  },
+  "onset_rule_status": "POST-HOC DESCRIPTIVE rule (not pre-registered); onsets are NOT stable across chemistry strata or source weighting (see gate14_onset_stratified.csv) -> onset numbers are SI-only descriptive, never Main/ED claims",
+  "onset_stratified_file": "gate14_onset_stratified.csv"
+}

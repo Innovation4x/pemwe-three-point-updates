@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{>{\raggedright\arraybackslash}p{31.0mm}>{\raggedright\arraybackslash}p{20.0mm}>{\raggedright\arraybackslash}p{28.0mm}>{\raggedright\arraybackslash}p{32.0mm}>{\raggedright\arraybackslash}p{20.0mm}>{\raggedright\arraybackslash}p{19.0mm}>{\raggedright\arraybackslash}p{25.0mm}}
+\toprule
+\textbf{Estimator} & \textbf{Median RMSE (mV)} & \textbf{Paired mean delta vs ridge (mV)} & \textbf{Descriptive 2.5-97.5\% interval (mV)} & \textbf{Holm-adjusted sensitivity P} & \textbf{Wins vs ridge} & \textbf{Largest group error (mV)} \\
+\midrule
+Ridge residual (reference) & 8.006 & -- & -- & -- & -- & 48.439 \\
+Free target-only fit & 2.233 & -9.1317 & [-19.15, 3.00] & 0.514 & 14/18 & 114.534 \\
+Unadapted source model (EPB, no target update) & 106.684 & 130.601 & [73.42, 191.95] & 0.000183 & 0/18 & 367.437 \\
+\bottomrule
+\end{tabular}
+\caption{Performance of sparse target updates on canonical three-anchor splits.}
+\label{tab:main-performance}
+\par\vspace{2pt}\raggedright\footnotesize The displayed focal estimates use the 23 spanning-anchor splits (one per curve; 23 curves nested in 18 configuration groups from 3 sources and 2 conservative shared-provenance sensitivity blocks). The shared blocks are descriptive deletion partitions, not physical-laboratory counts or independent replications. These 23 focal splits are the fixed canonical subset of the 228-split manifest (23 spanning, 184 random-K3 and 21 low-current splits). The complete-enumeration value concerns the paired mean effect and is a sensitivity calculation under hypothetical group-level sign invariance, not exact inference; medians, intervals, win fraction and maxima are descriptive summaries. No inferential ranking is assigned to the two adapted estimators; extrapolation and broader retrospective strata are not merged into this focal block.
+\end{table*}

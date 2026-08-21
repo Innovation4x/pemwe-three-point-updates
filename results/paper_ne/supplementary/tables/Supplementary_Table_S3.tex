@@ -1,0 +1,18 @@
+\begin{table}[!p]
+\centering
+\fontsize{6.2}{7.4}\selectfont
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{p{30mm}p{14mm}p{30mm}p{13mm}p{10mm}p{13mm}p{56mm}}
+\toprule
+\textbf{Analysis} & \textbf{Unit} & \textbf{Rule} & \textbf{Cand.} & \textbf{Excl.} & \textbf{Incl.} & \textbf{Notes} \\
+\midrule
+broad regime pool & configuration group & measured/\hspace{0pt}laboratory-profile electrolyzer groups & 76 & 0 & 76 & At K=3, 75 groups support the free fit; the commercial 48-cell group lacks distinct anchors. \\ \addlinespace[2pt]
+fixed-manifest nested-K cohort & curve & n\_\hspace{0pt}pts $\geq$ 12 & 81 & 17 & 64 & Among 81 eligible-length electrolyser curves, 17 fail cohort eligibility and 64 are included (25 PEM and 39 alkaline configuration groups). \\ \addlinespace[2pt]
+nested-K finite-status accounting & aggregate cell & design-rank /\hspace{0pt} estimator status per cell & 140 & 0 & 140 & All 140 aggregate cells are retained. In 16 cells, one duplicate-current group is non-finite, yielding n\_\hspace{0pt}groups\_\hspace{0pt}finite=63; point-level finite status accompanies the nested-K manifest. \\ \addlinespace[2pt]
+own-support n-sweep cohort & curve & eligible at every K$\leq$12 under the own-support contract &  &  & 47 & Distinct own-support estimand with 47 curves; it is not pooled with the fixed-manifest nested-K cohort. \\ \addlinespace[2pt]
+matched-support candidate cohort & candidate subset & candidate subset $\rightarrow$ support eligible in both arms ($\geq$2 in-span points) $\rightarrow$ finite pair & 648/\hspace{0pt}648/\hspace{0pt}640 (K2/\hspace{0pt}K3/\hspace{0pt}K4) & 176/\hspace{0pt}54/\hspace{0pt}42 & 472/\hspace{0pt}594/\hspace{0pt}598 & Finite pair rows after both-arm support eligibility: 2,360/\hspace{0pt}2,962/\hspace{0pt}2,990 for K=2/\hspace{0pt}3/\hspace{0pt}4. \\ \addlinespace[2pt]\bottomrule
+\end{tabular}
+\caption[Inclusion, support-eligibility and attrition ledger]{Inclusion, support-eligibility and attrition ledger. Candidate, excluded and included counts are reported for each analysis population. Structural inadmissibility of the free three-coefficient update at $K{=}2$ is applied before attrition and is not missing data. Support-ineligible matched-support candidates lack at least two in-span points in both arms. The own-support n-sweep is a distinct estimand and is not pooled with the fixed-manifest nested-$K$ cohort.}
+\label{tab:si-eligibility}
+\end{table}

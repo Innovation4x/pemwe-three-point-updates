@@ -1,0 +1,2 @@
+constraint,penalty_mV,provenance,note
+alpha=0.5 AND E0=1.229 V (joint),104.78,results/l3_reparam.json path C_effective_anchor.physical_penalty_mV,value read by explicit key path from the canonical artifact (no numeric literal in the plotting code); an independent re-derivation of the constrained refit remains a follow-up

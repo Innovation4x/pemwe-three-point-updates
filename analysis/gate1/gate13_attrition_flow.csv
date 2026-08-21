@@ -1,0 +1,4 @@
+family,candidate_subsets,support_eligible_ge2pts,pair_rows_written,pair_rows_finite,note
+K2_span_vs_random,648,472,2832,2360,"candidates dropped before rows are support-ineligible (<2 in-span-both points), not missing data"
+K3_span_vs_random,648,594,3564,2962,"candidates dropped before rows are support-ineligible (<2 in-span-both points), not missing data"
+K4_span_vs_random,640,598,3588,2990,"candidates dropped before rows are support-ineligible (<2 in-span-both points), not missing data"

@@ -1,0 +1,27 @@
+{
+  "script": "results\\paper_ne\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate16_external_eligibility.py",
+  "generated": "2026-07-29 19:09:46",
+  "classification": "additional external validation analyses using source-released datasets",
+  "n_candidates": 5,
+  "mendeley_frozen_number_check_vs_NE_READINESS": {
+    "contains_721439": true,
+    "contains_1080": true
+  },
+  "mendeley_scenario_rows_observed": 29160,
+  "fekkss_result_head": "{\"activation_sha256\": \"66dab02ad65f5a660f37fd8060bed69dc246d6a8c3ccf857efb95c54f5698df6\", \"channel_level_secondary_evaluated\": false, \"consumption_claim_sha256\": \"ad9f386a43822dd1468d3b84681a09bf8245b",
+  "hold_note": "eligibility AUDIT complete; scientific INCLUSION not granted; never merged into canonical benchmark or headline populations",
+  "verdicts": {
+    "Huang2025_CoOOH": "SN1 HOLD - remains on hold until (i) DOI/license/SHA256 ledger entry, (ii) hierarchy + claim ceiling fixed as above, (iii) no main-text dependence",
+    "Mendeley_93jz2rgy4d": "SN1 HOLD - remains on hold until (i) DOI/license/SHA256 ledger entry, (ii) hierarchy + claim ceiling fixed as above, (iii) no main-text dependence",
+    "3Dprinted_longterm": "SN1 HOLD - remains on hold until (i) DOI/license/SHA256 ledger entry, (ii) hierarchy + claim ceiling fixed as above, (iii) no main-text dependence",
+    "FEKKSS_100kW_stack": "SN1 HOLD - remains on hold until (i) DOI/license/SHA256 ledger entry, (ii) hierarchy + claim ceiling fixed as above, (iii) no main-text dependence",
+    "KIT_twophase_2026": "SN1 HOLD - remains on hold until (i) DOI/license/SHA256 ledger entry, (ii) hierarchy + claim ceiling fixed as above, (iii) no main-text dependence"
+  },
+  "computation_status": {
+    "Huang2025_CoOOH": "analysis artifact present",
+    "Mendeley_93jz2rgy4d": "analysis artifact present",
+    "3Dprinted_longterm": "analysis artifact NOT FOUND at audited path (analysis unconfirmed)",
+    "FEKKSS_100kW_stack": "analysis artifact present",
+    "KIT_twophase_2026": "analysis artifact present"
+  }
+}

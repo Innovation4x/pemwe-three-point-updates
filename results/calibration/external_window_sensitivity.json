@@ -1,0 +1,329 @@
+{
+  "purpose": "Anchor-window sensitivity of the three-point protocol on every external measured source. Under the canonical low2+high1 rule the two lowest measured currents are adaptation points; where those lie below the window every prior is fitted on (J >= 0.1 A/cm2), the two-coefficient correction is fitted outside the operating range it is scored on.",
+  "prior": "dev3_80C1bar_leaveNRELout; no external curve enters the fit and each (source, configuration group) receives equal total weight",
+  "analysis_status": {
+    "full_curve": "prespecified canonical external rule",
+    "window_restricted": "post-hoc, uniformly applied anchor-eligibility sensitivity; exploratory",
+    "confirmatory_requirement": "requires a new untouched external source"
+  },
+  "window_J_Acm2": 0.1,
+  "rule": "sort by J; adaptation points = {0, 1, n-1}; window-matched = same rule after dropping J < window",
+  "metric": "ridge_anchor_rmse_mV per curve (calibration.loso_test.anchor_protocol_rmse)",
+  "per_source": {
+    "Brundiers_LUH_2025": {
+      "n_curves": 4,
+      "median_full_curve_mV": 20.52,
+      "median_within_window_mV": 34.82,
+      "median_full_anchors_on_window_test_mV": 32.67,
+      "curves_with_low_point_below_window": 4,
+      "per_curve": {
+        "Brundiers_PtBlack": {
+          "n_points": 17,
+          "n_points_in_window": 8,
+          "n_test_full_curve": 14,
+          "n_test_within_window": 5,
+          "n_low_points_below_window": 2,
+          "adaptation_currents_full_curve_Acm2": [
+            0.01,
+            0.02,
+            3.0008
+          ],
+          "adaptation_currents_within_window_Acm2": [
+            0.1001,
+            0.2001,
+            3.0008
+          ],
+          "uncorrected_full_curve_mV": 131.423,
+          "uncorrected_within_window_mV": 96.413,
+          "ridge_full_curve_mV": 24.757,
+          "ridge_within_window_mV": 41.498,
+          "ridge_full_anchors_on_window_test_mV": 40.446,
+          "skip_full": null,
+          "skip_window": null
+        },
+        "Brundiers_PtC": {
+          "n_points": 17,
+          "n_points_in_window": 8,
+          "n_test_full_curve": 14,
+          "n_test_within_window": 5,
+          "n_low_points_below_window": 2,
+          "adaptation_currents_full_curve_Acm2": [
+            0.01,
+            0.02,
+            3.0001
+          ],
+          "adaptation_currents_within_window_Acm2": [
+            0.1,
+            0.2,
+            3.0001
+          ],
+          "uncorrected_full_curve_mV": 138.323,
+          "uncorrected_within_window_mV": 106.062,
+          "ridge_full_curve_mV": 16.284,
+          "ridge_within_window_mV": 28.146,
+          "ridge_full_anchors_on_window_test_mV": 24.898,
+          "skip_full": null,
+          "skip_window": null
+        },
+        "Brundiers_PtNano": {
+          "n_points": 17,
+          "n_points_in_window": 8,
+          "n_test_full_curve": 14,
+          "n_test_within_window": 5,
+          "n_low_points_below_window": 2,
+          "adaptation_currents_full_curve_Acm2": [
+            0.01,
+            0.02,
+            3.0005
+          ],
+          "adaptation_currents_within_window_Acm2": [
+            0.1001,
+            0.2001,
+            3.0005
+          ],
+          "uncorrected_full_curve_mV": 135.491,
+          "uncorrected_within_window_mV": 105.937,
+          "ridge_full_curve_mV": 43.617,
+          "ridge_within_window_mV": 71.404,
+          "ridge_full_anchors_on_window_test_mV": 72.563,
+          "skip_full": null,
+          "skip_window": null
+        },
+        "Brundiers_Reference": {
+          "n_points": 17,
+          "n_points_in_window": 8,
+          "n_test_full_curve": 14,
+          "n_test_within_window": 5,
+          "n_low_points_below_window": 2,
+          "adaptation_currents_full_curve_Acm2": [
+            0.01,
+            0.02,
+            3.0004
+          ],
+          "adaptation_currents_within_window_Acm2": [
+            0.1,
+            0.2001,
+            3.0004
+          ],
+          "uncorrected_full_curve_mV": 138.999,
+          "uncorrected_within_window_mV": 116.789,
+          "ridge_full_curve_mV": 12.905,
+          "ridge_within_window_mV": 19.792,
+          "ridge_full_anchors_on_window_test_mV": 13.426,
+          "skip_full": null,
+          "skip_window": null
+        }
+      }
+    },
+    "Krammer_AIT_2026": {
+      "n_curves": 6,
+      "median_full_curve_mV": 30.15,
+      "median_within_window_mV": 3.04,
+      "median_full_anchors_on_window_test_mV": 27.6,
+      "curves_with_low_point_below_window": 6,
+      "per_curve": {
+        "Krammer_MEA_UF12": {
+          "n_points": 12,
+          "n_points_in_window": 7,
+          "n_test_full_curve": 9,
+          "n_test_within_window": 4,
+          "n_low_points_below_window": 2,
+          "adaptation_currents_full_curve_Acm2": [
+            0.006,
+            0.0163,
+            1.2458
+          ],
+          "adaptation_currents_within_window_Acm2": [
+            0.1204,
+            0.1608,
+            1.2458
+          ],
+          "uncorrected_full_curve_mV": 51.525,
+          "uncorrected_within_window_mV": 27.845,
+          "ridge_full_curve_mV": 31.713,
+          "ridge_within_window_mV": 3.49,
+          "ridge_full_anchors_on_window_test_mV": 28.067,
+          "skip_full": null,
+          "skip_window": null
+        },
+        "Krammer_MEA_UF14": {
+          "n_points": 14,
+          "n_points_in_window": 9,
+          "n_test_full_curve": 11,
+          "n_test_within_window": 6,
+          "n_low_points_below_window": 2,
+          "adaptation_currents_full_curve_Acm2": [
+            0.0059,
+            0.0163,
+            1.2457
+          ],
+          "adaptation_currents_within_window_Acm2": [
+            0.1204,
+            0.1608,
+            1.2457
+          ],
+          "uncorrected_full_curve_mV": 39.343,
+          "uncorrected_within_window_mV": 22.303,
+          "ridge_full_curve_mV": 34.846,
+          "ridge_within_window_mV": 4.696,
+          "ridge_full_anchors_on_window_test_mV": 35.559,
+          "skip_full": null,
+          "skip_window": null
+        },
+        "Krammer_MEA_UF15": {
+          "n_points": 14,
+          "n_points_in_window": 9,
+          "n_test_full_curve": 11,
+          "n_test_within_window": 6,
+          "n_low_points_below_window": 2,
+          "adaptation_currents_full_curve_Acm2": [
+            0.0095,
+            0.0199,
+            1.2493
+          ],
+          "adaptation_currents_within_window_Acm2": [
+            0.1245,
+            0.1644,
+            1.2493
+          ],
+          "uncorrected_full_curve_mV": 71.477,
+          "uncorrected_within_window_mV": 64.256,
+          "ridge_full_curve_mV": 26.331,
+          "ridge_within_window_mV": 0.932,
+          "ridge_full_anchors_on_window_test_mV": 24.587,
+          "skip_full": null,
+          "skip_window": null
+        },
+        "Krammer_MEA_UF17": {
+          "n_points": 14,
+          "n_points_in_window": 9,
+          "n_test_full_curve": 11,
+          "n_test_within_window": 6,
+          "n_low_points_below_window": 2,
+          "adaptation_currents_full_curve_Acm2": [
+            0.0098,
+            0.0202,
+            1.2496
+          ],
+          "adaptation_currents_within_window_Acm2": [
+            0.1246,
+            0.1646,
+            1.2496
+          ],
+          "uncorrected_full_curve_mV": 59.09,
+          "uncorrected_within_window_mV": 41.545,
+          "ridge_full_curve_mV": 39.704,
+          "ridge_within_window_mV": 5.499,
+          "ridge_full_anchors_on_window_test_mV": 41.296,
+          "skip_full": null,
+          "skip_window": null
+        },
+        "Krammer_MEA_UF19": {
+          "n_points": 14,
+          "n_points_in_window": 9,
+          "n_test_full_curve": 11,
+          "n_test_within_window": 6,
+          "n_low_points_below_window": 2,
+          "adaptation_currents_full_curve_Acm2": [
+            0.009,
+            0.0194,
+            1.2488
+          ],
+          "adaptation_currents_within_window_Acm2": [
+            0.1238,
+            0.1641,
+            1.2488
+          ],
+          "uncorrected_full_curve_mV": 77.834,
+          "uncorrected_within_window_mV": 67.569,
+          "ridge_full_curve_mV": 28.587,
+          "ridge_within_window_mV": 2.045,
+          "ridge_full_anchors_on_window_test_mV": 27.128,
+          "skip_full": null,
+          "skip_window": null
+        },
+        "Krammer_MEA_UF21": {
+          "n_points": 13,
+          "n_points_in_window": 9,
+          "n_test_full_curve": 10,
+          "n_test_within_window": 6,
+          "n_low_points_below_window": 2,
+          "adaptation_currents_full_curve_Acm2": [
+            0.0099,
+            0.0202,
+            1.2495
+          ],
+          "adaptation_currents_within_window_Acm2": [
+            0.1248,
+            0.165,
+            1.2495
+          ],
+          "uncorrected_full_curve_mV": 79.224,
+          "uncorrected_within_window_mV": 71.273,
+          "ridge_full_curve_mV": 27.97,
+          "ridge_within_window_mV": 2.598,
+          "ridge_full_anchors_on_window_test_mV": 26.682,
+          "skip_full": null,
+          "skip_window": null
+        }
+      }
+    },
+    "Tan_NatComm_2025": {
+      "n_curves": 2,
+      "median_full_curve_mV": 4.79,
+      "median_within_window_mV": 3.56,
+      "median_full_anchors_on_window_test_mV": 4.82,
+      "curves_with_low_point_below_window": 2,
+      "per_curve": {
+        "Tan_fresh_mean": {
+          "n_points": 35,
+          "n_points_in_window": 34,
+          "n_test_full_curve": 32,
+          "n_test_within_window": 31,
+          "n_low_points_below_window": 1,
+          "adaptation_currents_full_curve_Acm2": [
+            0.0516,
+            0.1016,
+            3.0028
+          ],
+          "adaptation_currents_within_window_Acm2": [
+            0.1016,
+            0.1516,
+            3.0028
+          ],
+          "uncorrected_full_curve_mV": 49.565,
+          "uncorrected_within_window_mV": 48.29,
+          "ridge_full_curve_mV": 3.612,
+          "ridge_within_window_mV": 2.519,
+          "ridge_full_anchors_on_window_test_mV": 3.615,
+          "skip_full": null,
+          "skip_window": null
+        },
+        "Tan_oxidized_plates_mean": {
+          "n_points": 35,
+          "n_points_in_window": 34,
+          "n_test_full_curve": 32,
+          "n_test_within_window": 31,
+          "n_low_points_below_window": 1,
+          "adaptation_currents_full_curve_Acm2": [
+            0.0516,
+            0.1016,
+            3.0028
+          ],
+          "adaptation_currents_within_window_Acm2": [
+            0.1016,
+            0.1516,
+            3.0028
+          ],
+          "uncorrected_full_curve_mV": 48.218,
+          "uncorrected_within_window_mV": 47.074,
+          "ridge_full_curve_mV": 5.967,
+          "ridge_within_window_mV": 4.597,
+          "ridge_full_anchors_on_window_test_mV": 6.022,
+          "skip_full": null,
+          "skip_window": null
+        }
+      }
+    }
+  }
+}

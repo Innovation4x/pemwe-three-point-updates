@@ -1,0 +1,37 @@
+\begin{table}[!p]
+\centering
+\fontsize{6.2}{7.4}\selectfont
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{p{52mm}p{22mm}p{18mm}p{20mm}p{24mm}p{24mm}}
+\toprule
+\textbf{Comparator model} & \textbf{Mean gap (mV)} & \textbf{Sensitivity $P$ (Holm)} & \textbf{Anchor med.} & \textbf{Random-$K3$ med.} & \textbf{Low-current med.} \\
+\midrule
+CubicSpline & +14.191 & 0.41 & 31.19 & 31.05 & 371.76 \\
+EPB & +130.601 & 0.000183 & 106.68 & 104.40 & 84.63 \\
+EPB-recal & +58.797 & 0.00107 & 48.34 & 41.29 & 117.66 \\
+ExtraTrees & +8.360 & 0.0021 & 22.98 & 49.88 & 304.90 \\
+GPR(J) & +30.766 & 0.000305 & 38.52 & 91.53 & 311.54 \\
+GPR+Vbase & +30.717 & 0.000305 & 38.19 & 89.93 & 311.54 \\
+KRR+Vbase & +95.745 & 0.000183 & 109.11 & 455.52 & 1331.43 \\
+Linear(J) & +11.931 & 0.00107 & 26.95 & 22.91 & 371.76 \\
+NN(J) & +9.802 & 0.11 & 20.85 & 33.17 & 298.13 \\
+NN+Vbase & +22.073 & 0.0756 & 42.30 & 36.64 & 302.14 \\
+PCHIP & +14.191 & 0.41 & 31.19 & 31.05 & 371.76 \\
+PIML-L(EPB-consistency) & +124.294 & 0.000305 & 99.09 & 87.67 & 84.80 \\
+PIML-L(PDE-residual) & +127.248 & 0.000366 & 102.44 & 92.60 & 84.89 \\
+PIML-R(Bayes) & -0.407 & 1 & 7.98 & 8.90 & 82.96 \\
+PIML-R(NN) & +1.545 & 1 & 7.26 & 13.45 & 22.72 \\
+PIML-R(PhysGPR) & +1.243 & 1 & 7.95 & 8.30 & 44.57 \\
+PIML-R(RGPR) & +4.218 & 0.41 & 12.86 & 14.76 & 23.59 \\
+PiecewiseLinear & +7.825 & 0.00103 & 23.25 & 49.77 & 304.90 \\
+RF+Vbase & +56.517 & 0.000183 & 76.28 & 80.55 & 308.00 \\
+Ridge(linear) & +19.152 & 0.000305 & 31.47 & 67.03 & 310.81 \\
+TO-Fit & -9.132 & 0.514 & 2.23 & 1.54 & -- \\
+Transformer-nopt & +26.776 & 0.0756 & 41.41 & 55.93 & 302.18 \\
+Transformer-pre & +41.747 & 0.00107 & 53.40 & 32.15 & 147.23 \\
+XGB+Vbase & +156.906 & 0.000183 & 162.10 & 94.59 & 305.86 \\\bottomrule
+\end{tabular}
+\caption[Model-capacity control roster]{Model-capacity control roster. The 24 comparator rows of the F0 family, each compared with the ridge-residual reference on the 23 focal spanning-anchor splits (one per curve; 25 estimators in total including the reference; 24 Holm-adjusted comparisons, reported as complete-enumeration sensitivity values under hypothetical group-level sign invariance). Those 23 focal splits are the fixed canonical subset of the full 228-split manifest (23 spanning, 184 random-$K3$ and 21 low-current splits). Mean gap is the mean of the 18 paired group-median differences versus the reference (negative favours the comparator); $P$ values are Holm-adjusted within the 24-comparison family and attach to the anchor-regime paired mean only. The spanning-anchor, random-$K3$ and low-current group medians are descriptive cross-regime values with no attached test. A dash marks an empty master cell: the free target-only fit is structurally inadmissible on the two-anchor low-current splits, so no value exists there. The recorded observation --- no consistent cross-regime winner under this benchmark --- is a statement about this benchmark only; it is not a universal capacity claim, and an absence of distinction in this sensitivity calculation is not equivalence or an inferential ranking.}
+\label{tab:si-capacity}
+\end{table}
