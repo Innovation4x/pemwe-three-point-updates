@@ -1,0 +1,130 @@
+{
+  "assertions": {
+    "alternative_metric_evaluated_matched_oedi": false,
+    "claim_boundary_preserved_outside_figure": true,
+    "critical_scale_range_mV": [
+      0.835,
+      0.96
+    ],
+    "critical_scale_values_mV": [
+      0.835,
+      0.84,
+      0.87,
+      0.9,
+      0.91,
+      0.96
+    ],
+    "current_window_evaluated_matched_oedi": false,
+    "different_scope_parameter_scale_audit_configs": 20,
+    "different_scope_parameter_scale_audit_excluded_from_quantitative_panels": true,
+    "different_scope_parameter_scale_audit_marker_plotted": false,
+    "different_scope_parameter_scale_audit_sources": 4,
+    "fitted_alpha_curve_range": [
+      4.574943,
+      5.0
+    ],
+    "fitted_alpha_group_median_range": [
+      4.600867,
+      5.0
+    ],
+    "fitted_baseline_analysis_unit": "seven configuration-group medians",
+    "fitted_baseline_connected_to_forced_sweep": false,
+    "forced_alpha_evaluated_matched_oedi": true,
+    "forced_alpha_points_connected": false,
+    "forced_alpha_uses_numeric_coordinates": true,
+    "layout_rows": 1,
+    "minimum_font_pt_observed": 5.0,
+    "not_evaluated_axes_rendered_as_numeric_results": false,
+    "not_evaluated_axes_rendered_as_status_cards": false,
+    "oedi_sensitivity_curves": 12,
+    "oedi_sensitivity_groups": 7,
+    "panel_a_actual_symbol_key_legend": true,
+    "panel_a_annotation_mode": "legend",
+    "panel_a_fitted_range_directly_annotated": true,
+    "panel_a_floating_lane_headings": false,
+    "panel_a_legend_anchor": "panel-a-composite-upper-right",
+    "panel_a_legend_common_sigma_V_mV": 5.0,
+    "panel_a_legend_top_inset_mm": 1.2,
+    "panel_labels": [
+      "a",
+      "b"
+    ],
+    "panel_titles_included": false,
+    "same_metric_coordinate_check_only": true,
+    "scope_panel_included": false,
+    "scope_status_cards": false,
+    "source_data_context_rows_not_plotted": true,
+    "staircase_step_vertices": 8,
+    "unmatched_window_or_metric_visual_contract": "caption and Source Data boundary only; no visual panel or inferred result",
+    "voltage_scale_evaluated_matched_oedi": true,
+    "voltage_scale_plot_encoding": "exact strict integer post staircase plus independent coarse-grid markers",
+    "voltage_scale_resolution_rule": "strict s3 > sigma_V"
+  },
+  "canvas_mm": {
+    "height": 86.0,
+    "width": 183.0
+  },
+  "figure": "ED_Figure2_practical_rank_sensitivity",
+  "generator": "results/publication/figures/scripts/make_ed_figure2_practical_rank_sensitivity.py",
+  "generator_sha256": "8cef5fe6ee80d84558cb2e9a91f17d0fa4ecdcffa6068048811c8b56059596be",
+  "inputs": [
+    {
+      "bytes": 15155,
+      "path": "results/calibration/alpha_bound_rank_sweep.json",
+      "sha256": "8a530f8b220bf97c64127455bfe3c1398f319f9d516b07a2e84da6c626c4c6b7"
+    },
+    {
+      "bytes": 11468,
+      "path": "results/calibration/audit_independent.json",
+      "sha256": "80e77a99b045ef00c69030a0f7a19950560365586c1dc5957d9193cdef61a799"
+    },
+    {
+      "bytes": 28812,
+      "path": "results/calibration/identifiability_theory.json",
+      "sha256": "b2d9fbf4c1ebf7d52083b7d0d9b92a8849e37749b100867bc76b0e834a20613e"
+    },
+    {
+      "bytes": 7753,
+      "path": "results/l3_reparam.json",
+      "sha256": "3b174fe495974fcae490cffd8c7f7184be5910c3d0181944083d6933b2f7d404"
+    },
+    {
+      "bytes": 10168,
+      "path": "results/noise_sensitivity_sweep.json",
+      "sha256": "98dc6f4031ef1e296e75269db3d815f25d2878a073faa656238a4bb91399282d"
+    }
+  ],
+  "minimum_font_pt": 5.0,
+  "outputs": [
+    {
+      "bytes": 48084,
+      "format": "pdf",
+      "path": "results/publication/figures/ED_Figure2_practical_rank_sensitivity.pdf",
+      "sha256": "a768775b934288fba6dcf0ad4bbd85fb427040573a2d21a0f540e46a774da373"
+    },
+    {
+      "bytes": 41837,
+      "format": "svg",
+      "path": "results/publication/figures/ED_Figure2_practical_rank_sensitivity.svg",
+      "sha256": "233b74d30677b21d5b9977f8a092ce62be2109d7dd1d3fb4af1d8f282e316920"
+    },
+    {
+      "bytes": 182883,
+      "format": "png",
+      "path": "results/publication/figures/ED_Figure2_practical_rank_sensitivity.png",
+      "sha256": "966f0b031dcc588fd9158e943782b67bf3174c857a678d84b95ae62d05c1f238"
+    }
+  ],
+  "provenance_helper": "results/publication/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "553e615555c35221ee651a233b99ca4465089bf4118633c6c60dba0cbaf726e6",
+  "shared_helper": "results/publication/figures/scripts/figure_common.py",
+  "shared_helper_sha256": "bb3aeec427475774598ef9d03cb4054f9b921aa0cdb9c3286e7c1b84368df052",
+  "source_data": "results/publication/figures/source_data/ED_Figure2_practical_rank_sensitivity_source_data.csv",
+  "source_data_sha256": "92831cf52e212914a5251da177cd793190ed0b93ac44d11ed58a2fb9a8ab3ce0",
+  "vector_contract": {
+    "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
+    "editable_svg_text": true,
+    "svg_raster_image_nodes": 0,
+    "svg_text_nodes": 37
+  }
+}

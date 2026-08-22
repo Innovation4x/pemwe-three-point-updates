@@ -1,0 +1,130 @@
+{
+  "assertions": {
+    "canvas_height_mm": 158.0,
+    "curve_records_per_source": {
+      "Brundiers": 4,
+      "Krammer": 6,
+      "NREL stack": 1,
+      "Tan": 2
+    },
+    "external_t3_target_curves_entered_source_fit": 0,
+    "facility_evidence_status": {
+      "established_from_public_metadata": 1,
+      "unresolved": 12
+    },
+    "flag_encoding": "chip shape + colour + explicit text",
+    "in_axis_prose_removed": true,
+    "low_anchors_displaced_by_window": 22,
+    "minimum_font_pt_observed": 5.5,
+    "nrel_geometry_assumption": "assumed N_cells=200, A_cell=1500 cm2 (stack telemetry)",
+    "panel_d_connector_encoding": "neutral dashed same-source specification link; not an interval",
+    "panel_titles": "removed; panel descriptions live in the caption",
+    "physical_unit_identification": "unresolved for all 13 T2/T3 curve records",
+    "prespecified_full_curve_source_medians_mV": {
+      "Brundiers": 20.52,
+      "Krammer": 30.15,
+      "Tan": 4.79
+    },
+    "pressure_value_and_basis": {
+      "Brundiers": "30 bar(a) dir.",
+      "Krammer": "1 bar(a) inf.",
+      "NREL stack": "30.02 bar(a) dir.",
+      "Tan": "1 bar(a) src."
+    },
+    "source_medians_equal_frozen_crosswalk": true,
+    "specification_encoding": "colour and marker shape encode the evaluation specification (Extended Data Fig. 5 convention); source is never encoded by colour",
+    "t1_three_source_fit_sources": [
+      "OEDI_8567",
+      "UCT_Prague_2024",
+      "CharlesU_2024"
+    ],
+    "t2_t3_records": 13,
+    "t3_curves": 12,
+    "three_source_fit_weighting": "equal total fit weight per (source, configuration group)",
+    "window_analysis_status": "post-hoc exploratory",
+    "window_threshold_A_cm2": 0.1,
+    "window_threshold_bracketed_by_stored_anchors": true
+  },
+  "canvas_mm": {
+    "height": 158.0,
+    "width": 183.0
+  },
+  "figure": "Supplementary_Figure_S5",
+  "generator": "results/publication/supplementary/scripts/make_si_figures.py",
+  "generator_sha256": "3e47d5389022ff72d2c4b7c536bfab3f227fdfbdf5973eec5b7de9a615bdba96",
+  "inputs": [
+    {
+      "bytes": 101811,
+      "path": "analysis/cohort_registry/experimental_unit_registry.csv",
+      "sha256": "c1188a4c7762b3fc21288310d2297e92e13307cc355b41289683fc3a5b9fcbfb"
+    },
+    {
+      "bytes": 15984,
+      "path": "results/calibration/brundiers_transfer.json",
+      "sha256": "c3c7a7674a57c6bb4cd6d31980870d134baa2938ad343416988197f9f1c6a10d"
+    },
+    {
+      "bytes": 11256,
+      "path": "results/calibration/external_window_sensitivity.json",
+      "sha256": "ed460ff851c7d9743d837da9765a794adbe1a96b3e9cd1ba3052930ed4a3d54b"
+    },
+    {
+      "bytes": 21042,
+      "path": "results/calibration/krammer_transfer.json",
+      "sha256": "81c9711627e331e77b38161c8edcc658ef5e94df3687a0dedc9646d5ae212132"
+    },
+    {
+      "bytes": 11026,
+      "path": "results/calibration/tan_transfer.json",
+      "sha256": "8526c0d1029542668f5efdc13123b6b5f8ed47ee1c0c8d497ef1f1840fd7eaad"
+    },
+    {
+      "bytes": 14864,
+      "path": "results/publication/tables/ED_Table5_external_evidence_ledger.csv",
+      "sha256": "1c6d07cbb8295829a77128ca07c646d62902c147f851966922b5c91c74b8077a"
+    },
+    {
+      "bytes": 1701,
+      "path": "results/publication/tables/ED_Table6A_external_estimand_crosswalk.csv",
+      "sha256": "4b90daa19d8b5eda73af6bf027ee55063dd2c58613cd6a569bf8464a260270a6"
+    },
+    {
+      "bytes": 1532,
+      "path": "results/publication/tables/ED_Table6C_anchor_window_per_curve.csv",
+      "sha256": "a41daeb187db935805e2fe2a054cd50335392a4c355b1eb4bf1a4bd4df8d7a76"
+    }
+  ],
+  "minimum_font_pt": 5.5,
+  "outputs": [
+    {
+      "bytes": 67306,
+      "format": "pdf",
+      "path": "results/publication/supplementary/figures/Supplementary_Figure_S5.pdf",
+      "sha256": "5583f9b3fae25e43eb5ed1162e9ee678eb926e40746c64fe40984d719818da5c"
+    },
+    {
+      "bytes": 78008,
+      "format": "svg",
+      "path": "results/publication/supplementary/figures/Supplementary_Figure_S5.svg",
+      "sha256": "23a2b1e8827b348ad58ee70a3674a33840c15f2c6aba6bd55f0937d3f5c987fa"
+    },
+    {
+      "bytes": 587697,
+      "format": "png",
+      "path": "results/publication/supplementary/figures/Supplementary_Figure_S5.png",
+      "sha256": "98f288d224373ec6f4616773894261708a3f9c269e3b23ccb4f96463df5f3a21"
+    }
+  ],
+  "provenance_helper": "results/publication/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "553e615555c35221ee651a233b99ca4465089bf4118633c6c60dba0cbaf726e6",
+  "shared_helper": "results/publication/figures/scripts/figure_common.py",
+  "shared_helper_sha256": "bb3aeec427475774598ef9d03cb4054f9b921aa0cdb9c3286e7c1b84368df052",
+  "source_data": "results/publication/supplementary/source_data/Supplementary_Figure_S5_source_data.csv",
+  "source_data_sha256": "44875eef5238e2da3d92beddaa19b6f3dc7c7f52d9a32efd00ef41c45979d88c",
+  "vector_contract": {
+    "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
+    "editable_svg_text": true,
+    "svg_raster_image_nodes": 0,
+    "svg_text_nodes": 111
+  }
+}

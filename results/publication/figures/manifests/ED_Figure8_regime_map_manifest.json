@@ -1,0 +1,156 @@
+{
+  "assertions": {
+    "admissibility_regimes": 10,
+    "all_contrasts_scoring_support": "interpolation-only (in-span both arms)",
+    "all_contrasts_shared_provenance_blocks": [
+      14
+    ],
+    "all_contrasts_sources": [
+      15
+    ],
+    "contrast_group_counts": [
+      {
+        "K": 2,
+        "arm": "ridge_residual",
+        "n_groups": 76,
+        "n_groups_PEM": 35,
+        "n_groups_alkaline": 41
+      },
+      {
+        "K": 3,
+        "arm": "ridge_residual",
+        "n_groups": 75,
+        "n_groups_PEM": 34,
+        "n_groups_alkaline": 41
+      },
+      {
+        "K": 3,
+        "arm": "tofit_free",
+        "n_groups": 74,
+        "n_groups_PEM": 34,
+        "n_groups_alkaline": 40
+      },
+      {
+        "K": 4,
+        "arm": "ridge_residual",
+        "n_groups": 75,
+        "n_groups_PEM": 34,
+        "n_groups_alkaline": 41
+      },
+      {
+        "K": 4,
+        "arm": "tofit_free",
+        "n_groups": 75,
+        "n_groups_PEM": 34,
+        "n_groups_alkaline": 41
+      }
+    ],
+    "display_role": "Extended Data supporting evidence; algebraic admissibility plus retrospective mixed-chemistry placement contrasts",
+    "evidence_status": "retrospective supporting; mixed registered tiers",
+    "interval_interpretation": "descriptive 2.5--97.5 percentile group-resampling interval",
+    "k1_display_scope": "outside evaluated comparison and not shown; free three-coefficient update remains structurally inadmissible",
+    "k2_free_fit_wording": "structurally inadmissible",
+    "main_text_ranking_claim": false,
+    "minimum_font_pt_observed": 5.5,
+    "nested_k_evidence": "reported in a separate Extended Data display",
+    "panel_a_hatch_semantics": "beyond-anchor-span prediction not supported by anchor data",
+    "panel_b_arm_labels": [
+      "Ridge residual",
+      "Free target-only"
+    ],
+    "panel_b_free_k2_slot": "pale warm not-applicable slot with vermillion outline; no hatch; no marker; no value implied; no contrast by construction",
+    "panel_b_group_count_column": "n (PEM + alkaline)",
+    "panel_b_group_counts_rendered_per_row": true,
+    "panel_b_row_labels_two_line": true,
+    "panel_b_rows_connected_as_trajectory": false,
+    "panel_b_structural_na_encoding": "pale warm slot with vermillion outline; no hatch, marker or interval",
+    "panel_titles_rendered": false,
+    "physical_measurement_laboratory_count_reported": false,
+    "placement_contrasts": 5,
+    "population_level_placement_test_claimed": false,
+    "raw_recomputed_contrast_medians_mV": {
+      "ridge_residual_K2": -13.869,
+      "ridge_residual_K3": -13.953,
+      "ridge_residual_K4": -6.44,
+      "tofit_free_K3": -4.071,
+      "tofit_free_K4": -0.802
+    },
+    "reader_facing_display": "Extended Data Figure 7",
+    "reader_footer_bottom_alignment": "panel-a 2x2 key and panel-b direction guide share their figure-space visual lower edge",
+    "reader_footer_visual_bottom_figure_fraction": 0.078,
+    "reader_profile_minimum_font_pt": 5.5,
+    "two_layer_cell_encoding": "fill = algebraic admissibility; hatch = beyond-span prediction not data-supported",
+    "zero_shot_regime_rendered": true
+  },
+  "canvas_mm": {
+    "height": 100.0,
+    "width": 183.0
+  },
+  "figure": "ED_Figure8_regime_map",
+  "generator": "results/publication/figures/scripts/make_ed_figure8_regime_map.py",
+  "generator_sha256": "35eef09b770846d8dfeb70d6ff1ebc7ce695a993c4329553b053a7d58af7bc45",
+  "implementation_dependencies": [
+    {
+      "bytes": 32065,
+      "path": "results/publication/figures/scripts/make_figure3_regime_map.py",
+      "role": "validated regime-map calculations and vector drawing primitives",
+      "sha256": "4aab06c2d7cb4542d3982ccc763bb30f9f2f38fcfdee60187cc05bf4452e0b29"
+    }
+  ],
+  "inputs": [
+    {
+      "bytes": 2976,
+      "path": "analysis/support_regime/fig3a_admissibility_source.csv",
+      "sha256": "2cd5f1228e13f62856cd20ac239109dfee91308187395583ea03d36c80d7df71"
+    },
+    {
+      "bytes": 2501,
+      "path": "analysis/support_regime/fig3b_span_vs_random.csv",
+      "sha256": "64a2b1d14a13d843764947a12653b6f4360406746b52ec226bbefe58f7cd8682"
+    },
+    {
+      "bytes": 2663451,
+      "path": "analysis/support_regime/matched_support_rows.csv",
+      "sha256": "14210ec381769a8f6a5db8aabbf6d93d0b42a8a406cd7b3672cc0b49fe4b7638"
+    },
+    {
+      "bytes": 101811,
+      "path": "analysis/cohort_registry/experimental_unit_registry.csv",
+      "sha256": "c1188a4c7762b3fc21288310d2297e92e13307cc355b41289683fc3a5b9fcbfb"
+    }
+  ],
+  "minimum_font_pt": 5.5,
+  "outputs": [
+    {
+      "bytes": 60043,
+      "format": "pdf",
+      "path": "results/publication/figures/ED_Figure8_regime_map.pdf",
+      "sha256": "64e2cd761f231ed4a967525263b3686b5c10a74f93e69444fc1df0e26597fe9c"
+    },
+    {
+      "bytes": 46972,
+      "format": "svg",
+      "path": "results/publication/figures/ED_Figure8_regime_map.svg",
+      "sha256": "6a604edc955469960afba0553f556e64a6797b6ae2dbc0cc5f003227eac9a12a"
+    },
+    {
+      "bytes": 427162,
+      "format": "png",
+      "path": "results/publication/figures/ED_Figure8_regime_map.png",
+      "sha256": "cf25a464281d1611006c8a5812974b99c08a2090910c5d8002cc161c29957173"
+    }
+  ],
+  "provenance_helper": "results/publication/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "553e615555c35221ee651a233b99ca4465089bf4118633c6c60dba0cbaf726e6",
+  "reader_facing_display": "Extended Data Figure 7",
+  "shared_helper": "results/publication/figures/scripts/figure_common.py",
+  "shared_helper_sha256": "bb3aeec427475774598ef9d03cb4054f9b921aa0cdb9c3286e7c1b84368df052",
+  "source_data": "results/publication/figures/source_data/ED_Figure8_regime_map_source_data.csv",
+  "source_data_sha256": "c885175098cfe4fd5769bcd2084056482508c44f4c164c4e72423fdb71db6a89",
+  "vector_contract": {
+    "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
+    "editable_svg_text": true,
+    "svg_raster_image_nodes": 0,
+    "svg_text_nodes": 72
+  }
+}

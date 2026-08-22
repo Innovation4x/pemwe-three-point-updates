@@ -1,0 +1,116 @@
+{
+  "assertions": {
+    "alternative_metric_sensitivity_plotted_in_main": false,
+    "concept_png_used_as_data": false,
+    "critical_scale_range_mV": [
+      0.835,
+      0.96
+    ],
+    "critical_scale_values_mV": [
+      0.835,
+      0.8375,
+      0.8725,
+      0.9,
+      0.91,
+      0.96
+    ],
+    "current_window_sensitivity_plotted_in_main": false,
+    "exact_null_max_abs_dV_mV": 2.220446049250313e-13,
+    "five_mV_annotation": "5 mV literature ref.",
+    "five_mV_is_reference_not_measured_noise_floor": true,
+    "joint_constraint_plotted_in_main": false,
+    "main_panel_count": 3,
+    "main_panel_labels": [
+      "a",
+      "b",
+      "c"
+    ],
+    "main_rank_result_uses_curve_specific_fitted_references_under_one_declared_window_and_metric_protocol": true,
+    "minimum_font_pt_observed": 5.0,
+    "only_third_scaled_singular_value_plotted": true,
+    "panel_a_enclosing_frame": true,
+    "panel_a_frame_grey_tint": 0.62,
+    "panel_a_frame_linewidth_pt": 0.5,
+    "panel_a_frame_rounding_axes": 0.012,
+    "panel_a_inner_horizontal_padding_axes": 0.02,
+    "panel_b_normalized_configuration_group_provided": true,
+    "panel_b_source_group_preserved": true,
+    "panel_b_wt_percent_labels": true,
+    "panel_c_count_at_0_85_mV": 4,
+    "panel_c_grid_cross_validated_from_panel_b": true,
+    "panel_c_plot_encoding": "exact integer post staircase",
+    "panel_c_resolution_rule": "strict s3 > sigma_V",
+    "panel_c_step_vertices": 8,
+    "panel_d_plotted_in_main": false,
+    "practical_rank_curves": 12,
+    "practical_rank_groups": 7,
+    "prior_specific_near_null_max_abs_dV_mV": 4.440892098500626e-13,
+    "reference_slope_sensitivity_plotted_in_main": false,
+    "response_curves_synthesized": false,
+    "schematics_are_native_vector_primitives": true,
+    "sigma_sweep_rows": 8,
+    "structural_checks": 2
+  },
+  "canvas_mm": {
+    "height": 112.0,
+    "width": 183.0
+  },
+  "figure": "Figure2_observability",
+  "generator": "results/publication/figures/scripts/make_figure2_observability.py",
+  "generator_sha256": "bafda5e013de7bb84e6c8f03d3c4e5ffb34172989f2276b0f32630a311328044",
+  "inputs": [
+    {
+      "bytes": 215,
+      "path": "analysis/identifiability/fig2a_null_checks.csv",
+      "sha256": "c1e18914ba87bece873a928e602215977eede2cac902afef9e7b6ccf5023be77"
+    },
+    {
+      "bytes": 291,
+      "path": "analysis/identifiability/fig2b_sv3.csv",
+      "sha256": "4b31324caf05c74e4a2727c2beca37c19d6a12832f8fe35e3cb0a36d57e102fe"
+    },
+    {
+      "bytes": 81,
+      "path": "analysis/identifiability/fig2c_sigma.csv",
+      "sha256": "d333db5591f22e1dcedea12fb81d67373cbdc801ef52866534ea6e8face2612f"
+    },
+    {
+      "bytes": 4114,
+      "path": "analysis/identifiability/rank_and_scale.json",
+      "sha256": "3cd6df7d7ac876d89c2a53fc0437b42cc506338a23f373185681a23104d9325d"
+    }
+  ],
+  "minimum_font_pt": 5.0,
+  "outputs": [
+    {
+      "bytes": 64181,
+      "format": "pdf",
+      "path": "results/publication/figures/Figure2_observability.pdf",
+      "sha256": "fbdc516a490247dd80b003c15a9568a8ddfcecd3fbc968e2de75ab1adf160e8f"
+    },
+    {
+      "bytes": 72682,
+      "format": "svg",
+      "path": "results/publication/figures/Figure2_observability.svg",
+      "sha256": "5d0284db7b2c380e4e4c552e66a277cabac4f12497ec388f2571a40e29a640a0"
+    },
+    {
+      "bytes": 411726,
+      "format": "png",
+      "path": "results/publication/figures/Figure2_observability.png",
+      "sha256": "d1e22b171296273ed046f5e6929a31fe9ddf119cd7b16f47d1ecbecb02df6c64"
+    }
+  ],
+  "provenance_helper": "results/publication/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "553e615555c35221ee651a233b99ca4465089bf4118633c6c60dba0cbaf726e6",
+  "shared_helper": "results/publication/figures/scripts/figure_common.py",
+  "shared_helper_sha256": "bb3aeec427475774598ef9d03cb4054f9b921aa0cdb9c3286e7c1b84368df052",
+  "source_data": "results/publication/figures/source_data/Figure2_source_data.csv",
+  "source_data_sha256": "474da77a29434a77c7aeb5ecab6e2d2136c4154658a63c6290d29467ef3341fd",
+  "vector_contract": {
+    "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
+    "editable_svg_text": true,
+    "svg_raster_image_nodes": 0,
+    "svg_text_nodes": 51
+  }
+}

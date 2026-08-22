@@ -1,0 +1,119 @@
+{
+  "assertions": {
+    "aggregate_cells": 140,
+    "f3_delta_definition": "RMSE(K+1) - RMSE(K); negative = improvement",
+    "f3_displayed_source_rows": 29,
+    "f3_displayed_tests": 23,
+    "f3_full_family_rows": 116,
+    "f3_interval_resamples": 5000,
+    "f3_test_contract": "two-sided Wilcoxon signed-rank; Holm m=92; conditional sensitivity on hierarchical groups",
+    "f3_tested": 92,
+    "isolated_diagnostic_K": 2,
+    "minimum_font_pt_observed": 5.5,
+    "nested_k_chemistry_groups": [
+      25,
+      39
+    ],
+    "nested_k_curves_and_groups": [
+      64,
+      64
+    ],
+    "nested_k_shared_provenance_blocks": 12,
+    "nested_k_sources": 13,
+    "not_assessable_onset_cells": 1,
+    "onset_cell_min_text_contrast": 5.13,
+    "onset_rows": 72,
+    "onset_rule": "smallest K whose aggregate remains within the stability scale at every later evaluated K <= 8",
+    "onset_stability_scale_mV": 5.0,
+    "panel_e_step_rows": 29,
+    "panel_f_grid_slots": 54,
+    "panel_f_k_isolated_encoding": "neutral solid strip; onset N/A; K=2 only",
+    "panel_f_k_isolated_na_slots": 9,
+    "panel_f_k_sweep_slots": 45,
+    "panel_f_source_rows": 18,
+    "reduced_finite_cells": 16,
+    "structurally_inadmissible_slots": 5
+  },
+  "canvas_mm": {
+    "height": 168.0,
+    "width": 183.0
+  },
+  "figure": "Supplementary_Figure_S3",
+  "generator": "results/publication/supplementary/scripts/make_si_figure_s3_refined.py",
+  "generator_sha256": "6bcf45a5557fa4c2ebde1bd5e5b321b9547265026caa94ffefa49068e34a53a3",
+  "inputs": [
+    {
+      "bytes": 10868,
+      "path": "analysis/nested_k/cell_summaries.csv",
+      "sha256": "a80ad6be1f1d78f6ea37eadebaa0358fdc5d39fbc8cad90725c3ea0c78fc3ef8"
+    },
+    {
+      "bytes": 13801,
+      "path": "analysis/nested_k/nested_k_manifest.csv",
+      "sha256": "1de7bd1c754cf0966980280b5dfee76bb2cf52a865025b4d736a2621a6aeee13"
+    },
+    {
+      "bytes": 2642,
+      "path": "analysis/nested_k/nested_k_summary.json",
+      "sha256": "95b0ccd1ee4dd817b296bcccf9b26f3ba71d30a9888ecfb632d16849e4d47f95"
+    },
+    {
+      "bytes": 12935,
+      "path": "analysis/nested_k/step_stats.csv",
+      "sha256": "d994382f112c94cb62aab1963aee8303c8fa941ace2e94f435aaef333879bedd"
+    },
+    {
+      "bytes": 45038,
+      "path": "analysis/cohort_registry/SI_table_S2_hierarchy.csv",
+      "sha256": "17b77158c2927a3d40210bed2316bd1e728e3d98f16fe29ff0a51ab8013ddffe"
+    },
+    {
+      "bytes": 1297,
+      "path": "analysis/cohort_registry/SI_table_S3_eligibility.csv",
+      "sha256": "21d2409ed463e25bfc6782a43b53ddf5f9b337c127e5754461e897c648c42786"
+    },
+    {
+      "bytes": 18563,
+      "path": "analysis/nested_k/SI_table_S9_onsets.csv",
+      "sha256": "0c1b841dde4b5bc42f147aec5c0637be47be5ae764f31eb32e28c497543c0047"
+    },
+    {
+      "bytes": 259633,
+      "path": "results/publication/supplementary/scripts/make_si_figures.py",
+      "sha256": "3e47d5389022ff72d2c4b7c536bfab3f227fdfbdf5973eec5b7de9a615bdba96"
+    }
+  ],
+  "minimum_font_pt": 5.5,
+  "outputs": [
+    {
+      "bytes": 76371,
+      "format": "pdf",
+      "path": "results/publication/supplementary/figures/Supplementary_Figure_S3.pdf",
+      "sha256": "17d5e78a02504b73f9ac1111afaa67470ea5dfa0a079044c785d98074400ce1d"
+    },
+    {
+      "bytes": 182758,
+      "format": "svg",
+      "path": "results/publication/supplementary/figures/Supplementary_Figure_S3.svg",
+      "sha256": "aabed36bba1dc2f18462a4bb75d09683c9c5df808f63a77d93139843b37dcec5"
+    },
+    {
+      "bytes": 629854,
+      "format": "png",
+      "path": "results/publication/supplementary/figures/Supplementary_Figure_S3.png",
+      "sha256": "923d1a328b6f12abfbe4f7030eceb165eca5bb2945169106e0500bc30649b130"
+    }
+  ],
+  "provenance_helper": "results/publication/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "553e615555c35221ee651a233b99ca4465089bf4118633c6c60dba0cbaf726e6",
+  "shared_helper": "results/publication/figures/scripts/figure_common.py",
+  "shared_helper_sha256": "bb3aeec427475774598ef9d03cb4054f9b921aa0cdb9c3286e7c1b84368df052",
+  "source_data": "results/publication/supplementary/source_data/Supplementary_Figure_S3_source_data.csv",
+  "source_data_sha256": "e538277dd3439735507ba7e24bac40ce055dfabe9d38110a60d29b0e5b2951c5",
+  "vector_contract": {
+    "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
+    "editable_svg_text": true,
+    "svg_raster_image_nodes": 0,
+    "svg_text_nodes": 154
+  }
+}

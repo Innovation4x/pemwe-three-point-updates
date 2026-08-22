@@ -1,5 +1,5 @@
 {
-  "script": "results\\paper_ne\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate14c_nested_k_rerun.py",
+  "script": "results\\publication\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate14c_nested_k_rerun.py",
   "generated": "2026-07-29 19:10:10",
   "design": "contract sec.4 EXACT: K4 spanning anchor = median of the FULL non-audit pool; nested; fixed audit; design-rank checks stored",
   "cohort": {

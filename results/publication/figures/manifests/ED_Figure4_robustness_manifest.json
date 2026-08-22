@@ -1,0 +1,128 @@
+{
+  "assertions": {
+    "Ir_TiN_callout_contained_in_panel_a": true,
+    "artist_bounds_within_canvas": true,
+    "configuration_group_deletions": 18,
+    "configuration_group_scan_multiplicity": "post-hoc 18-deletion scan not multiplicity-corrected",
+    "configuration_group_statistic": "paired MEAN difference and within-deletion sign-flip sensitivity P (Holm-adjusted under hypothetical group-level sign invariance)",
+    "descriptive_deletion_stem_contract": "panels b-c: grey stems connect zero to each deletion estimate; they are not uncertainty intervals",
+    "evidence_status": "descriptive sensitivity; no additional test",
+    "explanatory_footer_removed": true,
+    "full_sample_Holm_adjusted_P": 0.51412964,
+    "full_sample_mean_difference_mV": -9.1317,
+    "full_sample_reference_values_are_data_derived": true,
+    "influential_configuration_group": "CharlesU_2024_Ir_TiN",
+    "measurement_laboratory_loo": "not estimable from available provenance",
+    "minimum_font_pt_observed": 5.5,
+    "other_17_omission_p_range": [
+      0.5322876,
+      0.90979004
+    ],
+    "p_when_influential_group_omitted": 0.00442505,
+    "panel_a_to_b_label_clearance_mm": 2.99,
+    "panel_b_to_c_label_clearance_mm": 2.523,
+    "panel_c_right_margin_mm": 4.0,
+    "reference_line_contract": "dashed lines show the all-18-group paired mean and Holm-adjusted P",
+    "remaining_configuration_groups_per_deletion": 17,
+    "shared_block_new_p_value_calculated": false,
+    "shared_provenance_block_deletion_all_preserve_negative_sign": true,
+    "shared_provenance_block_deletion_rows": 2,
+    "shared_provenance_block_deletion_statistic": "median paired difference after omitting one conservative shared-provenance block",
+    "shared_provenance_block_deletion_values_mV": {
+      "Prague-ECOStor-linked": -4.96,
+      "US-DOE-OEDI": -26.71
+    },
+    "source_and_shared_block_deletions_independent": false,
+    "source_legend_contained_in_panel_a": true,
+    "source_loso_all_preserve_negative_sign": true,
+    "source_loso_new_p_value_calculated": false,
+    "source_loso_rows": 3,
+    "source_loso_statistic": "median paired difference after omitting one source",
+    "source_loso_values_mV": {
+      "CharlesU_2024": -7.305,
+      "OEDI_8567": -26.71,
+      "UCT_Prague_2024": -4.117
+    },
+    "source_marker_mapping": {
+      "circle": "UCT",
+      "square": "OEDI",
+      "triangle": "CharlesU"
+    },
+    "source_shared_block_relation": "three source omissions versus two shared-provenance-block omissions; UCT_Prague_2024 and CharlesU_2024 share Prague-ECOStor-linked",
+    "source_to_shared_provenance_block": {
+      "CharlesU_2024": "Prague-ECOStor-linked",
+      "OEDI_8567": "US-DOE-OEDI",
+      "UCT_Prague_2024": "Prague-ECOStor-linked"
+    },
+    "stem_contract": "grey stems connect each deletion estimate to its corresponding all-group reference; they are not uncertainty intervals",
+    "uct_charles_physical_facility_relation": "not established as same or distinct",
+    "unit_notes_removed": true
+  },
+  "canvas_mm": {
+    "height": 94.0,
+    "width": 183.0
+  },
+  "figure": "ED_Figure4_robustness",
+  "generator": "results/publication/figures/scripts/make_ed_figure4_robustness.py",
+  "generator_sha256": "6c2eda5cfbe8619834f195c223775426c93cd3d99cb2d38131d87d677f1c40b7",
+  "inputs": [
+    {
+      "bytes": 8123,
+      "path": "analysis/primary_benchmark/primary_reproduction.json",
+      "sha256": "15762b6d561ae768552ba21c9bfef984ad76a438ecf5871de345d2c407130cb6"
+    },
+    {
+      "bytes": 101811,
+      "path": "analysis/cohort_registry/experimental_unit_registry.csv",
+      "sha256": "c1188a4c7762b3fc21288310d2297e92e13307cc355b41289683fc3a5b9fcbfb"
+    },
+    {
+      "bytes": 315,
+      "path": "analysis/cohort_registry/facility_relation_registry.csv",
+      "sha256": "a44bb783588d13875998ee980332a0ad34dc643264ff9b830605e859b5856bfb"
+    },
+    {
+      "bytes": 9302,
+      "path": "analysis/summary_tables/ED_table3b_leave_one_source_out.csv",
+      "sha256": "8f8deec358260f16bcc7d1064272f54530c763861cb726b7ef664e9c8cd05227"
+    },
+    {
+      "bytes": 24844,
+      "path": "analysis/summary_tables/ED_table3c_leave_one_shared_provenance_block_out.csv",
+      "sha256": "177ebeb05a6a2a78c712f03f08738f00c64b3bd18f4c86b75d9fef47172dc920"
+    }
+  ],
+  "minimum_font_pt": 5.5,
+  "outputs": [
+    {
+      "bytes": 56261,
+      "format": "pdf",
+      "path": "results/publication/figures/ED_Figure4_robustness.pdf",
+      "sha256": "ba523e8e36a4db751cf8d7b47ef1c59e721da58721475508322a336ff638f0c1"
+    },
+    {
+      "bytes": 45191,
+      "format": "svg",
+      "path": "results/publication/figures/ED_Figure4_robustness.svg",
+      "sha256": "0bef3c3bb1de59b81e7e43c67b5f75cffe736522f8d8cb483ddca42b37923483"
+    },
+    {
+      "bytes": 191287,
+      "format": "png",
+      "path": "results/publication/figures/ED_Figure4_robustness.png",
+      "sha256": "9a83e639e43bcebee47cfb07105e23ea962cc60221fa87a6036ff5bcd1f15502"
+    }
+  ],
+  "provenance_helper": "results/publication/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "553e615555c35221ee651a233b99ca4465089bf4118633c6c60dba0cbaf726e6",
+  "shared_helper": "results/publication/figures/scripts/figure_common.py",
+  "shared_helper_sha256": "bb3aeec427475774598ef9d03cb4054f9b921aa0cdb9c3286e7c1b84368df052",
+  "source_data": "results/publication/figures/source_data/ED_Figure4_robustness_source_data.csv",
+  "source_data_sha256": "3960d591ea857a3081960e721a7f2d0a7b1e3e9d64f2291a85863986b72a4ade",
+  "vector_contract": {
+    "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
+    "editable_svg_text": true,
+    "svg_raster_image_nodes": 0,
+    "svg_text_nodes": 40
+  }
+}

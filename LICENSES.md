@@ -20,7 +20,7 @@ deliberately excluded from checksum-manifest coverage. It includes:
 - `src/**/*.py`;
 - `experiments/t23/**/*.py`; and
 - author-created figure, table, Supplementary Information and integration
-  generators, tests and verification scripts under `results/paper_ne/`.
+  generators, tests and verification scripts under `results/publication/`.
 
 The code licence does not cover third-party dependencies, upstream code,
 datasets, or material merely read, described or referenced by the software.
@@ -57,7 +57,7 @@ The following material is outside both grants above unless a file carries a
 separate express notice:
 
 - manuscript and Supplementary Information prose, bibliography and typeset
-  table sources (`results/paper_ne/**/*.tex`);
+  table sources (`results/publication/**/*.tex`);
 - the article PDF and rendered publication figures or tables (`*.pdf`,
   `*.png`, `*.svg`);
 - figure and Supplementary Information caption documents;

@@ -1,0 +1,120 @@
+{
+  "assertions": {
+    "canonical_contract_separate": true,
+    "canonical_crosswalk_equals_full_curve_summary": true,
+    "canonical_full_curve_marker_consistent_across_panels": true,
+    "cross_contract_gap_interpreted_as_method_effect": false,
+    "device_class": "electrolyzer",
+    "external_claim_ceiling": "source-disjoint, outcome-inspected; descriptive only",
+    "external_curve_records": 12,
+    "in_axis_caveat_text_removed": true,
+    "krammer_medians_mV": {
+      "full_anchors_window_score": 27.6,
+      "full_curve": 30.15,
+      "window_restricted": 3.04
+    },
+    "metadata_sources": [
+      "NREL stack",
+      "Brundiers",
+      "Krammer",
+      "Tan"
+    ],
+    "minimum_font_pt_observed": 5.5,
+    "nominal_1bar_sources": [
+      "Krammer",
+      "Tan"
+    ],
+    "nrel_claim_ceiling": "geometry-conditional stack/cross-condition; distinct from the OEDI source and shared-provenance block; both NREL-associated; physical-facility independence unresolved",
+    "nrel_geometry_assumption": "N_cells=200; A_cell=1500 cm2",
+    "panel_a_horizontal_connectors": true,
+    "panel_c_three_specifications": true,
+    "physical_unit_identification": "unresolved for all 13 T2/T3 curve records",
+    "pressure_evidence_classes": [
+      "reported_numeric",
+      "source_documented_atmospheric",
+      "method_inferred_ambient"
+    ],
+    "raw_recomputed_source_medians_mV": {
+      "Brundiers": {
+        "full_anchors_window_score": 32.67,
+        "full_curve": 20.52,
+        "window_restricted": 34.82
+      },
+      "Krammer": {
+        "full_anchors_window_score": 27.6,
+        "full_curve": 30.15,
+        "window_restricted": 3.04
+      },
+      "Tan": {
+        "full_anchors_window_score": 4.82,
+        "full_curve": 4.79,
+        "window_restricted": 3.56
+      }
+    },
+    "retrospective_contract": "retrospective_regime_experiment_K3",
+    "window_analysis_status": "post-hoc exploratory",
+    "window_threshold_A_cm2": 0.1
+  },
+  "canvas_mm": {
+    "height": 145.0,
+    "width": 183.0
+  },
+  "figure": "ED_Figure5_external_audit",
+  "generator": "results/publication/figures/scripts/make_ed_figure5_external_audit.py",
+  "generator_sha256": "a8cafab0ef016f87ba26e6c50ad4ef6a5ffb5b62d26025f8a6bf8b89b8afee66",
+  "inputs": [
+    {
+      "bytes": 1765,
+      "path": "analysis/external_audit/fig5b_external_per_source.csv",
+      "sha256": "f9c5e7864cc26604236cc76d3d500b54ddd3b09b6ceefecdfe4256a5c7dfa043"
+    },
+    {
+      "bytes": 101811,
+      "path": "analysis/cohort_registry/experimental_unit_registry.csv",
+      "sha256": "c1188a4c7762b3fc21288310d2297e92e13307cc355b41289683fc3a5b9fcbfb"
+    },
+    {
+      "bytes": 14761,
+      "path": "analysis/external_audit/ED_table5_external_ledger.csv",
+      "sha256": "1f27ae7674f3a6defa1a280c68e9caa614eb4b5c2ebd29114aab9c3c4b1af179"
+    },
+    {
+      "bytes": 11256,
+      "path": "results/calibration/external_window_sensitivity.json",
+      "sha256": "ed460ff851c7d9743d837da9765a794adbe1a96b3e9cd1ba3052930ed4a3d54b"
+    }
+  ],
+  "minimum_font_pt": 5.5,
+  "outputs": [
+    {
+      "bytes": 56775,
+      "format": "pdf",
+      "path": "results/publication/figures/ED_Figure5_external_audit.pdf",
+      "sha256": "6d176124fc75569393f9d24d8d35e4ea1f068a653c6e2484fbcdeb4d42159b70"
+    },
+    {
+      "bytes": 53223,
+      "format": "svg",
+      "path": "results/publication/figures/ED_Figure5_external_audit.svg",
+      "sha256": "83525c717f658d980b117d461d8b347296c777503d0702da0dc95091df66ffd9"
+    },
+    {
+      "bytes": 556210,
+      "format": "png",
+      "path": "results/publication/figures/ED_Figure5_external_audit.png",
+      "sha256": "dfdee8a744857e1560dd13fe293a1e8230973072cb269799b1f4c4293eb058e8"
+    }
+  ],
+  "provenance_helper": "results/publication/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "553e615555c35221ee651a233b99ca4465089bf4118633c6c60dba0cbaf726e6",
+  "shared_helper": "results/publication/figures/scripts/figure_common.py",
+  "shared_helper_sha256": "bb3aeec427475774598ef9d03cb4054f9b921aa0cdb9c3286e7c1b84368df052",
+  "source_data": "results/publication/figures/source_data/ED_Figure5_source_data.csv",
+  "source_data_sha256": "a9d7d08a5518ad0bb457a277043cd6d58dd2758801a791551381f2d946caf96b",
+  "vector_contract": {
+    "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
+    "editable_svg_text": true,
+    "svg_raster_image_nodes": 0,
+    "svg_text_nodes": 86
+  }
+}

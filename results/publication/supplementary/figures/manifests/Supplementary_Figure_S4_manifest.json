@@ -1,0 +1,109 @@
+{
+  "assertions": {
+    "Ir_TiN_leader_width_pt": 0.35,
+    "all18_reference_Holm_adjusted_P": 0.51412964,
+    "all18_reference_mean_difference_mV": -9.1317,
+    "compact_decoder_notes": "local keys only",
+    "group_deletions": 18,
+    "influential_group_deletions": 1,
+    "minimum_font_pt_observed": 5.5,
+    "off_scale_labels": "three-decimal exact values",
+    "other_17_P_range": [
+      0.5322876,
+      0.90979004
+    ],
+    "panel_a_off_scale_display_limit_mV": 50.0,
+    "panel_a_off_scale_rows": 2,
+    "panel_a_registered_strata": 5,
+    "panel_a_rows_displayed": 16,
+    "panel_a_single_group_rows": 5,
+    "panel_abc_group_hierarchy": "dedicated group rail and label dividers",
+    "panel_b_rows_displayed": 11,
+    "panel_c_multi_source_block_rows": 2,
+    "panel_c_rows_displayed": 9,
+    "panel_c_rows_reproducing_panel_b_source_deletion": 7,
+    "panel_c_single_source_block_rows": 7,
+    "panel_d_hierarchy_inset": "caption only",
+    "panel_d_local_key": "source markers and all-18 reference",
+    "panel_d_workflow_header": "shared arrow-linked strip",
+    "panel_index_rendered_top_margin_mm": 1.96,
+    "panel_index_top_safety_margin_mm": 1.678,
+    "panel_titles": "none",
+    "remaining_configuration_groups_per_deletion": 17,
+    "sentence_length_panel_decoders": "caption only",
+    "significance_threshold_line_drawn": false,
+    "uncertainty_intervals_drawn": 0
+  },
+  "canvas_mm": {
+    "height": 156.0,
+    "width": 183.0
+  },
+  "figure": "Supplementary_Figure_S4",
+  "generator": "results/publication/supplementary/scripts/make_si_figure_s4_refined.py",
+  "generator_sha256": "bcedbc4421b99315bcdc3cb12977b69348415b514b229a308354a80bf3979c10",
+  "inputs": [
+    {
+      "bytes": 45038,
+      "path": "analysis/cohort_registry/SI_table_S2_hierarchy.csv",
+      "sha256": "17b77158c2927a3d40210bed2316bd1e728e3d98f16fe29ff0a51ab8013ddffe"
+    },
+    {
+      "bytes": 20938,
+      "path": "results/publication/figures/source_data/ED_Figure4_robustness_source_data.csv",
+      "sha256": "3960d591ea857a3081960e721a7f2d0a7b1e3e9d64f2291a85863986b72a4ade"
+    },
+    {
+      "bytes": 259633,
+      "path": "results/publication/supplementary/scripts/make_si_figures.py",
+      "sha256": "3e47d5389022ff72d2c4b7c536bfab3f227fdfbdf5973eec5b7de9a615bdba96"
+    },
+    {
+      "bytes": 12575,
+      "path": "results/publication/tables/ED_Table3A_per_source.csv",
+      "sha256": "0623b72a9b8a3edb056c6c22038c5a78e25f2d313d72ca8e3aa4a31c4d740823"
+    },
+    {
+      "bytes": 9128,
+      "path": "results/publication/tables/ED_Table3B_leave_one_source_out.csv",
+      "sha256": "58ada3b25014646308f335ac152ab5300a569ae69e7e693704199caf523dac81"
+    },
+    {
+      "bytes": 24685,
+      "path": "results/publication/tables/ED_Table3C_leave_one_shared_provenance_block_out.csv",
+      "sha256": "f218a2d93b3149710ecf6fbbfd7bf9e5880d278bfcee7f3d2fcf64c633416aae"
+    }
+  ],
+  "minimum_font_pt": 5.5,
+  "outputs": [
+    {
+      "bytes": 77743,
+      "format": "pdf",
+      "path": "results/publication/supplementary/figures/Supplementary_Figure_S4.pdf",
+      "sha256": "2b41bf9f481c84f4773f39a5288e283318969d7bc621ab5bd7ca17b4d94fdb02"
+    },
+    {
+      "bytes": 114533,
+      "format": "svg",
+      "path": "results/publication/supplementary/figures/Supplementary_Figure_S4.svg",
+      "sha256": "6909cf61332406b66aa5248299b9ef6a028b8dc79dc7ffcdb0b4a6a7b3ad9cc7"
+    },
+    {
+      "bytes": 834131,
+      "format": "png",
+      "path": "results/publication/supplementary/figures/Supplementary_Figure_S4.png",
+      "sha256": "ae5f868c5e7f80efc9003901a8329623a741d0d2b42e3d101944e3c789423847"
+    }
+  ],
+  "provenance_helper": "results/publication/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "553e615555c35221ee651a233b99ca4465089bf4118633c6c60dba0cbaf726e6",
+  "shared_helper": "results/publication/figures/scripts/figure_common.py",
+  "shared_helper_sha256": "bb3aeec427475774598ef9d03cb4054f9b921aa0cdb9c3286e7c1b84368df052",
+  "source_data": "results/publication/supplementary/source_data/Supplementary_Figure_S4_source_data.csv",
+  "source_data_sha256": "48a0ec160d812af05bc94efe00acaeccf20784109ca6b35f0b7eed29e6641d20",
+  "vector_contract": {
+    "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
+    "editable_svg_text": true,
+    "svg_raster_image_nodes": 0,
+    "svg_text_nodes": 148
+  }
+}

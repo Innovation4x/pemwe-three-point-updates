@@ -1,5 +1,5 @@
 {
-  "script": "results\\paper_ne\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate13b_matched_support_v2.py",
+  "script": "results\\publication\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate13b_matched_support_v2.py",
   "generated": "2026-07-29 19:09:51",
   "contract": "frozen contract sec.3: spanning-vs-random K=2/3/4 interpolation-only, common held-out points in-span for BOTH arms; low-vs-span kept only as REGION-CONFOUNDED diagnostic; finite-pair dropna before all counts; retrospective robustness",
   "families": {

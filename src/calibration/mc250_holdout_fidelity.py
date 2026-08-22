@@ -38,12 +38,12 @@ OUT_JSON = ROOT / "results" / "mc250_holdout_fidelity.json"
 OUT_PLATEAUS = ROOT / "results" / "mc250_holdout_fidelity_plateaus.csv"
 OUT_GRID = ROOT / "results" / "mc250_holdout_extraction_grid.csv"
 OUT_RESIDUALS = ROOT / "results" / "mc250_holdout_extraction_residuals.csv"
-OUT_DISPOSITION = ROOT / "results" / "paper_ne" / "endpoint" / "mc250_timing_disposition.json"
-OUT_VALIDATION = ROOT / "results" / "paper_ne" / "endpoint" / "mc250_timing_validation.json"
+OUT_DISPOSITION = ROOT / "results" / "publication" / "endpoint" / "mc250_timing_disposition.json"
+OUT_VALIDATION = ROOT / "results" / "publication" / "endpoint" / "mc250_timing_validation.json"
 OUT_SI_SOURCE = (
     ROOT
     / "results"
-    / "paper_ne"
+    / "publication"
     / "supplementary"
     / "source_data"
     / "SI_Table_S14_mc250_holdout_display.csv"
@@ -51,7 +51,7 @@ OUT_SI_SOURCE = (
 OUT_SI_TABLE = (
     ROOT
     / "results"
-    / "paper_ne"
+    / "publication"
     / "supplementary"
     / "tables"
     / "Supplementary_Table_S14.tex"
@@ -420,17 +420,17 @@ def _write_disposition_lock() -> dict:
             "results/mc250_holdout_fidelity_plateaus.csv",
             "results/mc250_holdout_extraction_grid.csv",
             "results/mc250_holdout_extraction_residuals.csv",
-            "results/paper_ne/endpoint/mc250_timing_validation.json",
+            "results/publication/endpoint/mc250_timing_validation.json",
             "src/calibration/verify_mc250_timing.py",
-            "results/paper_ne/endpoint/mc250_timing_adversarial_validation.json",
-            "results/paper_ne/main.tex",
-            "results/paper_ne/supplementary/content.tex",
-            "results/paper_ne/supplementary/scripts/build_si_tables.py",
-            "results/paper_ne/supplementary/tables/Supplementary_Table_S14.tex",
-            "results/paper_ne/supplementary/source_data/SI_Table_S14_mc250_holdout_display.csv",
-            "results/paper_ne/supplementary/si_inclusion_registry.csv",
-            "results/paper_ne/supplementary/source_data_index.csv",
-            "results/paper_ne/supplementary/main_si_traceability.csv",
+            "results/publication/endpoint/mc250_timing_adversarial_validation.json",
+            "results/publication/main.tex",
+            "results/publication/supplementary/content.tex",
+            "results/publication/supplementary/scripts/build_si_tables.py",
+            "results/publication/supplementary/tables/Supplementary_Table_S14.tex",
+            "results/publication/supplementary/source_data/SI_Table_S14_mc250_holdout_display.csv",
+            "results/publication/supplementary/si_inclusion_registry.csv",
+            "results/publication/supplementary/source_data_index.csv",
+            "results/publication/supplementary/main_si_traceability.csv",
         ],
         "retired_artifacts": [
             "results/mc250_holdout_fidelity_frontier.csv",
@@ -720,7 +720,7 @@ def _build_summary(
                 "route_lock_json": relative(OUT_DISPOSITION),
                 "internal_validation_json": relative(OUT_VALIDATION),
                 "independent_validation_json": (
-                    "results/paper_ne/endpoint/"
+                    "results/publication/endpoint/"
                     "mc250_timing_adversarial_validation.json"
                 ),
                 "si_table_tex": relative(OUT_SI_TABLE),

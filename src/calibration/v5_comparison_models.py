@@ -1,7 +1,7 @@
 """
 v5 comparison-model REGISTRY (adaptation-strategy axis S0-S7).
 
-Single place that exposes every Nature-tier comparison model behind a uniform
+Single place that exposes every publication-ready comparison model behind a uniform
 per-configuration adaptation interface:
 
     predict(train_df, test_df, p, seed=42) -> np.ndarray   # V_cell on test rows

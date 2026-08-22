@@ -3,7 +3,7 @@
   "analysis_status": "fully enumerated post-hoc within-record diagnostic; native stack voltage; fixed command-current predictor; single record and protocol",
   "route": "A",
   "route_lock": {
-    "path": "results/paper_ne/endpoint/mc250_timing_disposition.json",
+    "path": "results/publication/endpoint/mc250_timing_disposition.json",
     "lock_payload_sha256": "58eea799e56e8ced3f3b8ee490b6607d11a7d7a66eb3b6e5759bde4862475be9"
   },
   "record": {
@@ -328,11 +328,11 @@
       "plateau_audit_csv": "results/mc250_holdout_fidelity_plateaus.csv",
       "grid_summary_csv": "results/mc250_holdout_extraction_grid.csv",
       "residuals_csv": "results/mc250_holdout_extraction_residuals.csv",
-      "route_lock_json": "results/paper_ne/endpoint/mc250_timing_disposition.json",
-      "internal_validation_json": "results/paper_ne/endpoint/mc250_timing_validation.json",
-      "independent_validation_json": "results/paper_ne/endpoint/mc250_timing_adversarial_validation.json",
-      "si_table_tex": "results/paper_ne/supplementary/tables/Supplementary_Table_S14.tex",
-      "si_source_data_csv": "results/paper_ne/supplementary/source_data/SI_Table_S14_mc250_holdout_display.csv"
+      "route_lock_json": "results/publication/endpoint/mc250_timing_disposition.json",
+      "internal_validation_json": "results/publication/endpoint/mc250_timing_validation.json",
+      "independent_validation_json": "results/publication/endpoint/mc250_timing_adversarial_validation.json",
+      "si_table_tex": "results/publication/supplementary/tables/Supplementary_Table_S14.tex",
+      "si_source_data_csv": "results/publication/supplementary/source_data/SI_Table_S14_mc250_holdout_display.csv"
     },
     "retired_output": "results/mc250_holdout_fidelity_frontier.csv"
   }

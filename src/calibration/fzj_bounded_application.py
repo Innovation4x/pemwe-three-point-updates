@@ -33,7 +33,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT / "data" / "external_realworld_wind"
-OUTPUT_DIR = ROOT / "results" / "paper_ne" / "endpoint" / "fzj_bounded_application"
+OUTPUT_DIR = ROOT / "results" / "publication" / "endpoint" / "fzj_bounded_application"
 
 STATIC_PATH = DATA_DIR / "PEM_recorded_data.csv"
 DYNAMIC_PATH = DATA_DIR / "PEM_dyn_wind_data.csv"

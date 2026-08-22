@@ -1,0 +1,75 @@
+{
+  "assertions": {
+    "adapted_prediction_plotted": false,
+    "concept_png_used_as_data": false,
+    "curve_rows_panel_a": 11,
+    "curve_rows_panel_b": 11,
+    "k2_free_three_coefficient_fit_inadmissible": true,
+    "k2_requires_constraint_regularization_or_lower_dimensional_residual": true,
+    "k2_rule_applies_to_any_anchor_pair": true,
+    "low_current_anchor_count": 3,
+    "minimum_font_pt_observed": 5.1,
+    "outside_span_claim_limited_to_target_data_alone": true,
+    "schematics_are_native_vector_primitives": true,
+    "single_curve_exact_coordinate_join": true,
+    "spanning_anchor_count": 3,
+    "spanning_design_rank": 3
+  },
+  "canvas_mm": {
+    "height": 92.0,
+    "width": 183.0
+  },
+  "figure": "Figure1_transfer_span",
+  "generator": "results/publication/figures/scripts/make_figure1_transfer_span.py",
+  "generator_sha256": "fe87c8c7d7d501c1a4dc497655e87a586d10cee2cf7a2f4d7470788992f9a3b5",
+  "inputs": [
+    {
+      "bytes": 854,
+      "path": "analysis/primary_benchmark/fig1a_mismatch.csv",
+      "sha256": "8a835d84b3e7db5411356ae58f74d7ef5bcb412870785b379706f435eccefc70"
+    },
+    {
+      "bytes": 774,
+      "path": "analysis/primary_benchmark/fig1b_placement.csv",
+      "sha256": "d78ded434e42b7c64d1affe1af66f1eb275737233d9da063e30969df11083fa1"
+    },
+    {
+      "bytes": 482,
+      "path": "analysis/primary_benchmark/fig1c_concept.csv",
+      "sha256": "e8d52426e75c646ca4a44747cea6bae8df6aeb6c394e052bf493bf6114fa3835"
+    }
+  ],
+  "minimum_font_pt": 5.1,
+  "outputs": [
+    {
+      "bytes": 92741,
+      "format": "pdf",
+      "path": "results/publication/figures/Figure1_transfer_span.pdf",
+      "sha256": "296f34adccba3edfe781b24210e96ae6100d0be4d935edd3eec368560d315ce2"
+    },
+    {
+      "bytes": 150613,
+      "format": "svg",
+      "path": "results/publication/figures/Figure1_transfer_span.svg",
+      "sha256": "4ee17d9cc4e0a1ea07b023b0212f2e88154cfb612bf3970cc2dee0c551770ad4"
+    },
+    {
+      "bytes": 581914,
+      "format": "png",
+      "path": "results/publication/figures/Figure1_transfer_span.png",
+      "sha256": "278a6b9515fc2096d023d8c76e7ef4713a23e5796ff01657cb834d679ab830a0"
+    }
+  ],
+  "provenance_helper": "results/publication/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "553e615555c35221ee651a233b99ca4465089bf4118633c6c60dba0cbaf726e6",
+  "shared_helper": "results/publication/figures/scripts/figure_common.py",
+  "shared_helper_sha256": "bb3aeec427475774598ef9d03cb4054f9b921aa0cdb9c3286e7c1b84368df052",
+  "source_data": "results/publication/figures/source_data/Figure1_source_data.csv",
+  "source_data_sha256": "4eef013c66f4f56ca47996451bc33c2b4e75b77d75de22d4775799d63b1b090d",
+  "vector_contract": {
+    "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
+    "editable_svg_text": true,
+    "svg_raster_image_nodes": 0,
+    "svg_text_nodes": 74
+  }
+}

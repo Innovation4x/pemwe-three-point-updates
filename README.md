@@ -13,8 +13,9 @@ retained, together with all figure bundles and their numerical Source Data.
 
 ## Raw-data policy
 
-No third-party raw dataset, publisher workbook or repository archive is
-bundled. Raw inputs are intentionally represented only by persistent links,
+No original source dataset, publisher workbook or repository archive generated
+or maintained by external institutions and researchers and used in our analyses
+is bundled. Raw inputs are intentionally represented only by persistent links,
 upstream filenames, versions, licences, byte counts and SHA-256 checksums:
 
 - `data/raw/RAW_DATA_LINKS.csv`: one reader-facing row per source;
@@ -31,14 +32,14 @@ material.
   and panel-level inputs;
 - `results/*.csv` and `results/*.json`: derived numerical results supporting
   the analyses;
-- `results/paper_ne/figures/source_data/`: Source Data for five Main and seven
+- `results/publication/figures/source_data/`: Source Data for five Main and seven
   Extended Data figures;
-- `results/paper_ne/tables/`: numerical and typeset Main/Extended Data tables;
-- `results/paper_ne/supplementary/source_data/`: SI figure, table and Note 11
+- `results/publication/tables/`: numerical and typeset Main/Extended Data tables;
+- `results/publication/supplementary/source_data/`: SI figure, table and Note 11
   Source Data;
-- `results/paper_ne/supplementary/tables/`: numbered Supplementary table
+- `results/publication/supplementary/tables/`: numbered Supplementary table
   fragments retained independently of the excluded SI manuscript;
-- `results/paper_ne/endpoint/` and `experiments/t23/`: bounded operational
+- `results/publication/endpoint/` and `experiments/t23/`: bounded operational
   analysis outputs and the fixed-support one-shot protocol record.
 
 ## Rebuild from the included derived data

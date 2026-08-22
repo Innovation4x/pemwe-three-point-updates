@@ -1,9 +1,9 @@
 {
-  "script": "results\\paper_ne\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate16_external_eligibility.py",
+  "script": "results\\publication\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate16_external_eligibility.py",
   "generated": "2026-07-29 19:09:46",
   "classification": "additional external validation analyses using source-released datasets",
   "n_candidates": 5,
-  "mendeley_frozen_number_check_vs_NE_READINESS": {
+  "mendeley_frozen_number_check_vs_PUBLICATION_READINESS": {
     "contains_721439": true,
     "contains_1080": true
   },

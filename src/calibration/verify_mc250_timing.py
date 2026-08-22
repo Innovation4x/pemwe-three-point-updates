@@ -26,21 +26,21 @@ MASTER = ROOT / "results" / "mc250_holdout_fidelity.json"
 PLATEAUS = ROOT / "results" / "mc250_holdout_fidelity_plateaus.csv"
 GRID = ROOT / "results" / "mc250_holdout_extraction_grid.csv"
 RESIDUALS = ROOT / "results" / "mc250_holdout_extraction_residuals.csv"
-LOCK = ROOT / "results" / "paper_ne" / "endpoint" / "mc250_timing_disposition.json"
+LOCK = ROOT / "results" / "publication" / "endpoint" / "mc250_timing_disposition.json"
 INTERNAL_VALIDATION = (
-    ROOT / "results" / "paper_ne" / "endpoint" / "mc250_timing_validation.json"
+    ROOT / "results" / "publication" / "endpoint" / "mc250_timing_validation.json"
 )
 REPORT = (
     ROOT
     / "results"
-    / "paper_ne"
+    / "publication"
     / "endpoint"
     / "mc250_timing_adversarial_validation.json"
 )
 SI_TABLE = (
     ROOT
     / "results"
-    / "paper_ne"
+    / "publication"
     / "supplementary"
     / "tables"
     / "Supplementary_Table_S14.tex"
@@ -48,7 +48,7 @@ SI_TABLE = (
 SI_SOURCE = (
     ROOT
     / "results"
-    / "paper_ne"
+    / "publication"
     / "supplementary"
     / "source_data"
     / "SI_Table_S14_mc250_holdout_display.csv"

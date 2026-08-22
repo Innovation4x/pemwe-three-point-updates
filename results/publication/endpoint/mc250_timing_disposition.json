@@ -1,0 +1,63 @@
+{
+  "schema_version": "mc250-timing-disposition-v1",
+  "route": "A",
+  "decision_basis": "The active manuscript retains the 1.5-h scheduled-dwell illustration; Route A is therefore required independently of the corrected outcome.",
+  "analysis_status": "post_hoc_outcome_inspected",
+  "route_selection_uses_corrected_outcome": false,
+  "authoritative_input": {
+    "path": "data/external/aries_nrel_mc250/characterization_200.csv",
+    "sha256": "615eb1eae1b9ae0f2175781bde25f0179ffa695a31c8ef45bad386a3edac866f"
+  },
+  "fixed_primary_extraction": "central_trim60_mean",
+  "fixed_sensitivity_grid": [
+    "central_trim60_mean",
+    "central_trim60_median",
+    "terminal_last300_mean",
+    "terminal_last300_median"
+  ],
+  "fixed_predictor_coordinate": "command_current_A",
+  "fixed_anchor_commands_A": [
+    300.0,
+    600.0,
+    3000.0
+  ],
+  "fixed_audit_commands_A": [
+    900.0,
+    1200.0,
+    1500.0,
+    1800.0,
+    2100.0,
+    2400.0,
+    2700.0
+  ],
+  "affected_artifacts": [
+    "src/calibration/mc250_holdout_fidelity.py",
+    "results/mc250_holdout_fidelity.json",
+    "results/mc250_holdout_fidelity_plateaus.csv",
+    "results/mc250_holdout_extraction_grid.csv",
+    "results/mc250_holdout_extraction_residuals.csv",
+    "results/publication/endpoint/mc250_timing_validation.json",
+    "src/calibration/verify_mc250_timing.py",
+    "results/publication/endpoint/mc250_timing_adversarial_validation.json",
+    "results/publication/main.tex",
+    "results/publication/supplementary/content.tex",
+    "results/publication/supplementary/scripts/build_si_tables.py",
+    "results/publication/supplementary/tables/Supplementary_Table_S14.tex",
+    "results/publication/supplementary/source_data/SI_Table_S14_mc250_holdout_display.csv",
+    "results/publication/supplementary/si_inclusion_registry.csv",
+    "results/publication/supplementary/source_data_index.csv",
+    "results/publication/supplementary/main_si_traceability.csv"
+  ],
+  "retired_artifacts": [
+    "results/mc250_holdout_fidelity_frontier.csv"
+  ],
+  "required_claim_ceiling": [
+    "1.5 h is scheduled-dwell arithmetic for three 30-min holds",
+    "no three-hold schedule or altered stabilization path was executed",
+    "no elapsed-time saving was measured",
+    "no measurement-repeatability or pass/fail gate is estimated",
+    "no K-frontier or K=2 physical interpretation is reported"
+  ],
+  "lock_hash_scope": "sha256 of canonical UTF-8 JSON for every field except lock_payload_sha256 and lock_hash_scope",
+  "lock_payload_sha256": "58eea799e56e8ced3f3b8ee490b6607d11a7d7a66eb3b6e5759bde4862475be9"
+}

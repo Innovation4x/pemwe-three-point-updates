@@ -1,0 +1,257 @@
+{
+  "assertions": {
+    "all_units": {
+      "blocks": 22,
+      "curves": 147,
+      "groups": 142,
+      "sources": 23
+    },
+    "analysed_population_partition": {
+      "alkaline-labelled (T5)": {
+        "blocks": 7,
+        "curves": 40,
+        "groups": 40,
+        "sources": 7
+      },
+      "external PEM (T2+T3)": {
+        "blocks": 4,
+        "curves": 13,
+        "groups": 13,
+        "sources": 4
+      },
+      "laboratory profile (T4/T4b)": {
+        "blocks": 1,
+        "curves": 5,
+        "groups": 5,
+        "sources": 1
+      },
+      "primary benchmark (T1)": {
+        "blocks": 2,
+        "curves": 23,
+        "groups": 18,
+        "sources": 3
+      }
+    },
+    "analysed_sources": 23,
+    "canvas_height_mm": 123.0,
+    "connectors": {
+      "count": 16,
+      "measured": {
+        "b_rail_to_configuration_group": 0.3,
+        "b_rail_to_curve_state": 0.3,
+        "b_rail_to_shared_provenance_block": 0.3,
+        "b_rail_to_source": 0.3,
+        "c_contains_alkaline-labelled (T5)": 0.3,
+        "c_contains_external PEM (T2+T3)": 0.3,
+        "c_contains_laboratory profile (T4/T4b)": 0.3,
+        "c_contains_primary benchmark (T1)": 0.3,
+        "c_sources_to_broad_pool": 0.3,
+        "c_trunk_to_nested_k": 0.3,
+        "d_link_in_FEKKSS vs wind-profile records": 0.3,
+        "d_link_in_OEDI vs NREL MC250": 0.3,
+        "d_link_out_FEKKSS vs wind-profile records": 0.3,
+        "d_link_out_OEDI vs NREL MC250": 0.3,
+        "d_mendeley_raw_to_retained": 0.3,
+        "d_mendeley_retained_to_scenario": 0.3
+      },
+      "origin_gap_mm": {
+        "b_rail_to_configuration_group": 0.0,
+        "b_rail_to_curve_state": 0.0,
+        "b_rail_to_shared_provenance_block": 0.0,
+        "b_rail_to_source": 0.0,
+        "c_contains_alkaline-labelled (T5)": 0.0,
+        "c_contains_external PEM (T2+T3)": 0.0,
+        "c_contains_laboratory profile (T4/T4b)": 0.0,
+        "c_contains_primary benchmark (T1)": 0.0,
+        "c_sources_to_broad_pool": 0.0,
+        "c_trunk_to_nested_k": 0.0,
+        "d_link_in_FEKKSS vs wind-profile records": 0.0,
+        "d_link_in_OEDI vs NREL MC250": 0.0,
+        "d_link_out_FEKKSS vs wind-profile records": 0.0,
+        "d_link_out_OEDI vs NREL MC250": 0.0,
+        "d_mendeley_raw_to_retained": 0.0,
+        "d_mendeley_retained_to_scenario": 0.0
+      },
+      "standoff_band_mm": [
+        0.1,
+        0.45
+      ]
+    },
+    "digitized_units": {
+      "blocks": 8,
+      "curves": 66,
+      "groups": 66,
+      "sources": 8
+    },
+    "displayed_role_qualifiers": {
+      "T1": "Main \u2014 fixed analysis specification; retrospective; no confirmatory status",
+      "T2": "Main/ED \u2014 conditional sensitivity",
+      "T3": "Main/ED \u2014 retrospective robustness; post-selection",
+      "T4": "Main \u2014 descriptive; separate stratum",
+      "T4b": "not displayed \u2014 excluded from PEM pools",
+      "T5": "supporting only \u2014 post-hoc; fixed OEDI source fit",
+      "T6": "SI only \u2014 descriptive or exploratory"
+    },
+    "excluded_candidates": 5,
+    "excluded_status": {
+      "candidates": 5,
+      "scope": "excluded from all analysed populations"
+    },
+    "facility_established_records": 18,
+    "hierarchy_records": 147,
+    "huang_inventory_units": {
+      "catalyst_configurations": 4,
+      "counted": 0,
+      "publications": 1
+    },
+    "measured_units": {
+      "blocks": 14,
+      "curves": 81,
+      "groups": 76,
+      "sources": 15
+    },
+    "mendeley_row_units": {
+      "raw_rows": 721439,
+      "retained_iv_points": 1080,
+      "scenario_expanded_evaluation_rows": 29160
+    },
+    "minimum_font_pt_observed": 5.5,
+    "nested_k_units": {
+      "candidate_curves": 81,
+      "curve_group_relation": "one-to-one",
+      "eligible_curves": 64,
+      "eligible_groups": 64,
+      "excluded_curves": 17
+    },
+    "panel_d_states": {
+      "defined_in_key": [
+        "counted",
+        "excluded by construction",
+        "not counted as an independent unit"
+      ],
+      "drawn_style_count": 3,
+      "key_baseline_mm": 4.8,
+      "key_centre_mm": 94.5,
+      "key_rule_mm": 7.8,
+      "key_span_mm": [
+        54.475,
+        134.525
+      ],
+      "row_states": {
+        "FEKKSS vs wind-profile records": [
+          "counted"
+        ],
+        "Huang 2025": [
+          "excluded by construction"
+        ],
+        "Mendeley 29,160 rows": [
+          "not counted as an independent unit"
+        ],
+        "OEDI vs NREL MC250": [
+          "counted"
+        ],
+        "Schneider zip pairs": [
+          "counted",
+          "excluded by construction"
+        ]
+      },
+      "state_count": 3
+    },
+    "panel_index_offset_mm": {
+      "a": 4.427,
+      "b": 4.3,
+      "c": 4.448,
+      "d": 4.3
+    },
+    "schneider_archive_units": {
+      "archive_members": 42,
+      "bit_identical_removed": 5,
+      "unique_records_counted": 37
+    },
+    "t5_alkaline_tier_units": {
+      "blocks": 7,
+      "curves": 40,
+      "groups": 40,
+      "sources": 7
+    },
+    "tier_sum_blocks": 23,
+    "tier_sum_sources": 24
+  },
+  "canvas_mm": {
+    "height": 123.0,
+    "width": 183.0
+  },
+  "figure": "Supplementary_Figure_S1",
+  "generator": "results/publication/supplementary/scripts/make_si_figures.py",
+  "generator_sha256": "3e47d5389022ff72d2c4b7c536bfab3f227fdfbdf5973eec5b7de9a615bdba96",
+  "inputs": [
+    {
+      "bytes": 1092,
+      "path": "analysis/cohort_registry/evidence_tier_registry.csv",
+      "sha256": "c66d041f264bd888f9216cc579f0aa4e0be5bcd8cfe4eca4b24471db9341117d"
+    },
+    {
+      "bytes": 315,
+      "path": "analysis/cohort_registry/facility_relation_registry.csv",
+      "sha256": "a44bb783588d13875998ee980332a0ad34dc643264ff9b830605e859b5856bfb"
+    },
+    {
+      "bytes": 45038,
+      "path": "analysis/cohort_registry/SI_table_S2_hierarchy.csv",
+      "sha256": "17b77158c2927a3d40210bed2316bd1e728e3d98f16fe29ff0a51ab8013ddffe"
+    },
+    {
+      "bytes": 1297,
+      "path": "analysis/cohort_registry/SI_table_S3_eligibility.csv",
+      "sha256": "21d2409ed463e25bfc6782a43b53ddf5f9b337c127e5754461e897c648c42786"
+    },
+    {
+      "bytes": 842,
+      "path": "analysis/cohort_registry/SI_table_S6_duplicate_audit.csv",
+      "sha256": "1934162c7f52d1ab52c1f01d937cd13f1adfee69d373d9ba51801611d68904e4"
+    },
+    {
+      "bytes": 19564,
+      "path": "results/publication/supplementary/source_data/SI_Table_S1A_provenance_master.csv",
+      "sha256": "24893f695f7abfe19f276f1a5e6b7f04bc3567c7b7647603518f68504511229d"
+    },
+    {
+      "bytes": 4671,
+      "path": "results/publication/supplementary/source_data/SI_Table_S1B_excluded_master.csv",
+      "sha256": "82066fd463c820700bd442f28021302b7d0b494b91dbc20daec8b345676a5b5a"
+    }
+  ],
+  "minimum_font_pt": 5.5,
+  "outputs": [
+    {
+      "bytes": 61768,
+      "format": "pdf",
+      "path": "results/publication/supplementary/figures/Supplementary_Figure_S1.pdf",
+      "sha256": "dc6587c3b35acb231b5ca5eb7bc6ce57ac9bae20b6c42db5376855e61fd01b22"
+    },
+    {
+      "bytes": 109332,
+      "format": "svg",
+      "path": "results/publication/supplementary/figures/Supplementary_Figure_S1.svg",
+      "sha256": "e1287c111af5a8bd4ebb018d856375570fc5f3b5c4ad6f6cb17b8a06889f2973"
+    },
+    {
+      "bytes": 830292,
+      "format": "png",
+      "path": "results/publication/supplementary/figures/Supplementary_Figure_S1.png",
+      "sha256": "3aa7038220b30a6cf44e5f29ec51c635f3bd7d2fc81fe5c62f3cc866ba32aa4a"
+    }
+  ],
+  "provenance_helper": "results/publication/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "553e615555c35221ee651a233b99ca4465089bf4118633c6c60dba0cbaf726e6",
+  "shared_helper": "results/publication/figures/scripts/figure_common.py",
+  "shared_helper_sha256": "bb3aeec427475774598ef9d03cb4054f9b921aa0cdb9c3286e7c1b84368df052",
+  "source_data": "results/publication/supplementary/source_data/Supplementary_Figure_S1_source_data.csv",
+  "source_data_sha256": "59d8528bc683341f8627e4dd4a471c2135fd4baeff67c733417ad5a3c2926586",
+  "vector_contract": {
+    "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
+    "editable_svg_text": true,
+    "svg_raster_image_nodes": 0,
+    "svg_text_nodes": 154
+  }
+}

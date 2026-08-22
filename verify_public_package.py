@@ -53,12 +53,12 @@ REQUIRED_DIRECTORIES = (
     "data/raw",
     "experiments/t23",
     "results/calibration",
-    "results/paper_ne/endpoint",
-    "results/paper_ne/figures/scripts",
-    "results/paper_ne/figures/source_data",
-    "results/paper_ne/supplementary/scripts",
-    "results/paper_ne/supplementary/source_data",
-    "results/paper_ne/tables/scripts",
+    "results/publication/endpoint",
+    "results/publication/figures/scripts",
+    "results/publication/figures/source_data",
+    "results/publication/supplementary/scripts",
+    "results/publication/supplementary/source_data",
+    "results/publication/tables/scripts",
     "src/calibration",
 )
 
@@ -79,28 +79,28 @@ REQUIRED_FILES = (
     "SHA256SUMS.txt",
     "data/raw/RAW_DATA_LINKS.csv",
     "data/raw/RAW_DATA_PROVENANCE.csv",
-    "results/paper_ne/figures/captions_v2.md",
-    "results/paper_ne/figures/scripts/build_all_figures.py",
-    "results/paper_ne/figures/scripts/verify_figures.py",
-    "results/paper_ne/tables/Main_Table1A_display.tex",
-    "results/paper_ne/tables/Main_Table1B_display.tex",
-    "results/paper_ne/tables/scripts/build_tables_v2.py",
-    "results/paper_ne/supplementary/captions_si.md",
-    "results/paper_ne/supplementary/tables/Supplementary_Table_S16.tex",
-    "results/paper_ne/supplementary/tables/Supplementary_Table_S17.tex",
-    "results/paper_ne/supplementary/scripts/build_si_tables.py",
-    "results/paper_ne/supplementary/scripts/make_si_figures.py",
+    "results/publication/figures/captions_v2.md",
+    "results/publication/figures/scripts/build_all_figures.py",
+    "results/publication/figures/scripts/verify_figures.py",
+    "results/publication/tables/Main_Table1A_display.tex",
+    "results/publication/tables/Main_Table1B_display.tex",
+    "results/publication/tables/scripts/build_tables_v2.py",
+    "results/publication/supplementary/captions_si.md",
+    "results/publication/supplementary/tables/Supplementary_Table_S16.tex",
+    "results/publication/supplementary/tables/Supplementary_Table_S17.tex",
+    "results/publication/supplementary/scripts/build_si_tables.py",
+    "results/publication/supplementary/scripts/make_si_figures.py",
 )
 
 FORBIDDEN_MANUSCRIPT_FILES = (
-    "results/paper_ne/main.pdf",
-    "results/paper_ne/main.tex",
-    "results/paper_ne/manuscript_metadata.tex",
-    "results/paper_ne/shared_preamble.tex",
-    "results/paper_ne/supplementary/content.tex",
-    "results/paper_ne/supplementary/references_si.tex",
-    "results/paper_ne/supplementary/si_literature_review.tex",
-    "results/paper_ne/supplementary/tables/SI_contents.tex",
+    "results/publication/main.pdf",
+    "results/publication/main.tex",
+    "results/publication/manuscript_metadata.tex",
+    "results/publication/shared_preamble.tex",
+    "results/publication/supplementary/content.tex",
+    "results/publication/supplementary/references_si.tex",
+    "results/publication/supplementary/si_literature_review.tex",
+    "results/publication/supplementary/tables/SI_contents.tex",
 )
 
 EXPECTED_FIGURE_SOURCE_DATA = frozenset(
@@ -404,8 +404,8 @@ def check_required_layout(files: list[Path], audit: Audit) -> None:
     invalid_tex = []
     for path in tex_files:
         relative = rel(path)
-        in_table_directory = relative.startswith("results/paper_ne/tables/") or relative.startswith(
-            "results/paper_ne/supplementary/tables/"
+        in_table_directory = relative.startswith("results/publication/tables/") or relative.startswith(
+            "results/publication/supplementary/tables/"
         )
         numbered_table = path.name.startswith(("Main_Table", "ED_Table", "Supplementary_Table_"))
         if not (in_table_directory and numbered_table):
@@ -438,12 +438,12 @@ def check_required_layout(files: list[Path], audit: Audit) -> None:
 def check_source_data_rosters(audit: Audit) -> None:
     contracts = (
         (
-            ROOT / "results" / "paper_ne" / "figures" / "source_data",
+            ROOT / "results" / "publication" / "figures" / "source_data",
             EXPECTED_FIGURE_SOURCE_DATA,
             "Main/Extended Data Figure Source Data",
         ),
         (
-            ROOT / "results" / "paper_ne" / "supplementary" / "source_data",
+            ROOT / "results" / "publication" / "supplementary" / "source_data",
             EXPECTED_SI_SOURCE_DATA,
             "Supplementary Source Data",
         ),
@@ -685,6 +685,79 @@ def check_content_safety(files: list[Path], audit: Audit) -> None:
     }
 
 
+def check_submission_identity(files: list[Path], audit: Audit) -> None:
+    """Reject obsolete submission branding, including binary metadata.
+
+    The byte markers are encoded so that this verifier does not itself contain
+    the retired labels it is designed to detect.  Provenance references to
+    other Nature Portfolio journals are intentionally outside this check.
+    """
+
+    retired_markers = (
+        ("former journal name", bytes.fromhex("6e617475726520656e65726779")),
+        ("former journal slug", bytes.fromhex("6e6174757265656e65726779")),
+        ("former journal hyphenation", bytes.fromhex("6e61747572652d656e65726779")),
+        ("former journal underscore form", bytes.fromhex("6e61747572655f656e65726779")),
+        ("former publication-tier wording", bytes.fromhex("6e61747572652d74696572")),
+        ("former publication-style wording", bytes.fromhex("6e61747572652d7374796c65")),
+        ("former readiness key", bytes.fromhex("6e655f72656164696e657373")),
+        ("former figure-pipeline metadata", bytes.fromhex("6e652066696775726520706970656c696e65")),
+        ("former result-path namespace", bytes.fromhex("70617065725f6e65")),
+        ("former manuscript identifier prefix", bytes.fromhex("6e656e657267792d")),
+    )
+    path_marker = bytes.fromhex("70617065725f6e65").decode("ascii")
+    path_hits: list[str] = []
+    content_hits: list[str] = []
+
+    for path in files:
+        value = rel(path)
+        if path_marker in value.casefold():
+            path_hits.append(value)
+        try:
+            payload = path.read_bytes().lower()
+        except OSError as exc:
+            audit.error(f"cannot inspect submission identity in {value}: {exc}")
+            continue
+        for label, marker in retired_markers:
+            if marker in payload:
+                content_hits.append(f"{value}: {label}")
+
+    citation_path = ROOT / "CITATION.cff"
+    target_identity_valid = False
+    if citation_path.is_file():
+        try:
+            citation = citation_path.read_text(encoding="utf-8-sig").casefold()
+        except (OSError, UnicodeError) as exc:
+            audit.error(f"cannot verify Scientific Reports identity in CITATION.cff: {exc}")
+        else:
+            target_identity_valid = (
+                "journal: scientific reports" in citation
+                and "status: submitted" in citation
+                and "under peer review at scientific reports" in citation
+            )
+            if not target_identity_valid:
+                audit.error(
+                    "CITATION.cff does not identify Scientific Reports as the "
+                    "submitted, peer-review-stage journal"
+                )
+
+    if path_hits:
+        audit.error(f"obsolete submission namespace remains in paths: {sorted(path_hits)}")
+    if content_hits:
+        audit.error(
+            "obsolete submission branding remains in package bytes: "
+            f"{sorted(content_hits)}"
+        )
+
+    audit.checks["submission_identity"] = {
+        "target_journal": "Scientific Reports",
+        "retired_path_hits": len(path_hits),
+        "retired_content_hits": len(content_hits),
+        "citation_identity_valid": target_identity_valid,
+        "binary_files_included_in_scan": True,
+    }
+
+
 def read_file_manifest(audit: Audit) -> dict[str, tuple[int, str, str]]:
     rows = read_csv_contract(
         FILE_MANIFEST, ("path", "bytes", "sha256", "role"), audit
@@ -864,7 +937,7 @@ def check_licensing_notice(audit: Audit) -> None:
     status_paths = (
         ROOT / "LICENSES.md",
         ROOT / "README.md",
-        ROOT / "results" / "paper_ne" / "supplementary" / "source_data_index.csv",
+        ROOT / "results" / "publication" / "supplementary" / "source_data_index.csv",
     )
     obsolete = ("licence selection is pending", "project-internal (archive)",
                 "project repository")
@@ -896,6 +969,7 @@ def main() -> int:
     check_raw_manifests(audit)
     check_package_hygiene(files, audit)
     check_content_safety(files, audit)
+    check_submission_identity(files, audit)
     check_release_manifests(files, audit)
     check_licensing_notice(audit)
 

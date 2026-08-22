@@ -1,5 +1,5 @@
 {
-  "script": "results\\paper_ne\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate_codex6_fixes.py",
+  "script": "results\\publication\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate_codex6_fixes.py",
   "generated": "2026-07-29 19:10:22",
   "amends": "gate12_pem_robustness.json (weighting + families)",
   "family_note": "7 planned strata; 5 testable (T2/T4 single-source not tested). F2a_PEM={AllPEM_T1T2T3T4, T3_external_PEM} m=2; F2b_mixed={T5_broad_mixed, T5alk_alkaline} m=2; Holm within family. T1_primary_dev_PEM is the F0 focal contrast and is adjusted ONCE, in F0 (no second adjustment here).",

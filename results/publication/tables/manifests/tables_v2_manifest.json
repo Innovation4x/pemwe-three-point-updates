@@ -1,0 +1,320 @@
+{
+  "contracts": {
+    "csv_numerical_masters": "no hidden rounding; copied masters are transferred without numerical changes and declared aggregate ledgers are derived from the listed saved inputs",
+    "external_statistical_status": "outcome-inspected; descriptive only",
+    "main_statistical_status": "canonical three-anchor values carry a complete-enumeration sign-flip sensitivity and remain separate from broader retrospective estimands; no exact inference, ranking or confirmatory status",
+    "timing_status": "sample-count-equivalent full-record dwell calculated from N/fs remains distinct from three-anchor dwell arithmetic"
+  },
+  "generator": "results/publication/tables/scripts/build_tables_v2.py",
+  "generator_sha256": "0a485adc885be1f272943229a0277634338eb19e4201491ec72c99896b07a9f0",
+  "inputs": [
+    {
+      "bytes": 1765,
+      "path": "analysis/external_audit/fig5b_external_per_source.csv",
+      "sha256": "f9c5e7864cc26604236cc76d3d500b54ddd3b09b6ceefecdfe4256a5c7dfa043"
+    },
+    {
+      "bytes": 498,
+      "path": "analysis/support_regime/attrition_flow.csv",
+      "sha256": "1a422210d937231d701fb1fe24cf7a8a9caed782607c95895fe31d2ca2de521a"
+    },
+    {
+      "bytes": 27547,
+      "path": "analysis/summary_tables/ED_table1_regime_resolved.csv",
+      "sha256": "fcd3823420e3a1e8ba25127bcf1fee883ff88a7884796eab3345727111abe11f"
+    },
+    {
+      "bytes": 594,
+      "path": "analysis/summary_tables/ED_table2_identifiability_conditions.csv",
+      "sha256": "4737732b7a8641b59b15e088b8706d36b2a1b7cd23d4298989e0587415610fbc"
+    },
+    {
+      "bytes": 12694,
+      "path": "analysis/summary_tables/ED_table3a_per_source.csv",
+      "sha256": "194e9e18a00c503da0427dd4d39f296ac1507151cf08ce5dbccffc8e88eb15ac"
+    },
+    {
+      "bytes": 9302,
+      "path": "analysis/summary_tables/ED_table3b_leave_one_source_out.csv",
+      "sha256": "8f8deec358260f16bcc7d1064272f54530c763861cb726b7ef664e9c8cd05227"
+    },
+    {
+      "bytes": 24844,
+      "path": "analysis/summary_tables/ED_table3c_leave_one_shared_provenance_block_out.csv",
+      "sha256": "177ebeb05a6a2a78c712f03f08738f00c64b3bd18f4c86b75d9fef47172dc920"
+    },
+    {
+      "bytes": 127269,
+      "path": "analysis/nested_k/ED_table4_nestedK_audit.csv",
+      "sha256": "2d1af821a471e7cf3a4517a4d8c4f12d061153cd7a1a804196e735ac91e727c0"
+    },
+    {
+      "bytes": 14761,
+      "path": "analysis/external_audit/ED_table5_external_ledger.csv",
+      "sha256": "1f27ae7674f3a6defa1a280c68e9caa614eb4b5c2ebd29114aab9c3c4b1af179"
+    },
+    {
+      "bytes": 10619,
+      "path": "analysis/summary_tables/ED_table6_capacity_control.csv",
+      "sha256": "b3a2bc913baf08e4e10ccfa4029c952a9faa1df891a99769783870d5e5a0a9da"
+    },
+    {
+      "bytes": 617,
+      "path": "analysis/summary_tables/ED_table7_timing_layers.csv",
+      "sha256": "ddfd5435d608ff93b8b574542a934e73d7202d7e4273707654bd74722cdccc1d"
+    },
+    {
+      "bytes": 3580,
+      "path": "analysis/summary_tables/main_table_1A_admissibility.csv",
+      "sha256": "b3bd099696078900e8c863418539d50e774545ac8328fcb662ae16369f5d42e4"
+    },
+    {
+      "bytes": 4931,
+      "path": "analysis/primary_benchmark/main_table_1B_confirmatory.csv",
+      "sha256": "a026e5a3bb9caeb5d5c0a1bd7aa09d5e412a95cc491278682757aa34c3b84596"
+    },
+    {
+      "bytes": 12315,
+      "path": "analysis/primary_benchmark/main_table_1B_retrospective.csv",
+      "sha256": "5301d52cebe854db3c770e0c33bc33484251dfad2c4d426f9b958d361d85d35f"
+    },
+    {
+      "bytes": 45038,
+      "path": "analysis/cohort_registry/SI_table_S2_hierarchy.csv",
+      "sha256": "17b77158c2927a3d40210bed2316bd1e728e3d98f16fe29ff0a51ab8013ddffe"
+    },
+    {
+      "bytes": 315,
+      "path": "analysis/summary_tables/SI_table_S2B_facility_relations.csv",
+      "sha256": "a44bb783588d13875998ee980332a0ad34dc643264ff9b830605e859b5856bfb"
+    },
+    {
+      "bytes": 2689,
+      "path": "analysis/estimator_registry/SI_table_S7_estimators.csv",
+      "sha256": "19c337161060261b884c00b6aff295140977f9527112f4487d753eb18e50b9d5"
+    },
+    {
+      "bytes": 15155,
+      "path": "results/calibration/alpha_bound_rank_sweep.json",
+      "sha256": "8a530f8b220bf97c64127455bfe3c1398f319f9d516b07a2e84da6c626c4c6b7"
+    },
+    {
+      "bytes": 11256,
+      "path": "results/calibration/external_window_sensitivity.json",
+      "sha256": "ed460ff851c7d9743d837da9765a794adbe1a96b3e9cd1ba3052930ed4a3d54b"
+    },
+    {
+      "bytes": 1181251,
+      "path": "results/v5_category_benchmark_rows.json",
+      "sha256": "63345ce3b1caa1b686c561c1888cef62dd21679a6ccc648bee6c682be6de988c"
+    },
+    {
+      "bytes": 11870,
+      "path": "src/calibration/table_model_settings.py",
+      "sha256": "7f79c5191ec491fb234e7adcefe28df1a22e72614251a8a75dc6a2396a3e5d7b"
+    }
+  ],
+  "outputs": [
+    {
+      "bytes": 27612,
+      "path": "results/publication/tables/ED_Table1_regime_resolved.csv",
+      "rows": 35,
+      "sha256": "e199680a2da93911878db3d9a2a4fdd718afb2f4a9f7bc0f9956b2e1fb0a8724"
+    },
+    {
+      "bytes": 12315,
+      "path": "results/publication/tables/ED_Table1B_retrospective_strata.csv",
+      "rows": 15,
+      "sha256": "5301d52cebe854db3c770e0c33bc33484251dfad2c4d426f9b958d361d85d35f"
+    },
+    {
+      "bytes": 498,
+      "path": "results/publication/tables/ED_Table1C_attrition_flow.csv",
+      "rows": 3,
+      "sha256": "1a422210d937231d701fb1fe24cf7a8a9caed782607c95895fe31d2ca2de521a"
+    },
+    {
+      "bytes": 592,
+      "path": "results/publication/tables/ED_Table2_identifiability_conditions.csv",
+      "rows": 8,
+      "sha256": "ed8cec7f53028ed245b586789dbf507e0550831e41dc3ab29c7c097b297655fd"
+    },
+    {
+      "bytes": 862,
+      "path": "results/publication/tables/ED_Table2B_reference_slope_sensitivity.csv",
+      "rows": 5,
+      "sha256": "3df5898dc526cbc43be35fd599392825d7240dfd2adcbfbce71d4a28e433f7f1"
+    },
+    {
+      "bytes": 1077,
+      "path": "results/publication/tables/ED_Table2B_reference_slope_sensitivity.tex",
+      "rows": null,
+      "sha256": "6e798a8127cf3a51b64b79289be26e2b2e049bf6493150376509fcb1cfd97ae9"
+    },
+    {
+      "bytes": 144,
+      "path": "results/publication/tables/ED_Table2B_reference_slope_sensitivity_display.csv",
+      "rows": 5,
+      "sha256": "302340204ad308ab5bdc6e84c06e8dc15af0f3e011cf7da45767c201c6f901cd"
+    },
+    {
+      "bytes": 553,
+      "path": "results/publication/tables/ED_Table2C_practical_rank_scope.csv",
+      "rows": 4,
+      "sha256": "fc66196804b66ddf2ef07402ddd47557dfc5e9c01e78f202914a1534f645d916"
+    },
+    {
+      "bytes": 12575,
+      "path": "results/publication/tables/ED_Table3A_per_source.csv",
+      "rows": 183,
+      "sha256": "0623b72a9b8a3edb056c6c22038c5a78e25f2d313d72ca8e3aa4a31c4d740823"
+    },
+    {
+      "bytes": 9128,
+      "path": "results/publication/tables/ED_Table3B_leave_one_source_out.csv",
+      "rows": 173,
+      "sha256": "58ada3b25014646308f335ac152ab5300a569ae69e7e693704199caf523dac81"
+    },
+    {
+      "bytes": 24685,
+      "path": "results/publication/tables/ED_Table3C_leave_one_shared_provenance_block_out.csv",
+      "rows": 158,
+      "sha256": "f218a2d93b3149710ecf6fbbfd7bf9e5880d278bfcee7f3d2fcf64c633416aae"
+    },
+    {
+      "bytes": 2408,
+      "path": "results/publication/tables/ED_Table3D_unadapted_vs_ridge_source_shared_provenance.csv",
+      "rows": 5,
+      "sha256": "1b4b3f9a03ae60f161c5a54abdbbd562a23263e5fe95e76748aac15bdbfd3153"
+    },
+    {
+      "bytes": 127012,
+      "path": "results/publication/tables/ED_Table4_nested_K_audit.csv",
+      "rows": 256,
+      "sha256": "66cd9a42f2767c59cd7bd6d4f2696ea09a73bf11e7351b01bcb39ee8c1254cd7"
+    },
+    {
+      "bytes": 14864,
+      "path": "results/publication/tables/ED_Table5_external_evidence_ledger.csv",
+      "rows": 18,
+      "sha256": "1c6d07cbb8295829a77128ca07c646d62902c147f851966922b5c91c74b8077a"
+    },
+    {
+      "bytes": 1701,
+      "path": "results/publication/tables/ED_Table6A_external_estimand_crosswalk.csv",
+      "rows": 3,
+      "sha256": "4b90daa19d8b5eda73af6bf027ee55063dd2c58613cd6a569bf8464a260270a6"
+    },
+    {
+      "bytes": 1576,
+      "path": "results/publication/tables/ED_Table6A_external_estimand_crosswalk.tex",
+      "rows": null,
+      "sha256": "60d77863c723a46b145fdfe72f77f6159a7a7efed45e5b08ed347faa697718cc"
+    },
+    {
+      "bytes": 247,
+      "path": "results/publication/tables/ED_Table6B_anchor_window_display.csv",
+      "rows": 3,
+      "sha256": "82f0e1c036e9f6488e392c46f2d2955e0937689dc75c9afa3ee0d8dd096ce707"
+    },
+    {
+      "bytes": 537,
+      "path": "results/publication/tables/ED_Table6B_anchor_window_source_summary.csv",
+      "rows": 3,
+      "sha256": "4301470e37658bc68c8bca399cd92536eef814c18016e02c5b62699f806f4a26"
+    },
+    {
+      "bytes": 1144,
+      "path": "results/publication/tables/ED_Table6B_anchor_window_source_summary.tex",
+      "rows": null,
+      "sha256": "8ba3848b16e0a0010f23e64450d0edbffe9f6dcf42ffddcafbb6e825cdaaf7a5"
+    },
+    {
+      "bytes": 1532,
+      "path": "results/publication/tables/ED_Table6C_anchor_window_per_curve.csv",
+      "rows": 12,
+      "sha256": "a41daeb187db935805e2fe2a054cd50335392a4c355b1eb4bf1a4bd4df8d7a76"
+    },
+    {
+      "bytes": 475,
+      "path": "results/publication/tables/ED_Table7_timing_layers.csv",
+      "rows": 2,
+      "sha256": "0bd42a30fb1a8341af7d90d57a042398f17cdcbfdf09d517e5df7a6a665947c1"
+    },
+    {
+      "bytes": 3569,
+      "path": "results/publication/tables/Main_Table1A_algebraic_admissibility.csv",
+      "rows": 10,
+      "sha256": "ba939b8f0987507ab30bafa53a8b882ac9f242d399ef1347b99a5f6e59d07cbe"
+    },
+    {
+      "bytes": 1064,
+      "path": "results/publication/tables/Main_Table1A_display.csv",
+      "rows": 6,
+      "sha256": "fea3e0b7286d6da3b94596ad64de0d78d5192381815033ecd8228ee760824218"
+    },
+    {
+      "bytes": 2307,
+      "path": "results/publication/tables/Main_Table1A_display.tex",
+      "rows": null,
+      "sha256": "eafb64c11bbee15240dbbaaf77bc41eeedf7e4604989921e182d1fbd2a316419"
+    },
+    {
+      "bytes": 5044,
+      "path": "results/publication/tables/Main_Table1B_confirmatory_performance.csv",
+      "rows": 3,
+      "sha256": "88261d9830b932c4075d3907a37eac7c66d0a92885a2bad61d09d8b2b1db5459"
+    },
+    {
+      "bytes": 391,
+      "path": "results/publication/tables/Main_Table1B_display.csv",
+      "rows": 3,
+      "sha256": "17e9f51c7d036103af8f4c86a50eb6402b4819eb7d981139d78a7d74db69f446"
+    },
+    {
+      "bytes": 1967,
+      "path": "results/publication/tables/Main_Table1B_display.tex",
+      "rows": null,
+      "sha256": "038e4b943c50d54dabf9643f20dec2196d91b8e41fe1c341ed98b20f2ec4a48d"
+    },
+    {
+      "bytes": 20376,
+      "path": "results/publication/tables/SI_Table_benchmark_comparator_definitions.csv",
+      "rows": 25,
+      "sha256": "fdbd89df98f606feb00f9ac5c1d824eb44f8ce9c50dc8a5f922b805cc4927bc9"
+    },
+    {
+      "bytes": 2235,
+      "path": "results/publication/tables/SI_Table_estimator_definitions.csv",
+      "rows": 8,
+      "sha256": "241a7b1656cb7f6fda4d9a306150e9bde063d81c1e558a0a6e7cb00eb2cb739a"
+    },
+    {
+      "bytes": 11506,
+      "path": "results/publication/tables/SI_Table_model_capacity_control.csv",
+      "rows": 24,
+      "sha256": "84aca12a8c3c448b0f471eacc7ce20c1561d88d4fdd9e1be2d1562780bffb5e4"
+    },
+    {
+      "bytes": 44890,
+      "path": "results/publication/tables/SI_Table_S2_provenance_hierarchy.csv",
+      "rows": 147,
+      "sha256": "33f881e8164e6890f7c679c78e2b97692f3d2db1229428113b146c8368089ec1"
+    },
+    {
+      "bytes": 313,
+      "path": "results/publication/tables/SI_Table_S2B_facility_relations.csv",
+      "rows": 1,
+      "sha256": "67b3c27cff98d926e3ea2c75cf9d2768848727a085974c04f8f532eb6c09e25b"
+    },
+    {
+      "bytes": 690,
+      "path": "results/publication/tables/Table_contract_index.csv",
+      "rows": 5,
+      "sha256": "165d4e6d986ba63fc3dea34fcf82ff168900ef56464011d3769a52b06d878f1c"
+    }
+  ],
+  "provenance_helper": "results/publication/figures/scripts/public_provenance.py",
+  "provenance_helper_sha256": "553e615555c35221ee651a233b99ca4465089bf4118633c6c60dba0cbaf726e6",
+  "status": "PASS"
+}

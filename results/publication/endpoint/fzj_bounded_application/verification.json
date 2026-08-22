@@ -1,0 +1,42 @@
+{
+  "schema_version": "fzj-bounded-application-verification-v1",
+  "status": "pass",
+  "independent_of_analysis_module_import": true,
+  "checks": [
+    "three_authoritative_input_hashes_exact",
+    "contract_payload_hash_valid",
+    "independent_9_static_10_dynamic_segmentation",
+    "independent_static_sequence_tail_QC_and_model_reconstruction",
+    "independent_map_handoff_and_no_future_static",
+    "plateau_audit_complete_and_model_support_nonempty",
+    "all_40_cell_block_metrics_recomputed_from_raw_rows",
+    "raw_adjacency_nested_support_and_no_bridging_reverified",
+    "signed_error_and_energy_identities_reverified",
+    "nine_interblock_gaps_excluded_from_denominators",
+    "primary_pooled_ratios_and_attrition_recomputed",
+    "four_channel_terminal_summary_without_population_inference"
+  ],
+  "artifact_sha256": {
+    "results/publication/endpoint/fzj_bounded_application/contract.json": "9e7bf71849ac0000d121efb27700f090c1ca4b26ba06b23d06ab625189789d65",
+    "results/publication/endpoint/fzj_bounded_application/session_map.csv": "d2f88c804968d6663343d4cfbe4e9fea02cfc2209c2f8695743a7da014ec5cb6",
+    "results/publication/endpoint/fzj_bounded_application/static_plateau_audit.csv": "7818ec3f5fd4405b8f8df15188abb8578e42643bc025e395c9fa91dac0f9b76a",
+    "results/publication/endpoint/fzj_bounded_application/cell_session_metrics.csv": "b7ba7c87eca1efcfe94498203a52c680d4f4577a9cf626ecf0254e1ab0b0b188",
+    "results/publication/endpoint/fzj_bounded_application/support_attrition.csv": "fb24cc5d359b392b7ba0f0ec61efeb4f10a9fe8d06d56bd4a40776c152bcb21a",
+    "results/publication/endpoint/fzj_bounded_application/summary.json": "c6f034c02ddb4d11b42ecf462da2fd6b1972b6c536566b5cc1a81a96ee80bc2d"
+  },
+  "verified_cell_block_count": 40,
+  "verified_primary_blocks": [
+    "D0",
+    "D2",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+  ],
+  "verified_cells": [
+    2,
+    3,
+    4,
+    5
+  ]
+}

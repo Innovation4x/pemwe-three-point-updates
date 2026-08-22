@@ -1,5 +1,5 @@
 {
-  "script": "results\\paper_ne\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate15_rank_and_scale.py",
+  "script": "results\\publication\\prewrite_gate\\_rerun\\20260729-190927\\scripts\\gate15_rank_and_scale.py",
   "generated": "2026-07-29 19:09:44",
   "tier1_exact_null": {
     "statement": "classical Tafel-ohmic non-separability connected to the reuse task: in the anodic Tafel-reduced physical representation the (E_rev0_eff, log10 j0a) direction dE=+eps, dlog10j0a=+eps/B_a leaves V unchanged, where B_a is the anodic per-decade coefficient rather than the total fitted slope B_eff; structural and valid at any sampling density",

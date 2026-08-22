@@ -644,7 +644,7 @@
         "sha256": "873d9cfd2ef066c25c062e4b25423b672609b859a8cd103d23e815942db7565c"
       },
       "gate11_rescoring": {
-        "path": "results/paper_ne/prewrite_gate/gate1/gate11_rescoring_per_split.csv",
+        "path": "results/publication/prewrite_gate/gate1/gate11_rescoring_per_split.csv",
         "sha256": "76e0d5ac52dce2f96025ceff99a12eff88f657952990b6dd49f92e67f36d3b58"
       },
       "curve_loader": {

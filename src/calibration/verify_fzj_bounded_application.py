@@ -19,7 +19,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "external_realworld_wind"
-OUT = ROOT / "results" / "paper_ne" / "endpoint" / "fzj_bounded_application"
+OUT = ROOT / "results" / "publication" / "endpoint" / "fzj_bounded_application"
 STATIC = DATA / "PEM_recorded_data.csv"
 DYNAMIC = DATA / "PEM_dyn_wind_data.csv"
 AUTHOR_CODE = DATA / "DynEx.py"

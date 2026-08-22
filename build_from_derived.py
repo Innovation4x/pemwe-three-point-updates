@@ -13,14 +13,22 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent
-PAPER = ROOT / "results" / "paper_ne"
+PAPER = ROOT / "results" / "publication"
 FIGURE_SCRIPTS = PAPER / "figures" / "scripts"
 TABLE_SCRIPT = PAPER / "tables" / "scripts" / "build_tables_v2.py"
 SI_SCRIPTS = PAPER / "supplementary" / "scripts"
+SI_S6_METADATA_NORMALIZER = SI_SCRIPTS / "normalize_frozen_si_s6_metadata.py"
 SI_FIGURES = PAPER / "supplementary" / "figures"
 SI_SOURCE = PAPER / "supplementary" / "source_data"
+sys.path.insert(0, str(FIGURE_SCRIPTS))
+
+from public_provenance import resolve_public_provenance_path  # noqa: E402
+
 BYTECODE_CLEANUP_SKIP_DIRECTORIES = frozenset(
     {".git", ".hg", ".svn", ".venv", "venv", "env", ".tox", ".nox"}
+)
+EXPECTED_FROZEN_S6_RAW_INPUT = (
+    "data/external/aries_nrel_mc250/characterization_200.csv"
 )
 
 
@@ -46,6 +54,40 @@ def validate_si_bundles() -> None:
         stem = f"Supplementary_Figure_S{number}"
         manifest_path = SI_FIGURES / "manifests" / f"{stem}_manifest.json"
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        for path_key, digest_key in (
+            ("generator", "generator_sha256"),
+            ("shared_helper", "shared_helper_sha256"),
+            ("provenance_helper", "provenance_helper_sha256"),
+        ):
+            dependency = ROOT / manifest[path_key]
+            if (
+                not dependency.is_file()
+                or sha256_file(dependency) != manifest[digest_key]
+            ):
+                raise AssertionError(
+                    f"{stem}: {path_key} hash mismatch: {manifest[path_key]}"
+                )
+        if number == 6:
+            normalization = manifest.get("metadata_normalization", {})
+            normalizer_path = ROOT / normalization.get("script", "")
+            if (
+                normalization.get("scope")
+                != "metadata-only; plotted content and PNG IDAT bytes unchanged"
+                or not normalizer_path.is_file()
+                or normalization.get("script_sha256")
+                != sha256_file(normalizer_path)
+            ):
+                raise AssertionError(f"{stem}: frozen-metadata normalization contract mismatch")
+        for entry in manifest.get("inputs", []):
+            input_path = resolve_public_provenance_path(entry["path"], ROOT)
+            if not input_path.is_file():
+                if number == 6 and entry["path"] == EXPECTED_FROZEN_S6_RAW_INPUT:
+                    continue
+                raise AssertionError(f"{stem}: missing declared input: {entry['path']}")
+            if sha256_file(input_path) != entry["sha256"]:
+                raise AssertionError(f"{stem}: input hash mismatch: {entry['path']}")
+            if int(entry.get("bytes", input_path.stat().st_size)) != input_path.stat().st_size:
+                raise AssertionError(f"{stem}: input size mismatch: {entry['path']}")
         source_path = ROOT / manifest["source_data"]
         if not source_path.is_file() or sha256_file(source_path) != manifest["source_data_sha256"]:
             raise AssertionError(f"{stem}: Source Data hash mismatch")
@@ -107,6 +149,7 @@ def main() -> int:
         run([python, str(SI_SCRIPTS / "make_si_figures.py"), "--shared-only"])
         run([python, str(SI_SCRIPTS / "make_si_figure_s3_refined.py")])
         run([python, str(SI_SCRIPTS / "make_si_figure_s4_refined.py")])
+        run([python, str(SI_S6_METADATA_NORMALIZER)])
 
     validate_si_bundles()
 
