@@ -106,3 +106,15 @@ artefact exclusions and the precedence of upstream terms are stated in
 `LICENSES.md` and `THIRD_PARTY_NOTICES.md`. Commercial-use enquiries are
 described in `COMMERCIAL_USE.md`. Citation metadata are provided in
 `CITATION.cff`.
+
+## Citation
+
+If you use this code or derived-data package, please cite:
+
+```bibtex
+@unpublished{kim2026pemwe,
+  author = {Kim, Yong-Woon and Park, Sungtae and Byun, Yung-Cheol},
+  title  = {Designing identifiable three-point updates for PEM water-electrolyser polarization models},
+  note   = {Manuscript under peer review at Scientific Reports},
+  year   = {2026}
+}
