@@ -143,9 +143,9 @@ def write_latex(
 
 WRAP = r">{\raggedright\arraybackslash}p"
 SOURCE_LABELS = {
-    "Brundiers_LUH_2025": "Brundiers et al.",
-    "Krammer_AIT_2026": "Krammer et al.",
-    "Tan_NatComm_2025": "Tan et al.",
+    "Brundiers_LUH_2025": "Brundiers",
+    "Krammer_AIT_2026": "Krammer",
+    "Tan_NatComm_2025": "Liu",
 }
 
 

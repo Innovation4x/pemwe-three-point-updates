@@ -83,7 +83,7 @@
   },
   "figure": "Supplementary_Figure_S2",
   "generator": "results/publication/supplementary/scripts/make_si_figures.py",
-  "generator_sha256": "3e47d5389022ff72d2c4b7c536bfab3f227fdfbdf5973eec5b7de9a615bdba96",
+  "generator_sha256": "9d2649e38594abf254d8ed4d8368c849ca76bc469694ccaab3f7c70738c28345",
   "inputs": [
     {
       "bytes": 2976,

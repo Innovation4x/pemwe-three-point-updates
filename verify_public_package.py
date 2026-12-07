@@ -960,12 +960,30 @@ def check_licensing_notice(audit: Audit) -> None:
     }
 
 
+
+def check_display_item_assets(audit: Audit) -> None:
+    """Every item in the package-local publication roster must be present."""
+    publication = ROOT / "results" / "publication"
+    roster = publication / "supplementary" / "display_item_crosswalk.csv"
+    missing = []
+    with roster.open(encoding="utf-8-sig", newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    for row in rows:
+        asset = (publication / row["internal_asset"]).resolve()
+        if not asset.is_relative_to(publication.resolve()) or not asset.is_file():
+            missing.append({"item": row["reader_facing_item"], "asset": row["internal_asset"]})
+    if missing:
+        audit.error(f"publication roster contains missing assets: {missing}")
+    audit.checks["display_item_assets"] = {"items": len(rows), "missing": missing}
+
+
 def main() -> int:
     audit = Audit()
     files = regular_files()
 
     check_required_layout(files, audit)
     check_source_data_rosters(audit)
+    check_display_item_assets(audit)
     check_raw_manifests(audit)
     check_package_hygiene(files, audit)
     check_content_safety(files, audit)

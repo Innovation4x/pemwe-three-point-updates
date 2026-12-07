@@ -53,9 +53,9 @@
       "sha256": "3960d591ea857a3081960e721a7f2d0a7b1e3e9d64f2291a85863986b72a4ade"
     },
     {
-      "bytes": 259633,
+      "bytes": 259731,
       "path": "results/publication/supplementary/scripts/make_si_figures.py",
-      "sha256": "3e47d5389022ff72d2c4b7c536bfab3f227fdfbdf5973eec5b7de9a615bdba96"
+      "sha256": "9d2649e38594abf254d8ed4d8368c849ca76bc469694ccaab3f7c70738c28345"
     },
     {
       "bytes": 12575,
@@ -76,22 +76,22 @@
   "minimum_font_pt": 5.5,
   "outputs": [
     {
-      "bytes": 77743,
+      "bytes": 77737,
       "format": "pdf",
       "path": "results/publication/supplementary/figures/Supplementary_Figure_S4.pdf",
-      "sha256": "2b41bf9f481c84f4773f39a5288e283318969d7bc621ab5bd7ca17b4d94fdb02"
+      "sha256": "9444311c19d557f715d3011dedac6080a33a78e896c90e8fb36f3574325f5918"
     },
     {
       "bytes": 114533,
       "format": "svg",
       "path": "results/publication/supplementary/figures/Supplementary_Figure_S4.svg",
-      "sha256": "6909cf61332406b66aa5248299b9ef6a028b8dc79dc7ffcdb0b4a6a7b3ad9cc7"
+      "sha256": "695362e5269fe70e12c43cd13b2219ae58a4a120928a971971dad75547c3faae"
     },
     {
-      "bytes": 834131,
+      "bytes": 928338,
       "format": "png",
       "path": "results/publication/supplementary/figures/Supplementary_Figure_S4.png",
-      "sha256": "ae5f868c5e7f80efc9003901a8329623a741d0d2b42e3d101944e3c789423847"
+      "sha256": "8b6e07ed8e31a41b6a90cc24749d4e6d2f03ae0f2f4a2a0fbc592fdff52f5677"
     }
   ],
   "provenance_helper": "results/publication/figures/scripts/public_provenance.py",

@@ -4,8 +4,8 @@
     "curve_records_per_source": {
       "Brundiers": 4,
       "Krammer": 6,
-      "NREL stack": 1,
-      "Tan": 2
+      "Liu": 2,
+      "NREL stack": 1
     },
     "external_t3_target_curves_entered_source_fit": 0,
     "facility_evidence_status": {
@@ -23,13 +23,13 @@
     "prespecified_full_curve_source_medians_mV": {
       "Brundiers": 20.52,
       "Krammer": 30.15,
-      "Tan": 4.79
+      "Liu": 4.79
     },
     "pressure_value_and_basis": {
       "Brundiers": "30 bar(a) dir.",
       "Krammer": "1 bar(a) inf.",
-      "NREL stack": "30.02 bar(a) dir.",
-      "Tan": "1 bar(a) src."
+      "Liu": "1 bar(a) src.",
+      "NREL stack": "30.02 bar(a) dir."
     },
     "source_medians_equal_frozen_crosswalk": true,
     "specification_encoding": "colour and marker shape encode the evaluation specification (Extended Data Fig. 5 convention); source is never encoded by colour",
@@ -51,7 +51,7 @@
   },
   "figure": "Supplementary_Figure_S5",
   "generator": "results/publication/supplementary/scripts/make_si_figures.py",
-  "generator_sha256": "3e47d5389022ff72d2c4b7c536bfab3f227fdfbdf5973eec5b7de9a615bdba96",
+  "generator_sha256": "9d2649e38594abf254d8ed4d8368c849ca76bc469694ccaab3f7c70738c28345",
   "inputs": [
     {
       "bytes": 101811,
@@ -97,22 +97,22 @@
   "minimum_font_pt": 5.5,
   "outputs": [
     {
-      "bytes": 67306,
+      "bytes": 67177,
       "format": "pdf",
       "path": "results/publication/supplementary/figures/Supplementary_Figure_S5.pdf",
-      "sha256": "5583f9b3fae25e43eb5ed1162e9ee678eb926e40746c64fe40984d719818da5c"
+      "sha256": "b4e159c500f7aa02fa638cead0e4ba02509d5754d6aeb24ac96472db61cb32f4"
     },
     {
       "bytes": 78008,
       "format": "svg",
       "path": "results/publication/supplementary/figures/Supplementary_Figure_S5.svg",
-      "sha256": "23a2b1e8827b348ad58ee70a3674a33840c15f2c6aba6bd55f0937d3f5c987fa"
+      "sha256": "dfc1afea5322d2c5bad7e785afa606e52221d382b6dbab6041d96e56e7956d31"
     },
     {
-      "bytes": 587697,
+      "bytes": 636155,
       "format": "png",
       "path": "results/publication/supplementary/figures/Supplementary_Figure_S5.png",
-      "sha256": "98f288d224373ec6f4616773894261708a3f9c269e3b23ccb4f96463df5f3a21"
+      "sha256": "7556334f4360a084b55d16c3880f3923e2e25c69448077ce51586cd1288ca55a"
     }
   ],
   "provenance_helper": "results/publication/figures/scripts/public_provenance.py",

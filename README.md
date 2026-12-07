@@ -118,3 +118,4 @@ If you use this code or derived-data package, please cite:
   note   = {Manuscript under peer review at Scientific Reports},
   year   = {2026}
 }
+```

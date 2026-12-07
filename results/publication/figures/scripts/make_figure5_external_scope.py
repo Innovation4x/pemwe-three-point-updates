@@ -38,7 +38,7 @@ RETROSPECTIVE_CONTRACT = "retrospective_regime_experiment_K3"
 SOURCE_LABELS = {
     "Brundiers_LUH_2025": "Brundiers",
     "Krammer_AIT_2026": "Krammer",
-    "Tan_NatComm_2025": "Tan",
+    "Tan_NatComm_2025": "Liu",
 }
 PLOT_CORE_SCRIPT = Path(plot_core.__file__).resolve()
 
@@ -593,7 +593,7 @@ def main() -> int:
             "external_full_curve_eligible_records": 12,
             "external_window_restricted_eligible_records": 12,
             "external_window_analysis_status": "post-hoc exploratory",
-            "nominal_1bar_sources": ["Krammer", "Tan", "FZJ"],
+            "nominal_1bar_sources": ["Krammer", "Liu", "FZJ"],
             "pressure_evidence_classes": [
                 "reported_numeric",
                 "source_documented_atmospheric",

@@ -85,7 +85,7 @@
         "stem": "ED_Figure4_robustness"
       },
       "Extended Data Figure 5": {
-        "canonical_sha256": "b828244c200584d4ad4a8d22c9521deef2d59de15219c8fcfb55d0cdd796ac10",
+        "canonical_sha256": "ace4cfbbd9590468e51ac7ca2a68b161825cbc263d2d66c20e0fc1b464ec044e",
         "label": "fig:ed-external",
         "panels": [
           "a",
@@ -157,7 +157,7 @@
         "stem": "Figure4_typical_influence"
       },
       "Main Figure 5": {
-        "canonical_sha256": "d0cf2a6aa16bfd4d4d8a51e49a55b936c128db12fe07ed359957f2ce068f7c9f",
+        "canonical_sha256": "160709ab4c96248e4b30986e268c5d8bbaf2be944f10dcb37e1cce7e131b031d",
         "label": "fig:five",
         "panels": [
           "a",
@@ -169,10 +169,10 @@
       }
     },
     "sections": 12,
-    "sha256": "f85e61af554982810cb197e3f127f856b40d5901929baffa11bef00f94563c82",
+    "sha256": "c8b6d3667041bf638c3fc4763b8573b1880b186d5f051e94b5e2f5e13807e468",
     "status": "PASS"
   },
-  "checked_at_utc": "2026-08-21T11:03:56.571525+00:00",
+  "checked_at_utc": "2026-12-07T07:03:29.030141+00:00",
   "checks": [
     "hash-bound generators, implementation dependencies, inputs, source data and outputs",
     "183-mm canvas and <=170-mm height",
@@ -370,9 +370,9 @@
       "pdf_fonts": [
         "GCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     17  0",
         "BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     24  0",
-        "ELUGPM+ArialMT                       CID TrueType      Identity-H       yes yes yes     31  0",
-        "ELUGPM+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     38  0",
-        "DTWKUJ+Arial-ItalicMT                CID TrueType      Identity-H       yes yes yes     45  0"
+        "HIQOUK+ArialMT                       CID TrueType      Identity-H       yes yes yes     31  0",
+        "HIQOUK+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     38  0",
+        "HHTGIF+Arial-ItalicMT                CID TrueType      Identity-H       yes yes yes     45  0"
       ],
       "pdf_raster_image_objects": 0,
       "png": {
@@ -569,8 +569,8 @@
       ],
       "implementation_dependencies": 0,
       "pdf_fonts": [
-        "ELUGPM+ArialMT                       CID TrueType      Identity-H       yes yes yes     18  0",
-        "ELUGPM+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     25  0"
+        "HIQOUK+ArialMT                       CID TrueType      Identity-H       yes yes yes     18  0",
+        "HIQOUK+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     25  0"
       ],
       "pdf_raster_image_objects": 0,
       "png": {

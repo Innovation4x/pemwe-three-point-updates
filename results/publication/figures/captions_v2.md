@@ -79,7 +79,7 @@ Deletion diagnostics are shown in Extended Data Figure 4.
 ## Main Figure 5 | External coverage and bounded dynamic-profile consequence
 
 **a,** Temperature--pressure coverage by evidence tier; bubble area denotes curve
-records rather than independent physical units. Krammer, Tan and FZ-J\"ulich are shown
+records rather than independent physical units. Krammer, Liu and FZ-J\"ulich are shown
 at nominal 1 bar(a), with pressure evidence documented in Supplementary Note 8. **b,**
 Retrospective \(K=3\) comparison on same-curve interpolation support. Marks show
 marginal source medians, annotations show median within-group paired differences
@@ -180,12 +180,12 @@ not method effects. **b,** Source-median ridge RMSE under the prespecified full-
 rule, post-hoc window-matched anchors and full-range anchors scored in the \(J\geq0.1\)
 A\,cm\(^{-2}\) window. Blue circles, teal squares and orange diamonds denote these three
 specifications, respectively. Source medians summarize 4, 6 and 2 curve records for
-Brundiers, Krammer and Tan, respectively. **c,** Per-curve Krammer sensitivity across
+Brundiers, Krammer and Liu, respectively. **c,** Per-curve Krammer sensitivity across
 the same three specifications (\(n=6\) curve records). The full-curve, window-restricted
 and full-range-anchor/window-score medians are 30.15, 3.04 and 27.60 mV, respectively.
 In **b,c**, lines join matched specifications within a source or curve and do not denote
 uncertainty; small offsets are visual only. **d,** Device, temperature, pressure basis
-and physical-unit boundary, drawn as one card per source. Krammer and Tan are at nominal
+and physical-unit boundary, drawn as one card per source. Krammer and Liu are at nominal
 1 bar(a) with methods-inferred and source-documented bases, respectively, and Brundiers
 (30 bar(a)) and the NREL stack (30.02 bar(a)) have directly reported values (basis
 codes: dir., direct source; src., source SI; inf., methods inference). The NREL stack is

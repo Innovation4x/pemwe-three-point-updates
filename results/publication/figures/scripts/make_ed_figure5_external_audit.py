@@ -29,7 +29,7 @@ SOURCE_DATA_NAME = "ED_Figure5_source_data.csv"
 SOURCE_LABELS = {
     "Brundiers_LUH_2025": "Brundiers",
     "Krammer_AIT_2026": "Krammer",
-    "Tan_NatComm_2025": "Tan",
+    "Tan_NatComm_2025": "Liu",
 }
 METADATA_SOURCES = {
     "NREL_MC250": "NREL stack",
@@ -318,9 +318,9 @@ def panel_b(ax, frame: pd.DataFrame) -> None:
     source_tint = {
         "Brundiers": ("#AEBFCB", "#4E6576"),
         "Krammer": ("#D2C2A2", "#7A6640"),
-        "Tan": ("#A7C7BA", "#4B7A69"),
+        "Liu": ("#A7C7BA", "#4B7A69"),
     }
-    source_dodge = {"Brundiers": -0.07, "Krammer": 0.0, "Tan": 0.07}
+    source_dodge = {"Brundiers": -0.07, "Krammer": 0.0, "Liu": 0.07}
     for row in frame.itertuples(index=False):
         label = row.source_label
         dodge = source_dodge[label]
@@ -538,13 +538,13 @@ def main() -> None:
             "canonical_full_curve_marker_consistent_across_panels": True,
             "panel_c_three_specifications": True,
             "in_axis_caveat_text_removed": True,
-            "nominal_1bar_sources": ["Krammer", "Tan"],
+            "nominal_1bar_sources": ["Krammer", "Liu"],
             "pressure_evidence_classes": [
                 "reported_numeric",
                 "source_documented_atmospheric",
                 "method_inferred_ambient",
             ],
-            "metadata_sources": ["NREL stack", "Brundiers", "Krammer", "Tan"],
+            "metadata_sources": ["NREL stack", "Brundiers", "Krammer", "Liu"],
             "device_class": "electrolyzer",
             "physical_unit_identification": "unresolved for all 13 T2/T3 curve records",
             "nrel_geometry_assumption": "N_cells=200; A_cell=1500 cm2",

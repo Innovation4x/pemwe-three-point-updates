@@ -16,7 +16,7 @@ from figure_common import C, clean_axis, panel_label
 SOURCE_LABELS = {
     "Brundiers_LUH_2025": "Brundiers",
     "Krammer_AIT_2026": "Krammer",
-    "Tan_NatComm_2025": "Tan",
+    "Tan_NatComm_2025": "Liu",
 }
 TIER_MARKERS = {"T1": "o", "T2": "D", "T3": "s", "T4": "^"}
 
@@ -122,7 +122,7 @@ def draw_panel_b(ax, external: pd.DataFrame) -> None:
         y = y_positions[source]
 
         # The categorical-axis dodge is uniform across sources. Numerical
-        # x coordinates remain exact while near-coincident Tan medians stay
+        # x coordinates remain exact while near-coincident Liu medians stay
         # individually legible.
         y_ridge = y + 0.055
         y_free = y - 0.055

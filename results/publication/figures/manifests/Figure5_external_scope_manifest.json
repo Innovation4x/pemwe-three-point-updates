@@ -23,7 +23,7 @@
     "minimum_font_pt_observed": 5.0,
     "nominal_1bar_sources": [
       "Krammer",
-      "Tan",
+      "Liu",
       "FZJ"
     ],
     "panel_b_contract": "retrospective_regime_experiment_K3",
@@ -46,13 +46,13 @@
   },
   "figure": "Figure5_external_scope",
   "generator": "results/publication/figures/scripts/make_figure5_external_scope.py",
-  "generator_sha256": "9a5649d27b2fec8914a37b5ba3108d4aadb7863f0e6c2db06c85504fadc0ffd0",
+  "generator_sha256": "65025bc485147776ff02b6726a2e3685e8382bd639972576eab58fb042cdbd70",
   "implementation_dependencies": [
     {
       "bytes": 10232,
       "path": "results/publication/figures/scripts/figure5_external_scope_panels.py",
       "role": "vector drawing primitives for external-scope panels a--c",
-      "sha256": "df2f47864a4dce66f93d3653344076efeacd0fce7e4a00b833784b8ebd71e3f1"
+      "sha256": "26b26759c5c6b347c4d715df7e4fe19e891e66b93aa2014e8bd18ac20e6f66f3"
     }
   ],
   "inputs": [
@@ -85,22 +85,22 @@
   "minimum_font_pt": 5.0,
   "outputs": [
     {
-      "bytes": 80113,
+      "bytes": 80115,
       "format": "pdf",
       "path": "results/publication/figures/Figure5_external_scope.pdf",
-      "sha256": "b22a3e88411790afad582699f1395bd937e7ccdb25033eb6efcaad9ef8767043"
+      "sha256": "e17d8d4b7edaa56a1fb014422c77681c228e2bea88f4f60b1201c8727e94149e"
     },
     {
       "bytes": 61384,
       "format": "svg",
       "path": "results/publication/figures/Figure5_external_scope.svg",
-      "sha256": "5b98d14679d7d9a215ae86397e1aa35836617ed319fedfa3e4df67c056388ea6"
+      "sha256": "3b577544e0e74cf59af1acd24eb0cdba33aed824ec896dcef6b7eea8704d5f0f"
     },
     {
-      "bytes": 413678,
+      "bytes": 459858,
       "format": "png",
       "path": "results/publication/figures/Figure5_external_scope.png",
-      "sha256": "099029d815131d4683a6885dd3665b7e42e0063c20c8bb92df709cddf50211cf"
+      "sha256": "d77e9cd85e002106fcaff8540ad138a78815b77a8301e260af02b8b3074c05a5"
     }
   ],
   "provenance_helper": "results/publication/figures/scripts/public_provenance.py",
@@ -108,7 +108,7 @@
   "shared_helper": "results/publication/figures/scripts/figure_common.py",
   "shared_helper_sha256": "bb3aeec427475774598ef9d03cb4054f9b921aa0cdb9c3286e7c1b84368df052",
   "source_data": "results/publication/figures/source_data/Figure5_external_scope_source_data.csv",
-  "source_data_sha256": "6e0a6931f6336f4d05af5a6e7341f0a71e5288df88de731a2de207c3741c2027",
+  "source_data_sha256": "47740ca136a57f69600288a083354f1f0524e777535c061fcd50b72554310b62",
   "vector_contract": {
     "data_and_schematic_primitives": "native Matplotlib SVG/PDF vectors",
     "editable_svg_text": true,

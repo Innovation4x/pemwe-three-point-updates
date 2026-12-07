@@ -894,7 +894,7 @@ def verify_scientific_assertions(stem: str, a: dict[str, object]) -> None:
         _equal(a.get("external_full_curve_eligible_records"), 12, f"{stem}:full eligibility")
         _equal(a.get("external_window_restricted_eligible_records"), 12,
                f"{stem}:window eligibility")
-        _equal(a.get("nominal_1bar_sources"), ["Krammer", "Tan", "FZJ"],
+        _equal(a.get("nominal_1bar_sources"), ["Krammer", "Liu", "FZJ"],
                f"{stem}:nominal pressure status")
         _equal(
             a.get("pressure_evidence_classes"),
@@ -930,7 +930,7 @@ def verify_scientific_assertions(stem: str, a: dict[str, object]) -> None:
         _equal(a.get("canonical_contract_separate"), True, f"{stem}:contract separation")
         _equal(a.get("cross_contract_gap_interpreted_as_method_effect"), False,
                f"{stem}:cross-contract interpretation")
-        _equal(a.get("nominal_1bar_sources"), ["Krammer", "Tan"],
+        _equal(a.get("nominal_1bar_sources"), ["Krammer", "Liu"],
                f"{stem}:nominal pressure status")
         _equal(
             a.get("pressure_evidence_classes"),
@@ -958,7 +958,7 @@ def verify_scientific_assertions(stem: str, a: dict[str, object]) -> None:
                 "window_restricted": 3.04,
                 "full_anchors_window_score": 27.6,
             },
-            "Tan": {
+            "Liu": {
                 "full_curve": 4.79,
                 "window_restricted": 3.56,
                 "full_anchors_window_score": 4.82,

@@ -3002,7 +3002,7 @@ def fig_s4() -> None:
         "NREL_MC250": "NREL MC250",
         "Brundiers_LUH_2025": "Brundiers",
         "Krammer_AIT_2026": "Krammer",
-        "Tan_NatComm_2025": "Tan",
+        "Tan_NatComm_2025": "Liu",
         "FZJ_wind": "FZ-Jülich",
         "hodges_2022_capillary_fed_alkaline": "Hodges",
         "mendeley_raney_ni_tthzg5wf2f": "Raney-Ni",
@@ -3680,7 +3680,8 @@ def fig_s5() -> None:
     # ------------------------------------------------- derived reader labels
     def source_label(source_id) -> str:
         head = str(source_id).split("_")[0]
-        return "NREL stack" if head == "NREL" else head
+        # Reader-facing source names; Liu is the first creator of the cited dataset.
+        return {"NREL": "NREL stack", "Tan": "Liu"}.get(head, head)
 
     def record_label(source_id, curve_id, *, compact: bool) -> str:
         text = str(curve_id)
@@ -3756,7 +3757,7 @@ def fig_s5() -> None:
             round(float(block["P_bar"].iloc[0]), 2),
             basis_code[str(block["pressure_evidence_status"].iloc[0])])
     if pressure_pairs != {"NREL stack": (30.02, "dir."), "Brundiers": (30.0, "dir."),
-                          "Krammer": (1.0, "inf."), "Tan": (1.0, "src.")}:
+                          "Krammer": (1.0, "inf."), "Liu": (1.0, "src.")}:
         raise AssertionError(f"pressure value/basis pairs changed: {pressure_pairs}")
 
     # --------------------------------------------- shared per-record row grid

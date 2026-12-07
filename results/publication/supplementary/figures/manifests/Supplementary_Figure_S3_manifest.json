@@ -78,9 +78,9 @@
       "sha256": "0c1b841dde4b5bc42f147aec5c0637be47be5ae764f31eb32e28c497543c0047"
     },
     {
-      "bytes": 259633,
+      "bytes": 259731,
       "path": "results/publication/supplementary/scripts/make_si_figures.py",
-      "sha256": "3e47d5389022ff72d2c4b7c536bfab3f227fdfbdf5973eec5b7de9a615bdba96"
+      "sha256": "9d2649e38594abf254d8ed4d8368c849ca76bc469694ccaab3f7c70738c28345"
     }
   ],
   "minimum_font_pt": 5.5,

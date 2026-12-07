@@ -6,7 +6,7 @@
     "timing_status": "sample-count-equivalent full-record dwell calculated from N/fs remains distinct from three-anchor dwell arithmetic"
   },
   "generator": "results/publication/tables/scripts/build_tables_v2.py",
-  "generator_sha256": "0a485adc885be1f272943229a0277634338eb19e4201491ec72c99896b07a9f0",
+  "generator_sha256": "68512ecb8887e90b244810c69db4ea12605d30bb29defdfb7a985ccb45f5e0d1",
   "inputs": [
     {
       "bytes": 1765,
@@ -206,16 +206,16 @@
       "sha256": "4b90daa19d8b5eda73af6bf027ee55063dd2c58613cd6a569bf8464a260270a6"
     },
     {
-      "bytes": 1576,
+      "bytes": 1555,
       "path": "results/publication/tables/ED_Table6A_external_estimand_crosswalk.tex",
       "rows": null,
-      "sha256": "60d77863c723a46b145fdfe72f77f6159a7a7efed45e5b08ed347faa697718cc"
+      "sha256": "4ba7be0d0cbccf778536f496ca8e6800d57e874dd68fc2180a586a534159cd89"
     },
     {
-      "bytes": 247,
+      "bytes": 226,
       "path": "results/publication/tables/ED_Table6B_anchor_window_display.csv",
       "rows": 3,
-      "sha256": "82f0e1c036e9f6488e392c46f2d2955e0937689dc75c9afa3ee0d8dd096ce707"
+      "sha256": "7a56ad348c29b80bb4aeecc0680ba7eff1179a6d21d19b39c296d88b9c78efa9"
     },
     {
       "bytes": 537,
@@ -224,10 +224,10 @@
       "sha256": "4301470e37658bc68c8bca399cd92536eef814c18016e02c5b62699f806f4a26"
     },
     {
-      "bytes": 1144,
+      "bytes": 1123,
       "path": "results/publication/tables/ED_Table6B_anchor_window_source_summary.tex",
       "rows": null,
-      "sha256": "8ba3848b16e0a0010f23e64450d0edbffe9f6dcf42ffddcafbb6e825cdaaf7a5"
+      "sha256": "95294bc18bc14d38c58a9ff281a62196ee789c58a42353f0ed987f88fd29e820"
     },
     {
       "bytes": 1532,
